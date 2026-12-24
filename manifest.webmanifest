@@ -1,7 +1,7 @@
 {
-  "name": "日语词典 JaDict",
-  "short_name": "日语词典",
-  "lang": "zh-CN",
+  "name": "日本語辞書 JaDict",
+  "short_name": "日本語辞書",
+  "lang": "ja",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

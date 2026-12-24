@@ -8,9 +8,9 @@
   --accent: #2b4a8b;
   --accent-text: #ffffff;
   --tint: #e6eaf5;
-  --serif: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", STSong, SimSun, serif;
-  --mincho: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", "Noto Serif JP", "Songti SC", serif;
-  --sans: system-ui, -apple-system, "PingFang SC", "Hiragino Sans", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", "Noto Serif JP", "Songti SC", serif;
+  --sans: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+  --sans-zh: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -204,10 +204,10 @@ footer button:disabled { color: var(--muted); text-decoration: none; cursor: def
   header { gap: .6rem .8rem; }
   .rows li { flex-wrap: wrap; gap: 0 .8rem; }
   .brief { flex-basis: 100%; }
-  #modes button { padding: .25rem .6rem; }
+  #modes { gap: 0; justify-content: space-between; }
+  #modes button { padding: .25rem .55rem; }
   form button { padding: 0 .8rem; }
 }
-:lang(ja) { font-family: var(--serif); }
-/* 日文用日本字形，中文用中文字形 */
-:lang(ja), h1:lang(ja), .big:lang(ja), .try a:lang(ja), .reading { font-family: var(--mincho); }
-.pos:lang(ja), .say :lang(ja), .kana { font-family: var(--mincho); }
+/* 日语词用明朝体，和界面文字区分；中文用中文字形 */
+body [lang=ja], .reading, .kana { font-family: var(--serif); }
+body [lang=zh-CN] { font-family: var(--sans-zh); }

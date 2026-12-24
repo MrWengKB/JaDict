@@ -1,4 +1,4 @@
-/* 日语词典 JaDict。没有服务器程序，也不用任何库：全部读取 data/ 里的静态文件。 */
+/* 日本語辞書 JaDict。没有服务器程序，也不用任何库：全部读取 data/ 里的静态文件。 */
 'use strict';
 
 const $ = id => document.getElementById(id);
@@ -9,10 +9,16 @@ const { enKey, cmp, HEAD, OTHER } = Search;
 
 // 查询方向 → 词条里显示哪几种释义
 const LANGS = { all: ['ja', 'zh', 'en'], jj: ['ja'], jz: ['zh'], je: ['en'], zj: ['zh', 'ja', 'en'], ej: ['en', 'zh', 'ja'] };
-const LANG_NAME = { ja: '日语释义', zh: '中文释义', en: '英文释义' };
-// 释义各节的标题；英文一节的标题、词性和标记都用英文
-const TITLE_OF = { ...LANG_NAME, en: 'English' };
-const HINT = { all: '日语、汉字、罗马音或英文', jj: '日语或罗马音', jz: '日语或罗马音', je: '日语或罗马音', zj: '中文或拼音', ej: '英文' };
+// 界面以日语为主；只有中文释义、英文释义两节的标题和标注用各自的语言
+const LANG_NAME = { ja: '日本語の意味', zh: '中国語の意味', en: '英語の意味' };
+const TITLE_OF = { ja: '日本語', zh: '中文释义', en: 'English' };
+const TAG_OF = { ja: 'ja', zh: 'zh-CN', en: 'en' };
+const NOTE = {
+  ja: { by: '、', end: '；', only: '次の場合のみ：', from: '語源：', see: '参照：', ant: '対義語：', more: n => `用例をもっと見る（${n}）` },
+  zh: { by: '、', end: '；', only: '仅限 ', from: '来自', see: '参见 ', ant: '反义 ', more: n => `更多例句（${n}）` },
+  en: { by: ', ', end: '; ', only: 'Only ', from: 'From ', see: 'See ', ant: 'Antonym ', more: n => `More examples (${n})` },
+};
+const HINT = { all: '日本語・ローマ字・中国語・英語', jj: '日本語・ローマ字', jz: '日本語・ローマ字', je: '日本語・ローマ字', zj: '中国語・ピンイン', ej: '英語' };
 let mode = 'all';
 
 let meta = null;   // data/index.json
@@ -198,6 +204,7 @@ const linkIf = w => (has(w) ? link(w) : ja(w));
 const row = (name, ...value) => el('div', {}, el('dt', {}, name), el('dd', {}, ...value));
 const joined = (nodes, by = '、') => nodes.flatMap((n, i) => (i ? [by, n] : [n]));
 const section = (title, ...kids) => el('section', {}, el('h2', {}, title), ...kids);
+const langSection = (l, title, ...kids) => el('section', {}, el('h2', { lang: l === 'ja' ? undefined : TAG_OF[l] }, title), ...kids);
 const button = (text, fn) => { const b = el('button', { type: 'button', class: 'more' }, text); b.addEventListener('click', fn); return b; };
 const tip = (...kids) => el('p', { class: 'form' }, ...kids);
 
@@ -212,12 +219,12 @@ const text = (lang, s) => (lang === 'zh' ? chinese(s) : lang === 'en' ? latin(s)
 const refs = (list, en) => joined(list.map(x => { const [w, ...more] = x.split('・'); const t = has(x) ? x : w; return [linkIf(t), t === x || !more.length ? '' : en ? ` (${more.join('・')})` : `（${more.join('・')}）`]; }).map(n => el('span', {}, ...n)), en ? ', ' : '、');
 
 function example(x) {
-  return el('div', { class: 'ex' }, el('p', { lang: 'ja' }, x.ja), x.zh && el('p', {}, x.zh), x.en && el('p', { lang: 'en' }, x.en));
+  return el('div', { class: 'ex' }, el('p', { lang: 'ja' }, x.ja), x.zh && el('p', { lang: 'zh-CN' }, x.zh), x.en && el('p', { lang: 'en' }, x.en));
 }
-function examples(list, first = 2, en = false) {
+function examples(list, first = 2, lang = 'ja') {
   if (!list.length) return [];
   const more = list.slice(first);
-  return [...list.slice(0, first).map(example), more.length ? el('details', { class: 'morex' }, el('summary', {}, en ? `More examples (${more.length})` : `更多例句（${more.length}）`), ...more.map(example)) : null];
+  return [...list.slice(0, first).map(example), more.length ? el('details', { class: 'morex' }, el('summary', {}, NOTE[lang].more(more.length)), ...more.map(example)) : null];
 }
 // 每种释义里的例句：序号 s 指向相应语种的第几条
 const EX_LANG = { jawikt: 'ja', zhwikt: 'zh', zhwikt_bot: 'zh', tatoeba: 'en' };
@@ -231,28 +238,28 @@ function senses(e, lang) {
     if (!groups.has(g)) groups.set(g, []);
     groups.get(g).push([d, s]);
   });
-  const parts = [], en = lang === 'en', L = en ? Labels.en : Labels, by = en ? ', ' : '、';
+  const parts = [], en = lang === 'en', N = NOTE[lang], by = N.by, zhTag = TAG_OF.zh;
   for (const g of ['', ...Object.keys(meta.notes)]) {
     const list = groups.get(g);
     if (!list) continue;
-    if (g) parts.push(el('p', { class: 'src' }, noteOf(g)));
+    if (g) parts.push(el('p', { class: 'src', lang: zhTag }, noteOf(g)));
     let last = '';
     const items = list.map(([d, s]) => {
       const li = el('li');
-      const pos = [d.pos || []].flat().map(p => (en ? L.pos(p) : p)).join(by);
-      if (pos && pos !== last) li.append(el('p', { class: 'pos', lang: lang === 'zh' ? undefined : lang }, pos));
+      const pos = [d.pos || []].flat().map(p => (en ? Labels.en.pos(p) : p)).join(by);
+      if (pos && pos !== last) li.append(el('p', { class: 'pos', lang: TAG_OF[lang] }, pos));
       last = pos;
-      const tags = [d.tag || []].flat().map(L.tag);
-      li.append(el('p', { class: 'def', lang: lang === 'zh' ? undefined : lang }, tags.length ? el('span', { class: 'tag' }, tags.join(by)) : null, ...text(lang, d.def)));
+      const tags = [d.tag || []].flat().map(t => (en ? Labels.en.tag(t) : t));
+      li.append(el('p', { class: 'def', lang: TAG_OF[lang] }, tags.length ? el('span', { class: 'tag' }, tags.join(by)) : null, ...text(lang, d.def)));
       const more = [];
-      if (d.only) more.push([en ? 'Only ' : '仅限 ', ...joined(d.only.map(w => ja(w)), by)]);
-      if (d.from) more.push([en ? 'From ' : '来自', d.from.map(L.origin).join(by)]);
+      if (d.only) more.push([N.only, ...joined(d.only.map(w => ja(w)), by)]);
+      if (d.from) more.push([N.from, d.from.map(Labels.en.origin).join(by)]);
       if (d.note) more.push([en ? d.note : ja(d.note)]);
       if (d.via) more.push(['经英文 ', el('span', { lang: 'en' }, d.via)]);
-      if (d.see) more.push([en ? 'See ' : '参见 ', ...refs(d.see, en)]);
-      if (d.ant) more.push([en ? 'Antonym ' : '反义 ', ...refs(d.ant, en)]);
-      if (more.length) li.append(el('p', { class: 'say', lang: en ? 'en' : undefined }, ...joined(more.map(m => el('span', {}, ...m)), en ? '; ' : '；')));
-      li.append(...examples((e.ex || []).filter(x => EX_LANG[x.src] === lang && x.s === s), 2, en).filter(Boolean));
+      if (d.see) more.push([N.see, ...refs(d.see, en)]);
+      if (d.ant) more.push([N.ant, ...refs(d.ant, en)]);
+      if (more.length) li.append(el('p', { class: 'say', lang: TAG_OF[lang] }, ...joined(more.map(m => el('span', {}, ...m)), N.end)));
+      li.append(...examples((e.ex || []).filter(x => EX_LANG[x.src] === lang && x.s === s), 2, lang).filter(Boolean));
       return li;
     });
     parts.push(items.length > 1 ? el('ol', {}, ...items) : el('div', { class: 'one' }, ...items[0].childNodes));
@@ -275,28 +282,28 @@ function article(e, langs) {
       e.restr?.[r] && !e.restr[r].includes(e.k) ? el('span', { class: 'say' }, `（${e.restr[r].join('、')}）`) : null)))));
   }
   const common = (e.pri || []).some(p => /^(ichi|news|spec|gai)1$/.test(p));
-  const facts = [...(common ? ['常用'] : []), ...(e.pos || []).map(Labels.pos), ...(e.uk && HAN.test(e.k) ? ['通常写假名'] : [])];
+  const facts = [...(common ? ['常用語'] : []), ...(e.pos || []).map(Labels.pos), ...(e.uk && HAN.test(e.k) ? ['通常は仮名書き'] : [])];
   if (facts.length) a.append(el('p', { class: 'pos' }, facts.join('　')));
-  if (e.forms) a.append(el('p', { class: 'say' }, '其他写法 ', ...joined(e.forms.map(f => el('span', { lang: 'ja' }, f, inf(f))))));
+  if (e.forms) a.append(el('p', { class: 'say' }, 'その他の表記：', ...joined(e.forms.map(f => el('span', { lang: 'ja' }, f, inf(f))))));
 
   let any = false;
   for (const l of langs) {
     if (!e[l]?.length) continue;
     any = true;
-    a.append(section(TITLE_OF[l], ...senses(e, l)));
+    a.append(langSection(l, TITLE_OF[l], ...senses(e, l)));
   }
   if (!any) {
     const others = LANGS.all.filter(l => e[l]?.length);
-    a.append(el('p', { class: 'say' }, `这个词条没有${LANG_NAME[langs[0]]}，`, button(`看${others.map(l => LANG_NAME[l]).join('和')}`, () => setMode('all')), '。'));
+    a.append(el('p', { class: 'say' }, `この項目には${LANG_NAME[langs[0]]}がありません。`, button(`${others.map(l => LANG_NAME[l]).join('と')}を見る`, () => setMode('all'))));
   }
   const loose = (e.ex || []).filter(x => x.s === undefined && langs.includes(EX_LANG[x.src] || 'ja'));
   if (loose.length) {
     const src = uniq(loose.map(x => noteOf(x.src)).filter(Boolean));
-    a.append(section('例句', ...src.map(t => el('p', { class: 'src' }, t)), ...examples(loose, 3).filter(Boolean)));
+    a.append(section('用例', ...src.map(t => el('p', { class: 'src', lang: 'zh-CN' }, t)), ...examples(loose, 3).filter(Boolean)));
   }
   const near = el('dl', { class: 'facts' });
-  if (e.syn) near.append(row('近义', ...joined(e.syn.map(linkIf))));
-  if (e.ant) near.append(row('反义', ...joined(e.ant.map(linkIf))));
+  if (e.syn) near.append(row('類義語', ...joined(e.syn.map(linkIf))));
+  if (e.ant) near.append(row('対義語', ...joined(e.ant.map(linkIf))));
   if (near.children.length && langs.includes('ja')) a.append(near);
   return a;
 }
@@ -305,19 +312,19 @@ function article(e, langs) {
 function kanjiCard(e, langs = LANGS.all) {
   const facts = el('dl', { class: 'facts' });
   const kun = k => el('span', { lang: 'ja' }, ...k.split('.').flatMap((x, i) => (i ? [el('span', { class: 'okuri' }, x)] : [x])));
-  if (e.on) facts.append(row('音读', ja(e.on.join('、'))));
-  if (e.kun) facts.append(row('训读', ...joined(e.kun.map(kun))));
-  if (e.py) facts.append(row('拼音', el('span', { lang: 'zh-Latn' }, e.py.join('、'))));
-  facts.append(row('部首', ja(String.fromCodePoint(0x2f00 + e.rad - 1).normalize('NFKC')), `　${e.strokes} 画`));
-  const level = [e.grade && Labels.grade(e.grade), e.jlpt && `旧 JLPT ${e.jlpt} 级`, e.freq && `报纸用字第 ${e.freq} 位`].filter(Boolean);
-  if (level.length) facts.append(row('等级', level.join('，')));
-  for (const [k, name] of [['old', '旧字体'], ['new', '新字体'], ['simp', '简体'], ['trad', '繁体']]) if (e[k]) facts.append(row(name, ...joined(e[k].map(c => link(c)))));
-  if (e.nanori) facts.append(row('人名读音', ja(e.nanori.join('、'))));
+  if (e.on) facts.append(row('音読み', ja(e.on.join('、'))));
+  if (e.kun) facts.append(row('訓読み', ...joined(e.kun.map(kun))));
+  if (e.py) facts.append(row('ピンイン', el('span', { lang: 'zh-Latn' }, e.py.join('、'))));
+  facts.append(row('部首', ja(String.fromCodePoint(0x2f00 + e.rad - 1).normalize('NFKC')), `　${e.strokes}画`));
+  const level = [e.grade && Labels.grade(e.grade), e.jlpt && `旧JLPT ${e.jlpt}級`, e.freq && `新聞での使用頻度 ${e.freq}位`].filter(Boolean);
+  if (level.length) facts.append(row('水準', level.join('、')));
+  for (const [k, name] of [['old', '旧字体'], ['new', '新字体'], ['simp', '簡体字'], ['trad', '繁体字']]) if (e[k]) facts.append(row(name, ...joined(e[k].map(c => link(c)))));
+  if (e.nanori) facts.append(row('名乗り', ja(e.nanori.join('、'))));
   const a = el('article', {}, el('div', { class: 'charhead' }, el('h1', { class: 'big', lang: 'ja' }, e.k), facts));
   for (const l of langs) {
-    if (l === 'en' ? e.en : e[l]) a.append(section(l === 'en' ? 'English' : l === 'zh' ? '中文字义' : '日语字义', ...(l === 'en' ? [el('p', { class: 'def', lang: 'en' }, ...latin(e.en.join('; ')))] : senses(e, l))));
+    if (l === 'en' ? e.en : e[l]) a.append(langSection(l, l === 'zh' ? '中文字义' : TITLE_OF[l], ...(l === 'en' ? [el('p', { class: 'def', lang: 'en' }, ...latin(e.en.join('; ')))] : senses(e, l))));
   }
-  a.append(el('p', { class: 'out' }, el('a', { href: CHIDICT + encodeURIComponent(fold(e.k)), rel: 'noopener' }, `在 ChiDict 看“${fold(e.k)}”`)));
+  a.append(el('p', { class: 'out' }, el('a', { href: CHIDICT + encodeURIComponent(fold(e.k)), rel: 'noopener' }, `ChiDict で「${fold(e.k)}」を見る`)));
   return a;
 }
 /** 查一个字：日语里不用这个字形时，给出日语的写法（铁 → 鉄） */
@@ -327,10 +334,10 @@ async function kanjiCards(c, langs) {
   const mine = all.find(e => e.k === c), main = mine && used.includes(mine) ? mine : used[0] || mine;
   if (!main) return [];
   const list = [];
-  if (main.k !== c) list.push(tip(`“${c}”在日语里写作 `, link(main.k), '。'));
+  if (main.k !== c) list.push(tip(`「${c}」は日本語では `, link(main.k), ' と書きます。'));
   list.push(kanjiCard(main, langs));
   const rest = used.filter(e => e !== main);
-  if (rest.length) list.push(tip('字形有关的字：', ...joined(rest.map(e => link(e.k)))));
+  if (rest.length) list.push(tip('関連する字体：', ...joined(rest.map(e => link(e.k)))));
   return list;
 }
 
@@ -338,7 +345,7 @@ async function kanjiCards(c, langs) {
 function brief(e, langs) {
   for (const l of langs.length > 1 ? ['zh', 'en', 'ja'] : langs) {
     const d = (e[l] || []).filter(d => !noteOf(d.src)).slice(0, 2).map(d => d.def.replace(/[。．]$/, ''));
-    if (d.length) return el('span', { class: 'brief', lang: l === 'zh' ? undefined : l }, d.join('；'));
+    if (d.length) return el('span', { class: 'brief', lang: TAG_OF[l] }, d.join('；'));
   }
   return null;
 }
@@ -355,7 +362,7 @@ function group(title, list, make, { first = 12, step = 40, cls = 'rows', note } 
   const s = el('section', { class: 'group' }, el('h2', {}, title, el('span', { class: 'count' }, String(list.length))), note && el('p', { class: 'src' }, note), ul);
   let at = first;
   if (list.length > at) {
-    const more = button('显示更多', () => {
+    const more = button('もっと見る', () => {
       const old = at;
       at += step;
       ul.append(...list.slice(old, at).map(make));
@@ -389,24 +396,24 @@ async function japanese(q, langs, { loose = true } = {}) {
   const full = ids.slice(0, Math.max(FULL, Math.min(same, 8)));
   const heads = l => joined(uniq(l.map(i => words.parts(i).k)).slice(0, 16).map(k => link(k)));
   if (ids.length) {
-    if (uniq(ids.map(i => words.parts(i).k)).length > 1) list.push(tip(`读音或写法相同的词（${ids.length}）：`, ...heads(ids)));
-    if (verbs.length) list.push(tip('也可能是变化形：', ...joined(verbs.slice(0, 4).map(x => el('span', {}, link(x.base), `（${stepsText(x)}）`)))));
+    if (uniq(ids.map(i => words.parts(i).k)).length > 1) list.push(tip(`読みや表記が同じ語（${ids.length}）：`, ...heads(ids)));
+    if (verbs.length) list.push(tip('活用形の可能性：', ...joined(verbs.slice(0, 4).map(x => el('span', {}, link(x.base), `（${stepsText(x)}）`)))));
     list.push(...(await Promise.all(full.map(entry))).map(e => article(e, langs)));
-    list.push(rows('读音或写法相同的其他词', ids.slice(full.length), langs));
+    list.push(rows('読みや表記が同じその他の語', ids.slice(full.length), langs));
   } else if (verbs.length) {
     const top = verbs.slice(0, 3);
     for (const [n, e] of (await Promise.all(top.map(x => entry(x.i)))).entries()) {
-      list.push(tip(ja(`“${q}”`), '是 ', link(top[n].base), ` 的变化形：${stepsText(top[n])}。`), article(e, langs));
+      list.push(tip(ja(`「${q}」`), 'は ', link(top[n].base), ` の活用形です：${stepsText(top[n])}`), article(e, langs));
     }
-    if (verbs.length > top.length) list.push(rows('其他可能的原形', verbs.slice(3).map(x => x.i), langs));
+    if (verbs.length > top.length) list.push(rows('その他の原形の候補', verbs.slice(3).map(x => x.i), langs));
   }
   if (loose) {
     const base = latinOnly ? Search.romaji(q)[0] : fold(q);
     if (base) {
       const { pre, mid } = words.partial(fold(base));
       const w = latinOnly ? base : q;
-      list.push(rows(`“${w}”开头的词`, pre.slice(0, 3000), langs));
-      if (size(base) > 1 || HAN.test(base)) list.push(rows(`含“${w}”的词`, mid.slice(0, 3000), langs));
+      list.push(rows(`「${w}」で始まる語`, pre.slice(0, 3000), langs));
+      if (size(base) > 1 || HAN.test(base)) list.push(rows(`「${w}」を含む語`, mid.slice(0, 3000), langs));
     }
   }
   return { list: list.filter(Boolean), hit: ids.length + verbs.length > 0 };
@@ -414,18 +421,18 @@ async function japanese(q, langs, { loose = true } = {}) {
 
 const zhLine = k => {
   const [a, b = []] = zh.map[k], all = a.length ? a : b;
-  return el('li', {}, el('a', { href: url(k) }, k), ' → ', ...joined(uniq(all.map(i => words.parts(i).k)).slice(0, 6).map(w => link(w))), a.length ? null : el('span', { class: 'say' }, ' 仅供参考'));
+  return el('li', {}, el('a', { href: url(k), lang: 'zh-CN' }, k), ' → ', ...joined(uniq(all.map(i => words.parts(i).k)).slice(0, 6).map(w => link(w))), a.length ? null : el('span', { class: 'say' }, '（参考）'));
 };
 /** 汉和：中文词 → 日语词条 */
 async function fromChinese(q, langs) {
   await loadZh();
   const k = fold(q), hit = own(zh.map, k), list = [];
   if (hit) {
-    list.push(rows(`中文“${q}”对应的日语`, hit[0], langs, { first: 20 }));
-    list.push(rows('参考译词', hit[1] || [], langs, { first: 8, note: noteOf('en_pivot') }));
+    list.push(rows(`中国語「${q}」に当たる日本語`, hit[0], langs, { first: 20 }));
+    list.push(rows('参考訳語', hit[1] || [], langs, { first: 8, note: '英語を介して自動的に対応させた訳語です。参考としてご覧ください。' }));
   }
   const near = zh.keys.filter(x => x !== k && x.includes(k)).map(x => [keyRank(x) - (x.length - k.length) * 6, x]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
-  list.push(group(`含“${q}”的中文词`, near.slice(0, 1000), zhLine, { cls: 'pairs' }));
+  list.push(group(`「${q}」を含む中国語`, near.slice(0, 1000), zhLine, { cls: 'pairs' }));
   return { list: list.filter(Boolean), hit: !!hit || near.length > 0 };
 }
 async function fromPinyin(q) {
@@ -434,8 +441,8 @@ async function fromPinyin(q) {
   const single = chars.filter(x => x.p.includes(s)).sort((a, b) => a.f - b.f || (a.p[0] === s ? 0 : 1) - (b.p[0] === s ? 0 : 1)).map(x => x.c);
   const keys = byPinyin(q, 500);
   const list = [
-    group(`拼音 ${q} 的汉字`, single, c => el('li', {}, link(c)), { first: 30, step: 100, cls: 'words chars' }),
-    group(`拼音 ${q} 的中文词`, keys, zhLine, { first: 20, cls: 'pairs' }),
+    group(`ピンイン ${q} の漢字`, single, c => el('li', {}, link(c)), { first: 30, step: 100, cls: 'words chars' }),
+    group(`ピンイン ${q} の中国語`, keys, zhLine, { first: 20, cls: 'pairs' }),
   ].filter(Boolean);
   return { list, hit: list.length > 0 };
 }
@@ -453,9 +460,9 @@ function englishPage(word, e, langs) {
       el('li', {}, gloss && el('p', { class: 'gloss', lang: 'en' }, gloss), el('ul', { class: 'words' }, ...terms.map(term)))))));
   }
   const add = s => s && a.append(s);
-  add(rows(`英文释义为“${word}”的词`, e.g || [], langs));
-  add(rows(`英文释义里有“${word}”的词`, e.t || [], langs, { first: e.w || e.g ? 6 : 20 }));
-  a.append(el('p', { class: 'out' }, el('a', { href: ENDICT + encodeURIComponent(word), rel: 'noopener' }, '在 EnDict 看英文释义')));
+  add(rows(`英語の意味が「${word}」の語`, e.g || [], langs));
+  add(rows(`英語の意味に「${word}」を含む語`, e.t || [], langs, { first: e.w || e.g ? 6 : 20 }));
+  a.append(el('p', { class: 'out' }, el('a', { href: ENDICT + encodeURIComponent(word), rel: 'noopener' }, 'EnDict で英語の意味を見る')));
   return a;
 }
 /** 英和：这个词本身，加上它的原形（went → go） */
@@ -475,7 +482,7 @@ async function fromEnglish(q, langs) {
   const strong = e && (e.w || e.g);
   const page = () => list.push(englishPage(k, e, langs));
   if (e?.w) page(); // 只有零星释义用到变化形时，原形在前
-  for (const b of bases) list.push(tip(`“${k}”是 `, el('a', { href: url(b.base) }, b.base), ` 的${Labels.form(b.label)}。`), englishPage(b.base, b.e, langs));
+  for (const b of bases) list.push(tip(`「${k}」は `, el('a', { href: url(b.base) }, b.base), ` の${Labels.form(b.label)}です。`), englishPage(b.base, b.e, langs));
   if (e && !e.w) page();
   return { list, hit: !!(strong || bases.length), some: !!e };
 }
@@ -529,7 +536,7 @@ async function suggest() {
   options = list;
   active = -1;
   box.replaceChildren(...options.map((o, n) => {
-    const li = el('li', { id: 'opt' + n, role: 'option', 'aria-selected': 'false', lang: o.note === '英' ? 'en' : o.note === '中' ? undefined : 'ja' }, o.word);
+    const li = el('li', { id: 'opt' + n, role: 'option', 'aria-selected': 'false', lang: o.note === '英' ? 'en' : o.note === '中' ? 'zh-CN' : 'ja' }, o.word);
     if (o.note) li.append(el('span', { class: 'note' }, o.note));
     li.addEventListener('mousedown', ev => ev.preventDefault());
     li.addEventListener('click', () => go(o.word));
@@ -587,8 +594,8 @@ function setMode(m) {
 }
 tabs.addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) setMode(b.dataset.mode); });
 
-const none = (typed, ...more) => el('article', {}, heading(typed, isLatin(typed) ? 'en' : 'ja'), el('p', { class: 'def' }, '没有找到。'), ...more);
-const toAll = text => el('p', {}, text, '，', button('改查全部方向', () => setMode('all')), '。');
+const none = (typed, ...more) => el('article', {}, heading(typed, isLatin(typed) ? 'en' : 'ja'), el('p', { class: 'def' }, '見つかりませんでした。'), ...more);
+const toAll = text => el('p', {}, text, ' ', button('すべての方向で探す', () => setMode('all')));
 
 let seen = 0;
 async function show() {
@@ -601,8 +608,8 @@ async function show() {
     return;
   }
   input.value = typed;
-  document.title = typed + ' · 日语词典';
-  const wait = setTimeout(() => { if (mine === seen && !words) page.replaceChildren(el('p', { class: 'say' }, '正在加载词典……')); }, 200);
+  document.title = typed + ' · 日本語辞書';
+  const wait = setTimeout(() => { if (mine === seen && !words) page.replaceChildren(el('p', { class: 'say' }, '辞書を読み込んでいます……')); }, 200);
   try { await ready; } finally { clearTimeout(wait); }
   if (mine !== seen) return;
 
@@ -614,23 +621,23 @@ async function show() {
     else if (nodes.length) { page.replaceChildren(...nodes); scrollTo(0, 0); shown = true; }
     return true;
   };
-  const late = el('p', { class: 'say' }, '正在查汉和……');
+  const late = el('p', { class: 'say' }, '漢和を検索しています……');
 
   if (isWild(q)) {
-    const list = [rows(`符合“${q}”的词`, words.wild(fold(q)), langs, { first: 40 })].filter(Boolean);
+    const list = [rows(`「${q}」に一致する語`, words.wild(fold(q)), langs, { first: 40 })].filter(Boolean);
     put(list.length ? list : [none(typed)]);
   } else if (m === 'ej') {
     const r = isLatin(q) ? await fromEnglish(q, langs) : { list: [] };
-    put(r.list.length ? r.list : [none(typed, isLatin(q) ? null : toAll('英和方向请输入英文'))]);
+    put(r.list.length ? r.list : [none(typed, isLatin(q) ? null : toAll('英和では英語を入力してください。'))]);
   } else if (m === 'zj') {
     if (isLatin(q)) {
       const r = isPinyin(q) ? await fromPinyin(q) : { list: [] };
-      put(r.list.length ? r.list : [none(typed, toAll('汉和方向请输入中文或拼音'))]);
+      put(r.list.length ? r.list : [none(typed, toAll('漢和では中国語かピンインを入力してください。'))]);
     } else {
       const cards = size(q) === 1 && HAN.test(q) ? await kanjiCards(q, ['zh', 'ja', 'en']) : [];
       const r = await fromChinese(q, langs);
       const list = [...cards, ...r.list];
-      put(list.length ? list : [none(typed, toAll('汉和方向请输入中文或拼音'))]);
+      put(list.length ? list : [none(typed, toAll('漢和では中国語かピンインを入力してください。'))]);
     }
   } else if (isLatin(q)) {
     const en = m === 'all' ? await fromEnglish(q, langs) : { list: [] };
@@ -638,9 +645,9 @@ async function show() {
     const list = [...en.list];
     if (jp.hit && en.hit) {
       // 同一串字母既是英文又是罗马音：英文在前，开头指出日语结果在哪里
-      const at = el('div', { class: 'second' }, el('h2', {}, `日语词条 ${q}`), ...jp.list);
+      const at = el('div', { class: 'second' }, el('h2', {}, `日本語の項目「${q}」`), ...jp.list);
       const heads = uniq([...exact(q), ...Search.romaji(q).flatMap(exact)].map(i => words.parts(i).k)).slice(0, 5);
-      list.unshift(tip('日语：', ...joined(heads.map(k => link(k))), ' ', button('看这些词', () => at.scrollIntoView())));
+      list.unshift(tip('日本語：', ...joined(heads.map(k => link(k))), ' ', button('これらの語を見る', () => at.scrollIntoView())));
       list.push(at);
     } else if (jp.hit) list.unshift(...jp.list);
     else list.push(...jp.list);
@@ -648,7 +655,7 @@ async function show() {
       if (!en.hit && !jp.hit) {
         const r = await fromPinyin(q);
         list.unshift(...r.list);
-      } else list.push(el('p', { class: 'form' }, '也可以当作汉语拼音，', button(`查拼音 ${q}`, () => setMode('zj')), '。'));
+      } else list.push(el('p', { class: 'form' }, '中国語のピンインとしても引けます。', button(`ピンイン ${q} を引く`, () => setMode('zj'))));
     }
     put(list.length ? list : [none(typed)]);
   } else {
@@ -658,9 +665,9 @@ async function show() {
     const list = [...cards, ...jp.list];
     if (!jp.hit && !cards.length) {
       const pieces = size(q) > 1 ? split(q) : [];
-      if (pieces.length) list.push(rows('拆开来查', pieces, langs, { first: 20 }));
+      if (pieces.length) list.push(rows('語に分けて引く', pieces, langs, { first: 20 }));
     }
-    if (!wantZh) put(list.length ? list : [none(typed, m === 'all' ? el('p', {}, '可以换个写法，或用 ? 代替记不清的字，例如 日?語。') : toAll('这个方向没有结果'))]);
+    if (!wantZh) put(list.length ? list : [none(typed, m === 'all' ? el('p', {}, '表記を変えるか、思い出せない字を ? に置き換えてみてください。例：日?語') : toAll('この方向では結果がありません。'))]);
     else {
       // 日语里没有这个词时，汉和结果放在最前面
       const pos = el('div');
@@ -675,7 +682,7 @@ async function show() {
         else if (!r.hit && !jp.hit && !cards.length) page.prepend(none(typed));
       } catch (err) {
         console.warn(err);
-        late.replaceChildren('汉和部分没有加载成功，请检查网络。', button('再试一次', () => show().catch(fail)));
+        late.replaceChildren('漢和のデータを読み込めませんでした。接続を確認してください。', button('もう一度試す', () => show().catch(fail)));
       }
     }
   }
@@ -683,8 +690,8 @@ async function show() {
 
 function fail(err) {
   console.error(err);
-  page.replaceChildren(el('article', {}, el('p', { class: 'def' }, '词典没有加载成功，请检查网络。'),
-    button('再试一次', () => (words ? show() : load().then(show)).catch(fail))));
+  page.replaceChildren(el('article', {}, el('p', { class: 'def' }, '辞書を読み込めませんでした。接続を確認してください。'),
+    button('もう一度試す', () => (words ? show() : load().then(show)).catch(fail))));
 }
 
 addEventListener('hashchange', () => show().catch(fail));
@@ -710,8 +717,8 @@ async function offline() {
   const files = ['words.txt', 'han.json', 'kanji.txt', 'zh-ja.json', ...[['s', meta.starts], ['en', meta.estarts], ['k', meta.kstarts]].flatMap(([d, l]) => l.map((_, n) => `${d}/${n}.json`))]
     .map(f => new URL(`data/${f}?v=${meta.version}`, location.href).href);
   const have = async () => new Set((await (await caches.open(name)).keys()).map(r => r.url));
-  const done = () => { btn.textContent = '已可离线使用'; btn.disabled = true; };
-  btn.textContent = `保存到本机离线使用（${meta.mb} MB）`;
+  const done = () => { btn.textContent = 'オフラインで使えます'; btn.disabled = true; };
+  btn.textContent = `端末に保存してオフラインで使う（${meta.mb} MB）`;
   btn.hidden = false;
   let got = await have();
   if (files.every(u => got.has(u))) return done();
@@ -726,7 +733,7 @@ async function offline() {
         while (todo.length) {
           await cache.add(todo.pop());
           left--;
-          btn.textContent = `正在保存 ${Math.floor(100 * (1 - left / files.length))}%`;
+          btn.textContent = `保存中 ${Math.floor(100 * (1 - left / files.length))}%`;
         }
       }));
       navigator.storage?.persist?.();
@@ -734,7 +741,7 @@ async function offline() {
     } catch (err) {
       console.warn(err);
       btn.disabled = false;
-      btn.textContent = '保存中断，点击继续';
+      btn.textContent = '保存が中断しました。押すと再開します';
     }
   };
   btn.addEventListener('click', save);

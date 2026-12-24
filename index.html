@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="ja">
 <head>
   <!-- GA-START: Google Analytics (removed from Play AAB and children's Android apps) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJJ4GY9FC"></script>
@@ -13,55 +13,55 @@
   <!-- GA-END -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>日语词典 JaDict</title>
-  <meta name="description" content="免费日语词典，收词三十万条，可用日语、罗马音、中文、拼音、英文查询，有日文、中文、英文释义，可离线使用。">
+  <title>日本語辞書 JaDict</title>
+  <meta name="description" content="無料の日本語辞書。30万語以上を収録し、日本語・ローマ字・中国語・ピンイン・英語から引けます。日本語・中国語・英語の意味つき、オフラインでも使えます。">
   <link rel="stylesheet" href="style.css">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#f8f6f1">
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
-  <meta name="apple-mobile-web-app-title" content="日语词典">
+  <meta name="apple-mobile-web-app-title" content="日本語辞書">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
 </head>
 <body>
   <header>
-    <a class="brand" href="#">日语词典</a>
+    <a class="brand" href="#">日本語辞書</a>
     <form id="search" role="search" autocomplete="off">
-      <label class="hide" for="q">输入日语、汉字、罗马音、拼音或英文</label>
-      <input id="q" type="search" placeholder="日语、汉字、罗马音或英文" autocomplete="off" autocapitalize="none"
+      <label class="hide" for="q">日本語・ローマ字・中国語・ピンイン・英語を入力</label>
+      <input id="q" type="search" placeholder="日本語・ローマ字・中国語・英語" autocomplete="off" autocapitalize="none"
         autocorrect="off" spellcheck="false" enterkeyhint="search" autofocus
         role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
-      <button type="submit">查询</button>
-      <ul id="suggest" role="listbox" aria-label="提示" hidden></ul>
+      <button type="submit">検索</button>
+      <ul id="suggest" role="listbox" aria-label="候補" hidden></ul>
     </form>
-    <div id="modes" role="group" aria-label="查询方向">
-      <button type="button" data-mode="all" aria-pressed="true">全部</button>
+    <div id="modes" role="group" aria-label="検索の方向">
+      <button type="button" data-mode="all" aria-pressed="true">すべて</button>
       <button type="button" data-mode="jj" aria-pressed="false">和和</button>
-      <button type="button" data-mode="jz" aria-pressed="false">和汉</button>
+      <button type="button" data-mode="jz" aria-pressed="false">和漢</button>
       <button type="button" data-mode="je" aria-pressed="false">和英</button>
-      <button type="button" data-mode="zj" aria-pressed="false">汉和</button>
+      <button type="button" data-mode="zj" aria-pressed="false">漢和</button>
       <button type="button" data-mode="ej" aria-pressed="false">英和</button>
     </div>
   </header>
   <main id="page">
     <div class="home">
-      <h1>查日语，也用中文、英文查日语</h1>
-      <p>收词三十万条，有日文、中文和英文释义。动词、形容词的变化形可以直接查。</p>
+      <h1>日本語・中国語・英語から引ける日本語辞書</h1>
+      <p>30万語以上を収録。日本語・中国語・英語の意味を載せています。動詞や形容詞は活用形のままで引けます。</p>
       <ul class="try">
-        <li><a href="#食べられなかった" lang="ja">食べられなかった</a> <span>变化形，找到“食べる”</span></li>
-        <li><a href="#taberu">taberu</a> <span>用罗马音查</span></li>
-        <li><a href="#电脑">电脑</a> <span>用中文查日语说法</span></li>
-        <li><a href="#铁">铁</a> <span>简体、繁体、新旧字体都能查单字</span></li>
-        <li><a href="#went">went</a> <span>用英文查日语，词形不限</span></li>
-        <li><a href="#日?語" lang="ja">日?語</a> <span>用 ? 代替一个字，* 代替几个字</span></li>
+        <li><a href="#食べられなかった" lang="ja">食べられなかった</a> <span>活用形から「食べる」を探す</span></li>
+        <li><a href="#taberu">taberu</a> <span>ローマ字で引く</span></li>
+        <li><a href="#电脑" lang="zh-CN">电脑</a> <span>中国語から日本語を引く</span></li>
+        <li><a href="#铁" lang="zh-CN">铁</a> <span>簡体字・繁体字・新旧字体のどれでも漢字を引ける</span></li>
+        <li><a href="#went">went</a> <span>英語から引く。変化形でもよい</span></li>
+        <li><a href="#日?語" lang="ja">日?語</a> <span>? は一字、* は何字かの代わり</span></li>
       </ul>
     </div>
   </main>
   <footer>
-    <a href="about.html">说明与来源</a>
-    <button type="button" id="install" hidden>安装应用</button>
-    <button type="button" id="offline" hidden>保存到本机离线使用</button>
+    <a href="about.html">この辞書について</a>
+    <button type="button" id="install" hidden>アプリをインストール</button>
+    <button type="button" id="offline" hidden>端末に保存してオフラインで使う</button>
   </footer>
-  <noscript><p class="def">查询需要打开 JavaScript。</p></noscript>
+  <noscript><p class="def">検索には JavaScript が必要です。</p></noscript>
   <script src="js/forms.js"></script>
   <script src="js/deinflect.js"></script>
   <script src="js/search.js"></script>

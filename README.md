@@ -1,4 +1,4 @@
-# 日语词典 JaDict
+# 日本語辞書 JaDict
 
 免费的日语词典网站：https://jadict.mrwengkb.com 
 
@@ -9,7 +9,7 @@
 | `js/app.js` | 查询方向、页面、输入提示、离线保存 |
 | `js/search.js` | 词头检索、归一化、罗马音转假名。归一化规则与 `tools/norm.mjs` 相同，要一起改 |
 | `js/deinflect.js` | 日语词形还原，规则自行编写；改后运行 `node tools/test-deinflect.mjs` |
-| `js/labels.js` | 词性、标签的中文名称 |
+| `js/labels.js` | 词性、标签的名称（日语；英文释义一节用英文） |
 | `js/forms.js` | 英文词形还原，复制自 `../EnDict/js/forms.js` |
 | `sw.js` | 离线支持；增删页面脚本时要改里面的 `FILES` |
 | `dict/` | 主数据，所有订正都改这里 |
