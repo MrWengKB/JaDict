@@ -6,7 +6,7 @@
 const CORE = 'jadict-core';
 const DATA = 'jadict-data-';
 const FILES = ['./', 'about.html', 'style.css', 'js/app.js', 'js/forms.js',
-  'manifest.webmanifest', 'favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
+  'manifest.webmanifest', 'favicon.svg?v=2', 'icons/icon-192.png?v=2', 'icons/icon-512.png?v=2', 'icons/apple-touch-icon.png?v=2', 'icons/icon-512-maskable.png?v=2'];
 
 self.addEventListener('install', event => event.waitUntil((async () => {
   const core = await caches.open(CORE);
