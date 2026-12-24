@@ -69,7 +69,7 @@ class Ja(R):
 def japanese(text):
     m = re.search(r'<title>(.*?)</title>\s*<ns>0</ns>', text)
     if not m or '==Japanese==' not in text or not JA.search(m[1]): return []
-    t = m[1]; body = html.unescape(re.split(r'<text[^>]*>', text, maxsplit=1)[-1].split('</text>')[0])
+    t = html.unescape(m[1]); body = html.unescape(re.split(r'<text[^>]*>', text, maxsplit=1)[-1].split('</text>')[0])
     body = re.split(r'(?m)^==\s*Japanese\s*==\s*$', body)[-1]
     body = re.sub(r'<!--.*?-->|<ref[^<>]*/>|<ref[^<>]*>.*?</ref>', '', re.split(r'(?m)^==[^=]', body)[0], flags=re.S)
     kana = bool(KANA.match(t)); out = []; see = []; cur = None; er, ek = [], []; pos = ''
