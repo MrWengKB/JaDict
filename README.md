@@ -1,14 +1,17 @@
 # 日语词典 JaDict
 
-免费的日语词典网站：https://jadict.mrwengkb.com （建设中，还不能查词）
+免费的日语词典网站：https://jadict.mrwengkb.com 
 
-计划支持和和、和汉、和英、汉和、英和五个查询方向，可离线使用（PWA）。纯静态网站，没有服务器程序。
+支持和和、和汉、和英、汉和、英和五个查询方向，可离线使用（PWA）。纯静态网站，没有服务器程序。
 
 | 路径 | 内容 |
 | --- | --- |
-| `js/app.js` | 查询和页面（尚未实现） |
+| `js/app.js` | 查询方向、页面、输入提示、离线保存 |
+| `js/search.js` | 词头检索、归一化、罗马音转假名。归一化规则与 `tools/norm.mjs` 相同，要一起改 |
+| `js/deinflect.js` | 日语词形还原，规则自行编写；改后运行 `node tools/test-deinflect.mjs` |
+| `js/labels.js` | 词性、标签的中文名称 |
 | `js/forms.js` | 英文词形还原，复制自 `../EnDict/js/forms.js` |
-| `sw.js` | 离线支持 |
+| `sw.js` | 离线支持；增删页面脚本时要改里面的 `FILES` |
 | `dict/` | 主数据，所有订正都改这里 |
 | `data/` | 由 `tools/publish.mjs` 从 `dict/` 生成，不要手改 |
 | `tools/publish.mjs` | 校验 `dict/`、生成 `data/` 并输出覆盖率；`data/` 各文件的格式写在开头 |
@@ -58,4 +61,7 @@ node tools/import/merge_dict.mjs --apply $R/dict-new
 
 最后一步只补 `dict/` 缺少的词条和空着的字段，不改已有内容。
 
-进度：第一阶段（仓库与骨架）、第二阶段（数据导入合并）、第三阶段（发布脚本）完成；之后是前端查询与离线验证。
+## 查询地址
+
+`/#词` 直接打开查询结果。中文释义链接到 ChiDict 的 `/#词`，英文释义链接到 EnDict 的 `/#词`。
+
