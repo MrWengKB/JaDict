@@ -22,7 +22,7 @@
 - 中文版 https://zh.wiktionary.org/ ：日语词条的中文释义和例句（`zhwikt`），2010 年由机器人 Wjcdbot 成批导入的日语词条（`zhwikt_bot`），汉语词条的日语译语（`zhwikt_tr`），汉语单字释义（`zhwikt_zh`）。中文一律转成简体
 - 英文版 https://en.wiktionary.org/ ：英文词的日语译词（`dict/en-ja.jsonl`）、JMdict 没有的日语词的英文释义（`enwikt`）
 
-`zhwikt_bot` 的原页面没有注明导入前的出处。
+`zhwikt_bot` 是由机器人导入的内容，版权不明；网站在相关词条里注明这一点。
 
 `src: en_pivot` 的中文不是直接翻译，而是由程序经英文对应得来（借英文版 Wiktionary 和 ChiDict 的英汉部分），仅供参考。
 

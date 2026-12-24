@@ -1,0 +1,13108 @@
+㐂
+㐆	yin
+㐬	liu
+㐮	xiang
+㑨	yu
+㑪	chai
+㒒	pu
+㒵	mao
+㒼	man
+㓁	wang
+㓇
+㓛
+㔟
+㕝
+㕞	shua
+㕣	yan
+㕮	fu
+㖦	dong
+㖨	lu
+㗅	hu
+㗚	li
+㗴	yan
+㘅	xian
+㙊	chang
+㚑
+㚖	gao
+㚙	jia
+㛏	qiu
+㝡	zui
+㝢	yu
+㝫	long
+㝬
+㝵	de
+㞍
+㟁	an
+㟢	qi
+㟨	duan
+㟴	kuai
+㟽	biao
+㠀	dao
+㠯	yi
+㠶	fan
+㡀	bi
+㡜	xie
+㡡	chu
+㣺	xin
+㤗
+㤚	hang
+㥯	yin
+㩮	qian
+㩳	song
+㫖
+㫗	hou
+㫪
+㬎	xian
+㬚	che
+㬜	jin
+㬢
+㭭	ba
+㭷
+㮇	tian
+㮈	nai
+㮍
+㮤
+㮶	shuo
+㯃	qi
+㯍	jiang
+㯰	zhe
+㰏
+㰦	qu
+㳃	cui
+㳒	bian
+㴑	su
+㴞
+㵤	sha
+㶚	ba
+㷀	qiong
+㷔	yan
+㸅	jie
+㸿	du
+㹠	tun
+㹦	diao
+㹨	you
+㺃	gou
+㺔	hai hui
+㽗
+㽲	jiao
+㽵
+㽷	shui
+㾮	huang
+㿉	tui
+㿗	tui
+䀹	ya jie
+䁘	yao
+䂓
+䄅	juan
+䅈	yuan
+䅏	hui
+䅣	huang
+䆴
+䆿	yi
+䇦	ang
+䇮	ren
+䇳
+䈇	zhao
+䈎	ye
+䉤	sou
+䋆
+䋖	yu
+䋝
+䌂	ou
+䌫	lan
+䍃	you yao
+䏮	xi
+䏰	run
+䐈	zhi
+䐗	zhu
+䐜	chen
+䐢	zhu
+䑓	tai
+䑛	chi
+䑶	qian
+䑺
+䒑	cao
+䒳	duo
+䒾	yi
+䓔
+䔈	gong
+䔍
+䔥
+䕃	yin
+䖝	chong
+䖸	e
+䗥	zong
+䗪	zhe
+䘏	xu
+䙁	can
+䙥	ling
+䚡	sai
+䚯	tao
+䜌	luan
+䝤	lao
+䟽
+䠖
+䡄
+䡎	lu
+䢵	yun
+䦰
+䧧	yi
+䧺	xiong
+䨄	yan
+䨩	ling
+䪼	zhuo
+䬻	jian
+䯂	shen ji
+䯊	qia
+䯒	heng
+䯨	he huo qiao
+䰗	jiu
+䰠	shen
+䳄	ci
+䳑	you
+䴇	ling
+䵷	wa
+一	yi	2
+丁	ding zheng	1312
+丂	kao
+七	qi	115
+丄	shang
+丅	xia
+万	wan mo	375
+丈	zhang	1375
+三	san	14
+上	shang	35
+下	xia jia	97
+丌	ji
+不	bu fou fu	101
+与	yu	308
+丏	mian
+丐	gai
+丑	chou	2305
+丒	chou
+且	qie ju cu
+丕	pi bu
+世	shi	135
+丗	shi
+丘	qiu	1405
+丙	bing
+丞	cheng zheng
+丟	diu
+両	liang	247
+丣	you
+两	liang
+並	bing	599
+丨	gun
+丩	jiu
+个	ge gan
+丫	ya
+丬	qiang
+中	zhong	11
+丮	ji
+丯	jie
+丰	feng
+丱	guan
+串	chuan guan	2139
+丵	zhuo
+丶	zhu
+丸	wan	542
+丹	dan	1402
+主	zhu	95
+丼	dan jing	2088
+丿	pie
+乀	fu
+乁	yi
+乂	yi
+乃	nai	1978
+乄	wu
+久	jiu	688
+乇	tuo zhe
+么	me yao ma mo
+之	zhi	1318
+乍	zha za zuo
+乎	hu
+乏	fa	1646
+乑	yin
+乕	hu
+乖	guai
+乗	cheng sheng	377
+乘	cheng sheng
+乙	yi	1841
+乚	yin
+乜	nie mie
+九	jiu	55
+乞	qi	2478
+也	ye	1404
+乢	gai
+乣	jiu
+乨	shi
+乩	ji
+乱	luan	755
+乳	ru	1289
+乴	xue
+乵	yan
+乹	gan
+乾	qian gan	1453
+乿	zhi
+亀	gui	1353
+亂	luan
+亅	jue
+了	le liao	792
+予	yu xie shu zhu	180
+争	zheng	271
+亊	shi
+事	shi zi	18
+二	er	9
+亍	chu
+于	yu xu wu yi
+云	yun
+互	hu	914
+五	wu	31
+井	jing	339
+亖	si
+亗	sui
+亘	gen xuan	1728
+亙	gen xuan
+些	xie suo
+亜	ya	1509
+亝	qi
+亞	ya wu
+亟	ji qi
+亠	tou
+亡	wang wu	661
+亢	kang gang geng
+交	jiao	178
+亥	hai jie
+亦	yi
+亨	heng peng xiang	1952
+享	xiang	1893
+京	jing	74
+亭	ting	1627
+亮	liang	1821
+亯	xiang
+亰	jing
+亳	bo
+亶	dan chan zhan
+亹	wei men
+人	ren	5
+亻	ren
+亼	ji
+什	shi shen
+仁	ren	1332
+仂	le li
+仃	ding
+仄	ze
+仆	pu
+仇	chou qiu	2322
+仈	ba
+今	jin	49
+介	jie	617
+仍	reng
+从	cong zong song
+仏	fo fu bi bo	819
+仐	san
+仔	zai zi
+仕	shi	439
+他	ta tuo	543
+仗	zhang
+付	fu	322
+仙	xian	1157
+仚	xian
+仛	tuo
+仞	ren
+仟	qian
+仠	gan
+仡	yi ge wu
+仢	bo
+代	dai	66
+令	ling lian	804
+以	yi	126
+仨	sa
+仫	mu
+仭	ren
+仮	jia xia ge fan	1039
+仯	chao
+仰	yang ang	1573
+仱	qian
+仲	zhong	919
+仳	pi
+仵	wu
+件	jian	212
+价	jia jie ga
+任	ren	217
+份	fen bin
+仾	di
+仿	fang pang bang
+伀	zhong
+企	qi	278
+伂	pei
+伃	yu xu
+伈	xin
+伉	kang gang
+伊	yi	703
+伋	ji
+伌	ai
+伍	wu	1881
+伎	ji qi zhi
+伏	fu	1604
+伐	fa	1816
+休	xiu xu	642
+伒	jin
+伕	fu
+伖	tang
+众	zhong
+伙	huo
+会	hui kuai kuo	4
+伜	cui
+伝	chuan yun	416
+伮	nu
+伯	bo bai ba	1741
+估	gu
+伱	ni
+伳	xie
+伴	ban pan	886
+伵	xu
+伶	ling
+伷	zhou
+伸	shen	730
+伹	qu
+伺	si ci	2209
+伻	beng peng
+似	si shi	923
+伽	ga qie jia	2323
+伾	pi
+佀	si
+佂	zheng
+佃	dian tian	2193
+但	dan tan yan	2404
+佇	zhu
+佈	bu
+佉	qu
+佋	zhao
+佌	ci
+位	wei li	276
+低	di	435
+住	zhu	270
+佐	zuo	474
+佑	you	2250
+佒	yang
+体	ti ben	88
+佔	zhan dian
+何	he	340
+佖	bi
+佗	tuo ta yi
+佘	she
+余	yu xu tu	680
+佚	yi die
+佛	fo fu bi bo
+作	zuo	103
+佝	gou kou
+佞	ning
+佟	tong
+你	ni
+佣	yong chong
+佤	wa
+佩	pei
+佪	hui
+佬	lao
+佮	ge
+佯	yang
+佰	bai mo
+佱	fa
+佳	jia	1643
+併	bing	966
+佶	ji
+佷	hen
+佸	huo
+佹	gui
+佺	quan
+佻	tiao diao yao zhao
+佼	jiao
+佽	ci
+佾	yi
+使	shi	219
+侁	shen
+侂	tuo
+侃	kan
+侄	zhi
+侅	gai
+來	lai
+侈	chi
+侉	kua
+侊	guang
+例	li	399
+侌	yin
+侍	shi	1939
+侎	mi
+侏	zhu zhou
+侐	xu
+侑	you
+侒	an
+侓	lu
+侔	mou
+侖	lun
+侗	dong tong
+侘	cha
+侙	chi
+侚	xun
+供	gong	313
+依	yi	906
+侞	ru
+侟	cun
+侠	xia	2385
+価	jia si	250
+侫	ning
+侭	jin
+侮	wu	2004
+侯	hou	2363
+侲	zhen
+侵	qin	1025
+侶	lv
+侷	ju
+侹	ting
+侻	tui
+侼	bo
+侽	nan
+侾	xiao
+便	bian pian	729
+俀	tui
+俁	yu
+係	xi ji	232
+促	cu	998
+俄	e
+俅	qiu
+俆	xu
+俈	ku
+俉	wu
+俊	jun	1007
+俋	yi
+俌	fu
+俍	liang
+俎	zu
+俏	qiao xiao
+俐	li
+俑	yong
+俒	hun
+俔	qian
+俗	su	1610
+俘	fu
+俚	li
+俛	fu
+俜	ping
+保	bao	146
+俟	si qi
+俠	xia
+信	xin shen	208
+俢	xiu
+俣	yu	1585
+俤	di
+俥	ju che
+俦	chou dao
+修	xiu you di tiao	603
+俯	fu tiao
+俰	huo
+俱	ju
+俲	xiao
+俳	pai	1137
+俵	biao	1481
+俶	chu ti
+俸	feng	1834
+俺	an	1946
+俼	yu
+俽	xin
+俾	bi
+俿	hu
+倀	chang
+倁	zhi
+倂	bing
+倄	yao
+倅	cui
+倆	liang lia
+倇	wan
+倉	cang chuang	1114
+倊	zong
+個	ge gan	451
+倌	guan
+倍	bei pei	714
+倎	tian
+倏	shu
+倐	shu
+們	men
+倒	dao	791
+倓	tan
+倔	jue
+倖	xing
+倗	peng
+倘	tang chang
+候	hou	510
+倚	yi ji
+倛	qi
+倜	ti zhou
+倝	gan
+倞	jing
+借	jie	932
+倡	chang
+倢	jie
+倣	fang pang bang	2454
+値	zhi	518
+倥	kong
+倦	juan
+倧	zong
+倨	ju
+倩	qian qing
+倪	ni
+倫	lun	1322
+倬	zhuo
+倭	wo wei	2098
+倮	luo
+倰	leng
+倲	dong
+倳	zi
+倵	wu
+倶	ju	1842
+倹	jian	2479
+倻	ye
+偀	ying
+偁	cheng chen
+偂	qian
+偃	yan
+偅	zhong
+偆	chun
+假	jia xia ge
+偈	ji jie qi
+偉	wei	1639
+偊	yu
+偌	ruo
+偎	wei
+偏	pian bian	1340
+偐	yan
+偑	feng
+偒	tang
+偓	wo
+偕	xie	2466
+偖	che
+偗	sheng
+偙	di
+做	zuo
+停	ting	733
+偟	huang
+偠	yao
+偢	qiao chou
+偣	yan
+健	jian qian	572
+偦	xu
+偧	zha
+偪	bi fu
+偬	zong cong
+偭	mian
+偰	xie
+偱	xun
+偲	cai si	2350
+側	ce ze zhai	216
+偵	zhen	1857
+偶	ou yu	1602
+偸	tou
+偽	wei	1171
+傀	gui kui
+傁	sou
+傃	su
+傄	xia
+傅	fu
+傆	yuan
+傈	li
+傊	yun
+傍	bang pang beng	1660
+傎	dian
+傏	tang
+傐	hao
+傑	jie	1926
+傒	xi
+傓	shan
+傔	qian
+傕	jue
+傖	chen cang
+傘	san	1694
+備	bei	356
+傚	xiao
+傛	yong
+傜	yao
+傞	suo
+傟	yang
+傠	fa
+傡	bing
+傢	jia
+傣	dai
+傪	can
+催	cui	536
+傭	yong chong
+傯	zong cong
+傰	beng peng
+傱	song
+傲	ao
+傳	chuan zhuan
+傴	yu
+債	zhai	728
+傷	shang	845
+傹	jing
+傺	chi
+傻	sha
+傽	zhang
+傾	qing	938
+僀	di
+僂	lv lou liu
+僃	bei
+僄	piao
+僅	jin
+僇	lu
+僉	qian
+僊	xian
+僌	ying
+働	dong	417
+僎	zhuan
+像	xiang	856
+僐	shan
+僑	qiao	2044
+僓	tui
+僔	zun
+僕	pu	1236
+僖	xi
+僘	chang
+僙	guang
+僚	liao lao	709
+僜	cheng
+僝	zhuan zhan chan
+僞	wei
+僟	ji
+僡	hui
+僢	chuan
+僣	tie
+僤	dan
+僥	yao jiao
+僦	jiu
+僧	seng	1724
+僨	fen
+僩	xian
+僭	jian
+僮	tong zhuang
+僯	lin
+僱	gu hu
+僲	xian
+僳	su
+僵	jiang
+僶	min
+價	jia jie ga
+僺	qiao
+僻	pi
+僾	ai
+儀	yi	739
+儁	jun
+儂	nong
+儃	chan
+億	yi	716
+儆	jing
+儇	xuan
+儈	kuai
+儉	jian
+儋	dan
+儌	jiao
+儍	sha
+儎	zai
+儐	bin pin
+儒	ru	2162
+儔	chou dao
+儕	chai
+儖	lan
+儗	ni
+儘	jin
+儙	qian
+儚	meng
+儛	wu
+儜	ning
+儝	qiong
+儞	ni
+償	chang	854
+儡	lei
+儣	kuang
+儧	zan
+儨	zhi
+優	you	334
+儬	qing
+儭	chen
+儯	teng
+儱	long
+儲	chu	2442
+儳	chan
+儴	rang
+儵	shu
+儷	li
+儸	luo
+儹	zan
+儺	nuo
+儻	tang
+儼	yan
+儿	er ren ni
+兀	wu
+允	yun	2358
+兂	zan
+元	yuan	192
+兄	xiong kuang	1219
+充	chong	949
+兆	zhao	1174
+兇	xiong
+先	xian	173
+光	guang	527
+兊	dui
+克	ke kei	1333
+兌	dui
+免	mian wen	1080
+兎	tu
+兏	chang
+児	er	679
+兒	er ren ni
+兓	jin
+兔	tu chan
+兕	si
+兗	yan
+兘	shi
+党	dang tang zhang	39
+兜	dou	2034
+兟	shen
+兠	dou
+兢	jing
+兤	huang
+入	ru	56
+兦	wang
+全	quan	75
+兩	liang
+兪	yu
+八	ba	92
+公	gong	118
+六	liu lu	93
+兮	xi
+共	gong hong	174
+关	guan wan
+兵	bing	522
+其	qi ji	1930
+具	ju	629
+典	dian tian	1055
+养	yang
+兼	jian	1164
+兾	ji
+冀	ji
+冂	jiong
+冃	mao
+冄	ran
+内	nei na rui	44
+円	yuan	69
+冉	ran nan
+冊	ce	1313
+冋	jiong
+册	ce
+再	zai	275
+冎	gua
+冏	jiong
+冐	mao
+冑	zhou
+冒	mao mo	1317
+冓	gou
+冕	mian
+冖	mi
+冗	rong	1782
+冘	yin you
+写	xie	453
+冝	yi
+冠	guan	1503
+冡	meng
+冢	zhong
+冣	ju
+冤	yuan	2382
+冥	ming mian	2349
+冦	kou
+冨	fu	1906
+冩	xie
+冪	mi
+冫	bing
+冬	dong	1090
+冭	tai
+冰	bing
+冱	hu
+冲	chong
+决	jue xue que
+冴	hu	2341
+况	kuang
+冶	ye
+冷	leng ling	667
+冸	pan
+冺	min
+冼	xian sheng
+冽	lie
+冾	qia
+冿	jian
+凂	mei
+凃	tu
+凄	qi qian	2313
+凅	gu
+准	zhun	1441
+凈	jing cheng
+凉	liang
+凊	qing
+凋	diao
+凌	ling	2423
+凍	dong	1284
+减	jian
+凑	cou
+凒	ai
+凓	li
+凕	ming
+凖	zhun
+凘	si
+凛	lin
+凜	lin
+凝	ning	1712
+凞	xi
+几	ji qi
+凡	fan	1730
+凢	fan
+凥	ju
+処	chu	547
+凧	zheng	2117
+凩	mu
+凪	zhi
+凭	ping
+凮	feng
+凰	huang
+凱	kai	2293
+凲	gan
+凳	deng
+凴	ping
+凵	qian
+凶	xiong	1673
+凷	kuai
+凸	tu	2143
+凹	ao wa	2206
+出	chu	13
+函	han	1781
+凾	han
+刀	dao	1794
+刁	diao
+刂	dao
+刃	ren	1763
+刄	ren
+刅	chuang
+分	fen	24
+切	qie	324
+刈	yi	1738
+刊	kan	855
+刋	qian
+刎	wen
+刑	xing	864
+划	hua
+刓	wan
+刔	jue
+刕	li
+刖	yue
+列	lie	927
+刘	liu
+初	chu	152
+刢	ling
+判	pan	197
+別	bie	214
+刧	jie
+刨	pao bao
+利	li	203
+刪	shan
+刮	gua
+到	dao	1032
+刱	chuang
+刲	kui
+刳	ku
+刵	er
+制	zhi	108
+刷	shua	1352
+券	quan xuan	583
+刹	sha cha
+刺	ci qi	1031
+刻	ke	866
+刼	jie
+剃	ti	2411
+剄	jing
+剅	lou
+則	ze zhi	753
+剉	cuo
+削	xue xiao qiao shao	814
+剋	ke kei
+剌	la
+前	qian jian	27
+剏	chuang
+剔	ti
+剕	fei
+剖	pou	1918
+剗	chan
+剘	qi
+剚	zi
+剛	gang	1576
+剜	wan
+剝	bao bo pu
+剞	ji
+剟	duo
+剠	qing
+剡	yan shan
+剣	jian	1305
+剤	ji	1151
+剥	bao bo pu	2383
+剦	yan
+剩	sheng
+剪	jian
+剬	duan
+剮	gua
+副	fu pi	360
+剰	sheng	1448
+剱	jian
+割	ge	318
+剳	da
+剴	kai ai
+創	chuang	741
+剷	chan
+剸	tuan
+剹	lu
+剽	piao biao
+剿	jiao chao
+劀	gua
+劂	jue
+劃	hua
+劄	zha
+劅	zhuo
+劇	ju	662
+劈	pi
+劉	liu	1947
+劊	gui
+劌	gui
+劍	jian
+劑	ji
+劒	jian
+劓	yi
+劔	jian
+劕	zhi
+劖	chan
+劗	jian
+劘	mo
+劚	zhu
+力	li	62
+劜	ya
+功	gong	857
+加	jia	130
+劣	lie	1620
+劤	jin
+劥	keng
+劦	xie
+劧	zhi
+助	zhu chu	397
+努	nu	749
+劫	jie
+劬	qu
+劭	shao
+劯	zhu
+劰	mo
+励	li	1254
+労	lao	398
+劵	juan
+劶	kou
+劷	yang
+劸	wa
+効	xiao	538
+劺	mou
+劻	kuang
+劼	jie
+劽	lie
+劾	he kai	2085
+勀	ke
+勁	jin jing
+勃	bo bei
+勄	min
+勅	chi	2157
+勆	lang
+勇	yong	1319
+勈	yong
+勉	mian	1066
+勊	ke
+勌	juan
+勍	qing
+勏	bu
+勐	meng
+勑	chi
+勒	le lei
+勔	mian
+動	dong	73
+勖	xu
+勗	xu
+勘	kan	1494
+務	wu mao	111
+勛	xun
+勜	weng
+勝	sheng xing qing	185
+勞	lao liao
+募	mu bo	809
+勠	lu
+勡	piao
+勢	shi	260
+勣	ji
+勤	qin	830
+勥	qiang jiang
+勦	chao
+勧	quan	1068
+勨	xiang
+勩	yi
+勪	jue
+勬	juan
+勰	xie
+勱	mai
+勲	xun	1513
+勳	xun
+勴	lv lü
+勵	li
+勶	che
+勷	rang
+勸	quan
+勹	bao
+勺	shao zhuo
+勻	yun
+勾	gou
+勿	wu mo
+匀	yun
+匁	liang wen
+匂	xiong	2213
+匃	gai
+包	bao pao fu	954
+匆	cong
+匇	yi
+匈	xiong
+匊	ju
+匋	tao yao
+匌	ge
+匍	pu
+匏	pao
+匐	fu
+匑	gong
+匓	jiu
+匕	bi
+化	hua e	89
+北	bei	153
+匘	nao
+匙	shi chi
+匚	fang
+匛	jiu
+匜	yi
+匝	za
+匞	jiang
+匟	kang
+匠	jiang	1718
+匡	kuang wang	2176
+匣	xia
+匤	qu
+匥	fan
+匧	qie
+匨	zang
+匩	kuang
+匪	fei fen
+匫	hu
+匬	yu
+匭	gui
+匯	hui
+匰	dan
+匱	kui gui
+匲	lian
+匳	lian
+匵	du
+匸	xi
+匹	pi	1384
+区	qu ou gou kou qiu	137
+医	yi	437
+匼	ke
+匽	yan
+匾	bian
+匿	ni te	2024
+區	qu ou gou kou qiu
+十	shi	8
+卂	xun
+千	qian	195
+卅	sa
+卆	zu
+升	sheng	2077
+午	wu	154
+卉	hui
+半	ban	224
+卋	shi
+卌	xi
+卍	wan
+卑	bei bi pi ban	2003
+卒	zu cu cui zuo	772
+卓	zhuo	1348
+協	xie	121
+南	nan na	341
+単	dan	586
+卙	ji
+博	bo	794
+卛	shuai
+卜	bo bu pu
+卞	bian
+占	zhan tie chan dian	694
+卡	ka qia
+卣	you
+卥	xi
+卦	gua
+卧	wo
+卩	jie
+卬	kuang yang ang
+卭	qiong
+卮	zhi
+卯	mao	2400
+印	yin	682
+危	wei	606
+卲	yu shao
+即	ji	1167
+却	que xi	959
+卵	luan kun	1342
+卷	juan quan gun
+卸	xie	1520
+卹	xu su
+卺	jin
+卻	que
+卽	ji
+卾	e
+卿	qing	2138
+厂	chang an han
+厃	wei
+厄	e	2123
+厇	zhe
+厈	han
+厎	di
+厓	ya ai
+厔	zhi
+厖	mang
+厘	li xi lai	1835
+厙	she
+厚	hou	768
+厝	cuo
+原	yuan	172
+厠	ce
+厡	yuan
+厤	li
+厥	jue
+厦	sha xia	2381
+厨	chu	2425
+厩	jiu
+厪	jin
+厫	ao
+厭	yan ya yi
+厮	si
+厯	li
+厰	chang
+厲	li lai
+厳	yan	638
+厴	yan
+厵	yuan
+厶	si mou
+厷	gong
+厸	miao lin
+厺	qu
+去	qu ju	440
+厽	lei
+叀	zhuan
+参	can shen cen san	201
+參	can shen cen san
+叅	can
+又	you	1874
+叉	cha
+及	ji	544
+友	you	622
+双	shuang	1029
+反	fan pan	191
+収	shou	337
+叏	guai
+叒	ruo
+叓	shi
+叔	shu chu	1950
+叕	zhuo
+取	qu	122
+受	shou	136
+叙	xu	1954
+叚	jia xia
+叛	pan
+叝	ji
+叞	wei
+叟	sou
+叠	die
+叡	rui
+叢	cong	2436
+口	kou	284
+古	gu ku	509
+句	ju gou qu jiu	1244
+另	ling
+叧	gua
+叨	dao tao
+叩	kou	2316
+只	zhi qi	2288
+叫	jiao	1426
+召	zhao shao	1540
+叭	ba pa
+叮	ding
+可	ke	314
+台	tai yi si	262
+叱	chi	2255
+史	shi	511
+右	you	602
+叴	qiu
+叵	po
+叶	ye xie she	2312
+号	hao	585
+司	si	759
+叺	chi
+吁	yu xu
+吂	mang
+吃	chi qi kai
+各	ge	243
+合	he ge qia	41
+吉	ji	711
+吊	diao di	2475
+吋	cun
+同	tong	15
+名	ming	177
+后	hou xiang	1583
+吏	li
+吐	tu	1674
+向	xiang	182
+吒	zha
+吓	xia he
+吚	yi
+君	jun	947
+吝	lin
+吞	tun tian
+吟	yin jin	1956
+吠	fei
+吡	bi pi
+吤	jie
+否	fou pi	561
+吧	ba
+吨	dun
+吩	fen
+吪	e
+含	han	466
+听	ting yin
+吭	keng hang
+吮	shun xuan
+启	qi
+吱	zi zhi
+吴	wu yu
+吵	chao
+吶	na ne
+吸	xi	1054
+吹	chui	1133
+吻	wen
+吼	hou
+吽	ou hong
+吾	wu yu ya	1828
+呀	ya xia
+呂	lv	2055
+呃	e ai
+呄	ge
+呆	dai ai	1848
+呇	men qi
+呈	cheng	1571
+呉	wu	1729
+告	gao ju	188
+呍	hong
+呎	chi
+呏	sheng
+呑	tun	2362
+呕	ou xu
+呞	shi
+呟	juan
+呢	ne ni
+呤	ling
+呦	you
+呧	di
+周	zhou	562
+呩	shi
+呪	zhou	2131
+呫	tie
+呬	xi
+呭	yi
+呮	qi
+呰	zi
+呱	gua gu
+味	wei mei	442
+呴	xu hou gou
+呵	he a ke ha
+呶	nao nu
+呷	ga xia
+呻	shen
+呼	hu he	498
+命	ming man	465
+呿	qu
+咀	ju zui
+咁	han
+咃	tuo
+咄	duo
+咅	pou
+咆	pao
+咈	fu
+咉	yang
+咊	he
+咋	za zha ze
+和	he huo hu	124
+咍	hai
+咎	jiu gao
+咏	yong
+咐	fu
+咑	da
+咒	zhou
+咕	gu
+咖	ka ga
+咜	tuo
+咟	huo
+咠	qi
+咡	er
+咢	e
+咤	zha cha
+咥	xi
+咦	yi
+咧	lie
+咨	zi
+咩	mie
+咪	mi
+咫	zhi
+咬	yao jiao
+咭	ji xi qia
+咮	zhou
+咯	ge ka luo lo
+咱	zan za
+咲	xiao	1534
+咳	ke hai gai
+咷	tao
+咸	xian jian	2345
+咹	e an n
+咺	xuan
+咻	xiu xu
+咼	guo wai he wo wa gua
+咽	yan ye yuan
+咾	lao
+咿	yi
+哀	ai	1715
+品	pin	225
+哂	shen
+哃	tong
+哄	hong xiang gong
+哆	duo chi
+哇	wa hua
+哈	ha he
+哉	zai
+哊	you
+响	xiang
+哎	ai
+哘	xing
+哠	hao
+員	yuan yun	54
+哢	long
+哥	ge
+哦	o e
+哨	shao xiao sao qiao	1999
+哩	li ying
+哪	na nei ne nai
+哬	he
+哭	ku
+哮	xiao
+哯	xian
+哱	po ba bo
+哲	zhe	1093
+哳	zha
+哶	mie
+哺	bu	2461
+哼	heng
+哽	geng
+哾	shuo
+哿	ge jia
+唀	you
+唁	yan
+唄	bei bai	2051
+唅	han
+唆	suo	1278
+唇	chun	1992
+唈	yi
+唉	ai
+唌	xian yan
+唍	wan
+唎	li
+唏	xi
+唐	tang	1727
+唔	ng m wu n
+唕	zao
+唖	ya
+唪	feng beng
+唫	jin
+售	shou
+唯	wei	1292
+唱	chang	1123
+唲	er
+唳	li
+唵	an
+唶	ze
+唸	nian
+唹	yu
+唻	lai
+唼	sha qie za
+唽	xi
+唾	tuo
+啀	ai
+啁	zhou zhao tiao
+啄	zhuo zhou	2463
+啅	zhuo
+商	shang	413
+啇	di
+啉	lin lan
+啊	a
+啌	xiang qiang
+啍	tun
+問	wen	64
+啐	cui qi za zu
+啑	sha
+啓	qi	1403
+啖	dan
+啗	dan
+啘	ye
+啚	bi
+啛	cui
+啜	chuo chuai
+啝	he
+啞	ya e
+啠	zhe
+啡	fei
+啣	xian
+啤	pi
+啦	la
+啻	chi
+啼	ti
+啽	an
+啾	jiu
+啿	dan
+喀	ka
+喁	yong yu
+喂	wei
+喃	nan
+善	shan	765
+喆	zhe
+喇	la
+喈	jie
+喉	hou	2390
+喊	han
+喋	die zha	2403
+喎	wai
+喏	nuo re
+喑	yin
+喒	za
+喓	yao
+喔	wo o
+喗	yun
+喘	chuan	2449
+喙	hui
+喚	huan	1120
+喜	xi chi	769
+喝	he ye	1858
+喞	ji
+喟	kui
+喣	xu
+喤	huang
+喧	xuan	2249
+喨	liang
+喩	yu
+喪	sang	885
+喫	chi qi kai	1347
+喬	qiao jiao	1962
+喭	yan
+單	dan shan chan
+喰	can
+喲	yo
+営	ying	303
+喿	zao
+嗁	ti
+嗃	he
+嗄	a sha xia
+嗅	xiu	2480
+嗆	qiang cheng
+嗇	se
+嗉	su
+嗋	xie
+嗌	ai yi wo
+嗎	ma
+嗑	ke he xia
+嗒	da ta
+嗓	sang
+嗔	chen tian
+嗗	wa
+嗘	ji
+嗚	wu
+嗛	qian
+嗜	shi	2465
+嗝	ge
+嗞	zi
+嗟	jie
+嗢	wa
+嗣	si	2310
+嗤	chi
+嗩	suo
+嗶	bi
+嗷	ao
+嗹	lian
+嗽	sou shuo shu
+嗾	sou
+嗿	tan
+嘅	kai
+嘆	tan	1584
+嘇	shan
+嘈	cao
+嘉	jia	1553
+嘊	ai
+嘍	lou
+嘎	ga
+嘏	gu jia
+嘐	xiao
+嘑	hu
+嘒	hui
+嘔	ou xu
+嘖	ze
+嘗	chang
+嘘	xu shi	2235
+嘙	po
+嘛	ma
+嘨	xiao
+嘩	hua
+嘬	chuai zuo
+嘯	xiao chi
+嘰	ji
+嘱	zhu	1903
+嘲	chao zhao
+嘳	kui
+嘴	zui
+嘵	xiao
+嘶	si
+嘷	hao
+嘸	fu wu m mo
+嘹	liao
+嘻	xi
+嘼	chu
+嘽	tan chan tuo
+嘿	hei mo
+噀	xun
+噁	e
+噂	zun	2298
+噃	fan
+噄	chi
+噆	zan
+噇	chuang
+噉	dan
+噋	tun
+噌	ceng cheng
+噍	jiao jiu
+噎	ye yi sha
+噏	xi
+噐	qi
+噓	xu
+噔	deng
+噛	nie	2399
+噞	yan
+噠	da
+噡	zhan
+噢	o yu ao
+噣	zhou
+噤	jin
+噦	yue hui
+器	qi	525
+噩	e
+噪	zao
+噫	yi ai
+噬	shi
+噭	jiao qiao chi
+噯	ai
+噱	xue jue
+噲	kuai kuo hui wei
+噴	pen fen	1270
+噵	dao
+噶	ga ge
+噸	dun
+噺	xin	2308
+嚀	ning
+嚄	huo o
+嚅	ru
+嚆	hao
+嚇	xia he	2141
+嚈	ye
+嚊	pi
+嚋	chou
+嚌	ji jie zhai
+嚏	ti
+嚔	ti
+嚕	lu
+嚙	nie
+嚚	yin
+嚝	hong
+嚞	zhe
+嚟	li
+嚠	liu
+嚢	nang
+嚥	yan
+嚦	li
+嚧	lu
+嚨	long
+嚩	po mo
+嚫	chen
+嚬	pin
+嚭	pi
+嚮	xiang
+嚱	xi
+嚲	duo
+嚳	ku
+嚴	yan
+嚶	ying
+嚷	rang
+嚼	jiao jue
+嚾	huan
+囀	zhuan
+囁	nie
+囂	xiao
+囃	ran	2275
+囅	chan
+囈	yi
+囉	luo
+囊	nang
+囋	za zan
+囌	su
+囍	xi
+囎	zen
+囏	jian
+囐	za
+囑	zhu
+囓	nie
+囗	wei
+囘	hui
+囙	yin
+囚	qiu	2107
+四	si	47
+囜	nin
+囝	jian nan
+回	hui	50
+囟	xin
+因	yin	636
+囡	nan
+団	tuan	213
+囤	dun tun
+囥	kang
+囦	yuan
+囧	jiong
+囨	pian
+囫	hu
+园	yuan wan
+囮	e
+困	kun	843
+囱	cong
+囲	wei tong	771
+図	tu	539
+囶	guo
+囷	qun
+囹	ling
+固	gu	750
+国	guo	3
+囿	you
+圀	guo
+圁	yin
+圂	hun
+圃	pu
+圄	yu
+圇	lun
+圈	quan juan
+圉	yu
+圊	qing
+國	guo
+圌	chuan chui
+圍	wei
+圏	quan juan	1216
+圑	pu
+園	yuan wan	628
+圓	yuan
+圕	tu
+圖	tu
+團	tuan
+圚	hui
+圛	yi
+圜	huan yuan
+圝	luan
+土	tu du cha	307
+圠	ya
+圡	tu
+圢	ting
+圣	sheng
+圤	pu
+圥	lu
+圦	kuai
+圧	ya	718
+在	zai	211
+圩	xu wei yu
+圪	ge yi
+圬	wu
+圭	gui	1837
+圮	pi
+圯	yi
+地	di de	40
+圳	zhen
+圴	zhuo
+圷	xia
+圸	shan
+圻	qi yin
+圽	mo
+圾	ji
+圿	jia
+址	zhi
+坂	ban	865
+坅	qin
+坆	mei
+均	jun yun	715
+坊	fang	1832
+坌	ben
+坍	tan
+坎	kan
+坏	huai pei pi hui
+坐	zuo	2337
+坑	keng kang gang	2040
+坒	bi
+坡	po
+坢	pan ban
+坤	kun
+坥	qu
+坦	tan
+坧	zhi
+坨	tuo
+坩	gan
+坪	ping	1823
+坫	dian zhen
+坭	ni
+坮	tai
+坯	pi
+坰	jiong
+坱	yang
+坳	ao
+坴	lu
+坵	qiu
+坷	ke
+坹	xue
+坺	ba
+坻	di chi
+坼	che
+坾	zhu
+坿	fu
+垁	zhi
+垂	chui	1720
+垃	la
+垈	dai
+垉	pao
+型	xing	482
+垌	dong tong
+垓	gai
+垔	yin
+垕	hou
+垗	zhao
+垙	guang
+垚	yao
+垜	duo
+垝	gui
+垞	cha
+垟	yang
+垠	yin
+垡	fa
+垢	gou
+垣	yuan	1539
+垤	die
+垧	shang jiong
+垨	shou
+垩	e sheng
+垪	bing
+垬	hong
+垰	ka
+垳	hang
+垸	yuan
+垽	yin
+埀	chui
+埃	ai
+埆	que
+埇	yong
+埈	jun
+埋	mai man	1110
+埌	lang
+城	cheng	795
+埏	shan yan
+埒	lie
+埓	lie
+埔	pu bu
+埕	cheng
+埖	hua
+埗	bu
+埜	ye
+埝	nian dian
+埞	di
+域	yu	396
+埠	bu
+埡	ya
+埣	sui
+埤	pi bei bi
+埦	wan
+埧	ju
+埩	zheng
+埭	dai
+埰	cai
+埴	zhi	2150
+埵	duo
+埶	yi
+執	zhi	800
+埸	yi
+培	pei pou	1431
+基	ji	241
+埻	zhun
+埼	qi	971
+埽	sao
+埾	ju
+埿	ni
+堀	ku jue	1285
+堂	tang	1010
+堃	kun
+堄	ni
+堅	jian	1049
+堆	dui zui	2184
+堈	gang
+堉	yu
+堊	e
+堋	peng beng
+堌	gu
+堍	tu
+堕	duo hui	2087
+堙	yin
+堛	bi
+堝	guo wo
+堞	die
+堟	zhuan
+堠	hou
+堡	bao bu pu
+堤	di shi	1658
+堦	jie
+堧	ruan
+堪	kan	1953
+堭	huang
+堯	yao
+堰	yan	1913
+報	bao fu	167
+堲	ji
+場	chang shang	52
+堵	du zhe
+堹	zhong
+堺	jie	1846
+堽	gang
+堿	kan jian
+塀	ping	1991
+塁	lei	651
+塉	ji
+塊	kuai	1800
+塋	ying
+塌	ta da
+塍	cheng
+塏	kai
+塐	su
+塑	su
+塒	shi
+塔	ta	1708
+塕	weng
+塗	tu du chu ye	1414
+塘	tang
+塙	que	2340
+塚	zhong	869
+塞	sai se
+塟	zang
+塡	tian
+塢	wu
+塤	xun
+塧	ai
+塨	gong
+塩	yan	1148
+填	tian zhen chen zhi
+塰	hai
+塲	chang
+塵	chen
+塸	ou
+塹	qian zan jian
+塼	zhuan
+塾	shu	1297
+塿	lou
+墀	chi
+墁	man
+境	jing	346
+墅	shu
+墇	zhang
+墈	kan
+墉	yong
+墊	dian die
+墋	chen
+墌	zhi
+墍	xi
+墏	qiang
+墐	jin
+墓	mu	1337
+墔	cui
+墖	ta
+増	zeng	231
+墜	zhui	1466
+墝	qiao
+增	zeng
+墟	xu
+墠	shan
+墡	shan
+墢	ba
+墦	fan
+墨	mo mei	1616
+墩	dun
+墪	dun
+墫	zun
+墮	duo hui
+墱	deng
+墲	mu
+墳	fen	1822
+墸	zhu
+墹	jian
+墺	ao
+墻	qiang
+墼	ji
+墾	ken
+壁	bi	1037
+壂	dian
+壃	jiang
+壄	ye
+壅	yong
+壇	tan dan shan	1512
+壈	lan
+壊	huai	727
+壌	rang	1407
+壍	qian
+壎	xun
+壐	xi
+壑	he
+壒	ai
+壓	ya
+壔	dao
+壕	hao	2273
+壖	ruan
+壗	jin
+壘	lei lv
+壙	kuang
+壚	lu
+壜	tan
+壝	wei
+壞	huai pei pi hui
+壟	long
+壠	long
+壡	rui
+壢	li
+壤	rang
+壥	chan
+壩	ba
+士	shi	526
+壬	ren	2499
+壮	zhuang qiang	1657
+壯	zhuang qiang
+声	sheng	388
+壱	yi yin	2351
+売	mai	202
+壳	ke qiao
+壴	zhu
+壷	hu	2197
+壹	yi yin
+壺	hu
+壻	xu
+壼	kun
+壽	shou
+夂	zhi
+夅	jiang
+夆	feng
+変	bian	238
+夊	sui
+夋	qun
+夌	ling
+复	fu
+夏	xia jia	659
+夐	xiong xi
+夒	nao
+夓	xia
+夔	kui
+夕	xi yi	924
+外	wai	81
+夘	mao
+夙	su
+多	duo	139
+夛	duo
+夜	ye	487
+夝	qing
+夡	qi
+夢	meng	943
+夣	meng
+夤	yin
+夥	huo
+大	da dai	7
+夨	ze
+天	tian	512
+太	tai	552
+夫	fu	335
+夬	guai
+夭	yao ao wai wo
+央	yang ying	582
+夯	hang ben
+夰	gao
+失	shi yi	447
+夲	tao
+夳	tai
+夵	yan
+夶	bi
+夷	yi	2324
+夸	kua
+夽	yun
+夾	jia ga xia
+夿	ba
+奃	di
+奄	yan	2047
+奆	juan
+奇	qi ji	1367
+奈	nai	841
+奉	feng	1624
+奎	kui
+奏	zou cou	1067
+奐	huan
+契	qi qie xie	898
+奒	kai
+奓	zha
+奔	ben fen	1884
+奕	yi
+套	tao
+奘	zang zhuang
+奙	ben
+奚	xi
+奛	huang
+奝	diao
+奞	xun
+奟	beng
+奠	dian ding
+奡	ao
+奢	she sha
+奣	weng
+奥	ao yu	1018
+奧	ao yu
+奨	jiang	1445
+奩	lian
+奪	duo dui	974
+奫	yun
+奬	jiang
+奭	shi he
+奮	fen	1521
+奯	huo
+奲	duo
+女	nv ru nü	151
+奴	nu	1932
+奵	ding
+奶	nai
+奸	jian gan
+她	ta jie
+奻	nuan
+奼	cha
+好	hao	423
+妁	shuo
+如	ru	1704
+妃	fei pei	1752
+妄	wang	2264
+妊	ren	1413
+妋	fu
+妌	jing
+妍	yan
+妎	hai
+妒	du
+妓	ji
+妕	zhong
+妖	yao	1964
+妗	jin xian
+妙	miao	1122
+妛	chi
+妝	zhuang
+妟	yan
+妣	bi
+妤	yu
+妥	tuo	1102
+妧	yuan
+妨	fang	1482
+妬	du
+妭	ba
+妮	ni
+妯	zhou chou
+妰	zhuo
+妲	da a dan
+妳	ni nai
+妷	zhi
+妹	mei	1446
+妺	mo
+妻	qi	691
+妼	bi
+妾	qie
+姁	xu
+姃	zheng
+姄	min
+姆	mu
+姈	ling
+姉	zi	1473
+姊	zi
+始	shi	244
+姍	shan xian
+姐	jie ju zi
+姑	gu	2041
+姒	si
+姓	xing	1628
+委	wei	187
+姙	ren
+姚	yao tiao	2433
+姜	jiang	1915
+姝	shu
+姞	ji
+姟	gai
+姣	jiao xiao
+姤	gou
+姥	lao mu
+姦	jian gan
+姧	jian
+姨	yi
+姪	zhi
+姫	zhen ji	1566
+姮	heng
+姯	guang
+姱	kua
+姲	yan
+姴	lie
+姶	e
+姷	you
+姸	yan
+姻	yin	1985
+姿	zi	441
+娀	song
+威	wei	1103
+娃	wa
+娄	lou lv lü
+娉	ping pin
+娌	li
+娍	cheng
+娎	xie
+娑	suo
+娒	mei
+娓	wei
+娗	ting
+娘	niang	1145
+娚	nan
+娜	na nuo
+娞	nei
+娟	juan
+娠	shen	1623
+娣	di
+娤	zhuang
+娥	e
+娧	tui
+娨	xian
+娩	mian wan fan
+娪	wu
+娭	xi ai
+娯	yu	1827
+娰	si
+娵	ju
+娶	qu
+娼	chang	2242
+婀	e
+婁	lou lv
+婄	pou
+婅	ju
+婆	po	2435
+婇	cai
+婈	ling
+婉	wan
+婌	shu
+婐	wo
+婕	jie
+婚	hun	767
+婞	xing
+婢	bi
+婣	yin
+婥	chuo
+婦	fu	671
+婧	jing
+婪	lan lin
+婬	yin
+婭	ya
+婷	ting
+婺	wu
+婻	nan
+婾	tou
+婿	xu	2099
+媄	mei
+媋	chun
+媐	yi
+媒	mei	1900
+媓	huang
+媖	ying
+媙	wei
+媚	mei
+媛	yuan	1735
+媜	zheng
+媞	shi
+媟	xie
+媠	tuo
+媢	mao
+媧	wa gua
+媬	bao
+媱	yao
+媲	pi
+媳	xi
+媵	ying
+媸	chi
+媺	mei
+媻	pan
+媼	ao
+媽	ma
+媾	gou
+媿	kui
+嫁	jia	1581
+嫂	sao
+嫄	yuan
+嫆	rong
+嫈	ying
+嫉	ji	2317
+嫋	niao
+嫌	xian	1207
+嫏	lang
+嫐	nao
+嫖	piao
+嫗	yu
+嫚	man
+嫜	zhang
+嫠	li
+嫡	di	2130
+嫣	yan
+嫥	zhuan
+嫦	chang
+嫩	nen
+嫪	lao
+嫮	hu
+嫰	nen
+嫵	wu
+嫶	qiao
+嫺	xian
+嫻	xian
+嫽	liao
+嬀	gui
+嬁	deng
+嬈	rao yao
+嬉	xi	2274
+嬋	chan shan
+嬌	jiao
+嬖	bi
+嬗	shan chan
+嬙	qiang
+嬛	huan xuan qiong
+嬝	niao
+嬡	ai
+嬢	niang	2059
+嬥	tiao
+嬪	pin
+嬬	ru
+嬭	nai
+嬰	ying
+嬲	niao
+嬴	ying
+嬶	bi
+嬸	shen
+嬾	lan
+孀	shuang
+孁	ling
+孃	niang
+孅	xian
+孋	li
+孌	luan
+子	zi	72
+孑	jie
+孒	jue
+孔	kong	2052
+孕	yun
+孖	zi ma
+字	zi	485
+存	cun	577
+孚	fu
+孛	bo bei
+孜	zi	1457
+孝	xiao	1030
+孞	xin
+孟	meng	2127
+季	ji	842
+孤	gu	1239
+孥	nu
+学	xue xiao	63
+孨	zhuan
+孩	hai
+孫	sun xun	1388
+孮	cong
+孯	qian
+孰	shu
+孱	chan can jian zhan
+孳	zi
+孵	fu
+學	xue xiao
+孺	ru
+孼	nie
+孽	nie
+孾	ying
+孿	luan
+宀	mian
+宁	ning zhu
+它	ta tuo
+宄	gui
+宅	zhai zha che	357
+宆	qiong
+宇	yu	883
+守	shou	457
+安	an	144
+宊	tu
+宋	song	2058
+完	wan	595
+宍	rou	2269
+宎	yao
+宏	hong	1277
+宐	yi
+宑	jing
+宓	mi fu
+宔	zhu
+宕	dang	2248
+宖	hong
+宗	zong	997
+官	guan	230
+宙	zhou	1005
+定	ding	48
+宛	wan yuan yun yue
+宜	yi	1766
+宝	bao	1139
+実	shi	68
+客	ke	557
+宣	xuan	695
+室	shi	550
+宥	you
+宦	huan
+宨	tiao
+宩	shi
+宬	cheng
+宭	qun
+宮	gong	367
+宯	xiao
+宰	zai	1597
+宱	zha
+宲	bao
+害	hai he	358
+宴	yan	1675
+宵	xiao	2262
+家	jia gu	133
+宷	shen
+宸	chen
+容	rong	264
+宺	huang
+宼	kou
+宿	xiu su	701
+寀	cai
+寁	zan
+寂	ji	1599
+寃	yuan
+寄	ji	673
+寅	yin	1975
+密	mi	815
+寇	kou
+寉	he
+富	fu	644
+寍	ning
+寎	bing
+寏	huan
+寐	mei
+寒	han	1456
+寓	yu	2330
+寔	shi
+寖	jin
+寗	ning
+寘	zhi
+寙	yu
+寚	bao
+寛	kuan	1377
+寝	qin	1034
+寞	mo
+察	cha	477
+寠	ju
+寡	gua	2035
+寢	qin
+寤	wu
+寥	liao
+實	shi zhi
+寧	ning zhu	1697
+寨	zhai
+審	shen	412
+寫	xie
+寬	kuan
+寮	liao	1705
+寯	jun
+寰	huan xian
+寱	yi
+寳	bao
+寴	qin
+寵	chong
+寶	bao
+寸	cun	1669
+寺	si shi	879
+寽	lv lü
+対	dui	34
+寿	shou	1245
+封	feng bian	1143
+専	zhuan	506
+尃	fu
+射	she ye yi	937
+尅	ke kei
+将	jiang qiang	634
+將	jiang qiang
+專	zhuan tuan
+尉	wei yu yun	2007
+尊	zun	1181
+尋	xun	1398
+尌	shu
+對	dui
+導	dao	354
+小	xiao	114
+少	shao	287
+尒	er
+尓	er
+尖	jian	2133
+尗	shu
+尚	shang chang	1531
+尞	liao
+尟	xian
+尠	xian
+尢	you wang
+尣	wang
+尤	you
+尦	liao
+尨	mang long meng pang
+尩	wang
+尫	wang
+尬	ga
+尭	yao	2136
+尮	duo
+尰	zhong
+就	jiu	624
+尲	gan
+尵	tui
+尶	gan
+尸	shi
+尹	yin yun	2180
+尺	chi che	1940
+尻	kao	1692
+尼	ni	1844
+尽	jin	1234
+尾	wei yi	875
+尿	niao sui	1672
+局	ju	286
+屁	pi
+居	ju ji	836
+屆	jie
+屈	qu jue	1434
+届	jie	939
+屋	wu	616
+屍	shi
+屎	shi
+屏	ping bing	2002
+屐	ji
+屑	xie
+屓	xi
+展	zhan	352
+屙	e a
+屚	lou
+屛	ping
+屜	ti
+属	shu zhu	912
+屟	xie
+屠	tu chu
+屡	lv lü
+屢	lv lü
+屣	xi
+層	ceng	801
+履	lv lü	1619
+屧	xie
+屨	ju
+屩	jue
+屬	shu zhu
+屭	xi
+屮	che
+屯	tun zhun	1980
+屰	ni
+山	shan	131
+屴	li
+屵	e
+屶	hui
+屹	yi ge
+屺	qi
+屻	ren
+屼	wu
+屽	han
+岇	ang
+岈	ya xia
+岊	jie
+岌	ji
+岏	wan
+岐	qi	1428
+岑	cen
+岒	qian
+岔	cha
+岝	zuo
+岟	yang
+岠	ju
+岡	gang	463
+岢	ke
+岣	gou
+岦	li
+岧	tiao
+岨	qu
+岩	yan nie	787
+岪	fu
+岫	xiu
+岬	jia	1972
+岭	ling
+岱	dai
+岲	kuang
+岳	yue	1334
+岴	qu
+岵	hu
+岶	po
+岷	min
+岸	an	556
+岺	ling
+岻	chi
+岼	ping
+岾	han
+峅	bian
+峇	ba ke
+峉	e
+峋	xun
+峐	gai
+峒	dong tong
+峗	wei
+峙	zhi shi	2279
+峝	tong
+峠	ka qia	1941
+峡	xia	1833
+峨	e	2234
+峩	e
+峪	yu
+峭	qiao
+峮	qun
+峯	feng	2079
+峰	feng	1836
+峱	nao
+峲	li
+峴	xian
+島	dao	245
+峺	geng
+峻	jun	1997
+峽	xia
+崁	kan
+崆	kong
+崇	chong	1970
+崋	hua
+崍	lai
+崎	qi yi	533
+崐	kun
+崑	kun
+崒	zu
+崔	cui	1963
+崕	ya
+崖	ya
+崗	gang
+崘	lun
+崙	lun
+崚	leng
+崛	jue
+崝	zheng
+崟	yin
+崠	dong
+崢	zheng
+崣	wei
+崤	xiao
+崦	yan
+崧	song
+崩	beng	778
+崫	ku
+崱	ze
+崴	wai wei
+崹	ti
+崽	zai
+崿	e
+嵂	lv lü
+嵃	yan
+嵆	ji
+嵇	ji
+嵈	huan
+嵊	sheng
+嵋	mei
+嵌	qian kan
+嵎	yu
+嵐	lan	1910
+嵑	ke
+嵒	yan
+嵓	yan
+嵕	zong
+嵙	ke
+嵜	qi
+嵟	dui
+嵠	xi
+嵡	weng
+嵢	cang
+嵤	rong
+嵩	song
+嵪	qiao kao
+嵬	wei
+嵭	beng
+嵯	cuo ci	2191
+嵰	qian
+嵳	cuo
+嵶	ruo
+嵹	jiang
+嵺	liao
+嵾	cen
+嵿	ding
+嶁	lou
+嶂	zhang
+嶃	zhan
+嶄	zhan chan
+嶇	qu
+嶈	qiang
+嶊	zui
+嶋	dao	1633
+嶌	dao	1774
+嶐	long
+嶒	ceng
+嶓	bo
+嶔	qin
+嶕	jiao
+嶗	lao
+嶙	lin
+嶛	liao
+嶝	deng
+嶟	zun
+嶠	qiao jiao
+嶢	yao
+嶤	yao
+嶧	yi
+嶫	ye
+嶬	yi
+嶮	xian
+嶰	xie
+嶲	xi sui
+嶴	ao
+嶷	yi ni
+嶸	rong
+嶹	dao
+嶺	ling	1959
+嶼	yu
+嶽	yue	2135
+巃	long
+巇	xi
+巉	chan
+巋	kui
+巌	yan	1986
+巍	wei
+巎	nao
+巐	chao
+巑	cuan
+巒	luan
+巓	dian
+巖	yan nie
+巗	yan
+巘	yan
+巙	kui
+巛	chuan
+川	chuan	181
+州	zhou	386
+巠	jing
+巡	xun yan	1262
+巢	chao
+巣	chao	1588
+巤	lie
+工	gong	299
+左	zuo	630
+巧	qiao	1537
+巨	ju	892
+巩	gong
+巫	wu
+差	cha chai ci	449
+己	ji qi	1098
+已	yi	2140
+巳	si	2142
+巴	ba	2082
+巵	zhi
+巷	xiang hang	2415
+巸	yi
+巹	jin
+巻	juan quan gun	944
+巽	xun	2061
+巾	jin
+帀	za
+市	shi	42
+布	bu	877
+帆	fan	1923
+帇	nie
+帋	zhi
+希	xi	896
+帍	hu
+帑	tang nu
+帒	dai
+帔	pei pi
+帕	pa mo
+帖	tie	2208
+帘	lian
+帙	zhi
+帚	zhou
+帛	bo
+帝	di	1276
+帟	yi
+帠	yi
+帥	shuai	2016
+帨	shui
+師	shi	563
+席	xi	370
+帮	bang
+帯	dai	746
+帰	gui	504
+帲	ping
+帳	zhang	1459
+帵	wan
+帶	dai
+帷	wei
+常	chang	293
+帽	mao	1742
+帾	du
+幀	zheng
+幃	wei
+幄	wo
+幅	fu bi	641
+幇	bang
+幉	die
+幋	pan
+幌	huang	1309
+幎	mi
+幐	teng
+幑	hui
+幔	man
+幕	mu man	835
+幖	biao
+幗	guo
+幘	ze ce
+幛	zhang
+幜	jing
+幞	fu pu
+幟	zhi
+幡	fan	1948
+幢	zhuang chuang
+幣	bi	1803
+幤	bi
+幨	chan
+幪	meng
+幫	bang
+幬	dao chou
+幭	mie
+幮	chu
+幰	xian
+干	gan han	1349
+平	ping pian	128
+年	nian	6
+幵	qian jian
+并	bing bang
+幷	bing
+幸	xing	786
+幹	gan	364
+幺	yao
+幻	huan	1564
+幼	you yao	1227
+幽	you	1996
+幾	ji	1725
+广	guang an yan kuang
+庀	pi
+庁	ting	793
+広	guang	263
+庄	zhuang	1693
+庇	bi
+床	chuang	1175
+庋	gui
+庎	jie
+序	xu	1160
+底	di de zhi	867
+庖	pao
+店	dian	378
+庚	geng
+府	fu	170
+庠	xiang
+庢	zhi
+庤	zhi
+庥	xiu
+度	du duo zhai	110
+座	zuo	588
+庨	xiao
+庪	gui
+庫	ku	852
+庬	mang
+庭	ting	816
+庱	cheng
+庳	bi bei pi
+庵	an yan	2119
+庶	shu zhu	1558
+康	kang	760
+庸	yong	2038
+庹	tuo
+庽	yu
+庾	yu
+庿	miao
+廁	ce
+廂	xiang
+廃	fei	698
+廆	wei
+廈	sha xia
+廉	lian	2066
+廊	lang	1598
+廋	sou
+廌	zhi
+廎	qing
+廏	jiu
+廐	jiu
+廑	jin qin
+廒	ao
+廓	kuo
+廔	lou
+廕	yin
+廖	liao
+廙	yi
+廚	chu
+廛	chan
+廜	tu
+廝	si
+廞	xin
+廟	miao	2101
+廠	chang an han
+廡	wu
+廢	fei
+廣	guang an yan kuang	2487
+廥	kuai
+廨	xie
+廩	lin lan
+廫	liao
+廬	lu lv
+廰	ting
+廱	yong
+廳	ting
+廴	yin
+延	yan	747
+廷	ting	1439
+廸	di
+廹	pai
+建	jian	300
+廻	hui
+廼	nai
+廽	hui
+廾	gong
+廿	nian
+开	kai
+弁	ban bian pan	619
+异	yi
+弃	qi
+弄	nong long
+弆	ju
+弇	yan
+弈	yi
+弉	zang
+弊	bi ba	1750
+弋	yi
+弌	yi
+弍	er
+弎	san
+式	shi te	251
+弐	er
+弑	shi
+弓	gong	1802
+弔	diao di	1840
+引	yin	218
+弖	hu
+弗	fu fei
+弘	hong	1059
+弙	wu
+弛	chi shi	2497
+弜	jiang
+弝	ba
+弞	shen
+弟	di ti tui	1161
+弡	jue
+弢	tao
+弣	fu
+弤	di
+弥	mi ni	1687
+弦	xian	1773
+弧	hu	2371
+弨	chao
+弩	nu
+弫	zhen
+弬	yi
+弭	mi
+弮	quan
+弯	wan
+弰	shao
+弱	ruo	958
+弴	diao
+張	zhang	403
+弶	jiang
+強	qiang jiang	112
+弸	peng
+弻	bi
+弼	bi
+弽	she
+弾	dan	853
+弿	jian
+彀	gou
+彁	ge
+彄	kou
+彅	jian
+彇	xiao
+彈	dan tan
+彊	qiang jiang
+彌	mi ni
+彍	guo
+彎	wan
+彐	ji
+彑	ji
+当	dang	91
+彔	lu
+彖	tuan
+彗	hui	2294
+彘	zhi
+彙	hui
+彛	yi
+彜	yi
+彝	yi
+彠	yue huo wo
+彡	xian shan
+形	xing	418
+彣	wen
+彤	tong
+彦	yan	1117
+彧	yu
+彩	cai	1251
+彪	biao	2397
+彫	diao	1533
+彬	bin ban	2174
+彭	peng bang pang	2409
+彯	piao
+彰	zhang	1310
+影	ying	464
+彲	chi
+彳	chi
+彴	zhuo
+彵	tuo
+彷	pang fang
+彸	zhong
+役	yi	315
+彺	wang
+彼	bi	648
+彽	di
+彾	ling
+彿	fu
+往	wang	1421
+征	zheng cheng zhi	1578
+徂	cu
+徃	wang
+径	jing	1435
+待	dai	391
+徇	xun
+很	hen
+徉	yang
+徊	huai hui
+律	lv lü	992
+後	hou xiang	26
+徍	wang
+徏	zhi
+徐	xu	1470
+徑	jing
+徒	tu	817
+従	cong	601
+徖	cong
+得	de dei	175
+徘	pai	2414
+徙	xi si
+徜	chang
+徝	zhi
+從	cong zong song
+徠	lai
+御	yu ya	1087
+徢	xie
+徤	jian
+徧	bian pian
+徨	huang
+復	fu	438
+循	xun	1699
+徫	wei
+徬	pang fang
+徭	yao
+微	wei	1108
+徯	xi
+徰	zheng
+徱	piao
+徳	de	1091
+徴	zhi zheng	850
+徵	zheng cheng zhi
+德	de
+徸	chong
+徹	che	968
+徼	jiao yao
+徽	hui
+心	xin	157
+忄	xin
+必	bi	265
+忇	le
+忈	ren
+忉	dao
+忋	gai
+忌	ji	1882
+忍	ren	1700
+忐	tan keng
+忑	te dao
+忒	tui te
+忓	gan
+忔	qi
+忖	cun
+志	zhi	823
+忘	wang wu	1129
+忙	mang	1475
+応	ying	266
+忝	tian
+忞	min
+忠	zhong	1113
+忡	chong
+忢	wu
+忤	wu
+忨	wan
+忩	cong
+忪	song zhong
+快	kuai	1074
+忬	yu
+忭	bian
+忮	zhi
+忯	qi
+忰	cui
+忱	chen
+忲	tai
+忳	tun
+念	nian dian	390
+忶	hun
+忸	niu
+忺	xian
+忻	xin
+忼	hang kang
+忽	hu
+忿	fen
+怇	ju
+怊	chao
+怍	zuo zha
+怎	zen
+怏	yang
+怐	ju
+怒	nu	1221
+怓	nao
+怔	zheng
+怕	pa bo
+怖	bu	1325
+怗	tie
+怘	hu
+怙	hu
+怚	ju
+怛	da
+怜	lian ling	2450
+思	si sai	132
+怟	di
+怠	dai yi	1703
+怡	yi
+怢	tu
+怤	fu
+急	ji	309
+怦	peng
+性	xing	104
+怨	yuan yun	2137
+怩	ni
+怪	guai	1634
+怫	fu fei bei
+怭	bi
+怯	qie
+怱	cong
+怳	huang
+怵	chu xu
+怺	yong
+恀	shi
+恁	nin nen ren
+恂	xun shun
+恃	shi
+恆	heng geng
+恇	kuang
+恈	mou
+恉	zhi
+恊	xie
+恋	lian	1296
+恌	tiao
+恍	huang guang
+恐	kong	878
+恑	gui
+恒	heng geng	1314
+恔	jiao
+恕	shu
+恖	si
+恗	hu
+恙	yang
+恚	hui
+恝	jia
+恟	xiong
+恠	guai
+恡	lin
+恢	hui
+恣	zi	2325
+恤	xu su
+恥	chi	1575
+恧	nv nü
+恨	hen	1877
+恩	en	1418
+恪	ke
+恫	dong tong
+恬	tian
+恭	gong	1737
+息	xi	882
+恰	qia
+恱	yue
+恵	hui	925
+恷	xiao
+恾	mang
+恿	yong
+悁	yuan
+悂	pi
+悃	kun
+悄	qiao
+悆	yu
+悈	jie
+悉	xi
+悊	zhe
+悋	lin
+悌	ti	2474
+悍	han
+悎	hao
+悑	bu
+悒	yi
+悓	qian
+悔	hui	1460
+悕	xi
+悖	bei bo
+悗	man
+悘	yi
+悚	song
+悛	quan
+悝	kui li
+悞	wu
+悟	wu	1411
+悠	you	1921
+悢	liang
+患	huan	796
+悤	cong
+悥	yi
+悦	yue	1762
+悧	li
+您	nin
+悩	nao	1084
+悪	e	530
+悰	cong
+悱	fei
+悲	bei	1014
+悳	de
+悴	cui
+悵	chang
+悶	men
+悷	li
+悸	ji
+悻	xing
+悼	dao	1645
+悽	qi qian
+悾	kong
+惂	kan
+惄	ni
+情	qing	235
+惆	chou
+惇	dun	2265
+惈	guo
+惉	zhan
+惊	jing
+惋	wan
+惎	ji
+惏	lan
+惑	huo	777
+惓	quan
+惔	tan
+惕	ti
+惘	wang
+惙	chuo
+惚	hu	2486
+惛	hun men
+惜	xi	1641
+惝	chang tang
+惞	xin
+惟	wei	2246
+惠	hui
+惡	e wu wo hu ya
+惢	suo
+惣	zong	2211
+惥	yong
+惧	ju	2097
+惨	can	1463
+惮	dan da
+惰	duo	2336
+惱	nao
+惲	yun
+想	xiang	381
+惴	zhui
+惵	die
+惶	huang
+惷	chun
+惸	qiong
+惹	re ruo
+惺	xing
+惻	ce
+惼	bian
+惽	min
+愀	qiao qiu
+愁	chou qiao jiu	2171
+愂	bei
+愃	xuan
+愆	qian
+愇	wei
+愈	yu tou
+愉	yu tou	1974
+愊	bi
+愌	huan
+愍	min hun mian
+愎	bi
+意	yi	99
+愐	mian
+愑	yong
+愒	kai
+愓	dang
+愔	yin
+愕	e
+愖	chen
+愗	mao
+愙	ke
+愚	yu	1551
+愛	ai	640
+愜	qie
+愞	nuo
+感	gan han	233
+愡	zong
+愢	sai
+愧	kui
+愨	que
+愪	yun
+愫	su
+愬	su
+愰	huang
+愱	ji
+愴	chuang
+愵	ni
+愶	xie
+愷	kai
+愹	yong
+愺	cao
+愼	shen
+愽	bo
+愾	kai xi
+愿	yuan
+慁	hun
+慂	yong
+慄	li lie
+慅	sao
+慆	tao
+慇	yin yan
+慈	ci	1811
+慉	xu
+慊	qie qian xian
+態	tai	353
+慌	huang	1826
+慍	yun
+慎	shen zhen	999
+慓	piao
+慕	mu	2100
+慘	can
+慙	can
+慚	can
+慝	te ni
+慞	zhang
+慟	tong
+慠	ao
+慢	man	1368
+慣	guan	1177
+慥	zao
+慧	hui	2168
+慨	kai	1875
+慫	song
+慬	qin
+慮	lv lu	916
+慯	shang
+慰	wei	1158
+慱	tuan
+慲	man
+慳	qian
+慴	zhe she
+慵	yong
+慶	qing qiang	1300
+慷	kang
+慸	di
+慻	juan
+慼	qi
+慾	yu
+慿	ping
+憀	liao
+憁	cong
+憂	you	1625
+憃	chong
+憄	zhi
+憇	qi
+憊	bei
+憋	bie
+憍	jiao
+憎	zeng	1808
+憐	lian ling
+憑	ping
+憒	kui
+憓	hui
+憔	qiao
+憖	yin xin
+憗	yin
+憘	xi
+憙	xi
+憚	dan da
+憜	duo
+憝	dui
+憟	su
+憠	jue
+憤	fen	1863
+憥	lao
+憧	chong zhuang	2259
+憨	han
+憩	qi	1731
+憪	xian
+憫	min
+憬	jing
+憭	liao
+憮	wu hu
+憲	xian	551
+憶	yi	1324
+憸	xian
+憹	nao
+憺	dan
+憼	jing
+憾	han dan	1682
+懀	wei
+懁	xuan
+懂	dong
+懃	qin
+懆	cao sao
+懇	ken	1135
+懈	xie
+應	ying
+懊	ao yu
+懋	mao
+懌	yi
+懍	lin lan
+懎	se
+懏	jun
+懐	huai	1493
+懕	yan
+懜	meng
+懝	ai
+懞	meng
+懟	dui
+懡	mo
+懢	lan
+懣	men
+懥	zhi
+懦	nuo
+懧	nuo
+懩	yang
+懬	kuang
+懭	kuang
+懯	fu
+懲	cheng	1303
+懴	chan
+懵	meng
+懶	lan lai
+懷	huai
+懸	xuan	889
+懺	chan
+懼	ju
+懽	huan
+懾	she
+懿	yi
+戀	lian
+戁	nan
+戃	tang
+戄	jue
+戇	gang zhuang
+戈	ge
+戉	yue
+戊	wu
+戌	xu qu
+戍	shu
+戎	rong
+成	cheng	116
+我	wo	829
+戒	jie	1062
+戓	ge
+戔	jian chan
+戕	qiang
+或	huo	2378
+戚	qi cu
+戛	jia
+戜	die
+戝	zei
+戞	jia
+戟	ji
+戠	zhi
+戡	kan
+戢	ji
+戣	kui
+戦	zhan	78
+戧	qiang
+戩	jian
+截	jie
+戫	yu
+戮	lu
+戯	xi hu	1880
+戰	zhan
+戲	xi hu hui suo
+戳	chuo
+戴	dai	2332
+戸	hu	575
+戹	e
+戻	li lie ti	890
+戽	hu
+戾	li lie
+房	fang pang	808
+所	suo	221
+扁	bian pian
+扂	dian
+扃	jiong
+扄	shang
+扆	yi
+扇	shan	1805
+扈	hu
+扉	fei	1866
+手	shou	60
+扌	shou
+才	cai zai	1497
+扎	zha za
+扐	le
+扑	pu bu
+扒	ba pa bai
+打	da	239
+扔	reng
+払	fu bi pi fan	813
+扖	ru
+托	tuo
+扚	diao
+扛	kang gang
+扜	yu
+扞	han
+扠	cha
+扡	tuo
+扣	kou
+扤	wu
+扨	ren
+扭	niu chou
+扮	ban fen
+扯	che
+扱	xi	1057
+扳	ban pan
+扶	fu pu	1879
+批	pi	568
+扺	zhi
+扻	zhi
+扼	e
+扽	den
+找	zhao
+承	cheng zheng zeng	775
+技	ji qi	434
+抂	kuang
+抃	bian
+抄	chao	2328
+抅	ju
+抉	jue
+把	ba pa	1569
+抍	zheng
+抎	yun
+抏	wan
+抐	ne
+抑	yi	834
+抒	shu	2309
+抓	zhua
+抔	pou
+投	tou dou	236
+抖	dou
+抗	kang gang	666
+折	she zhe ti la xie	962
+抙	pou
+抛	pao
+抜	ba bei fa	726
+択	ze	847
+抦	bing
+抨	peng beng
+披	pi bi	1438
+抬	tai
+抱	bao pao	871
+抳	ni
+抵	di zhi	1182
+抶	chi
+抷	pi
+抹	mo ma	2006
+抺	mei
+抻	chen
+押	ya jia xia	789
+抽	chou	1437
+抾	qu
+抿	min
+拂	fu bi pi
+拄	zhu
+担	dan jie shan	422
+拆	chai ca
+拇	mu
+拈	nian dian
+拉	la
+拊	fu
+拌	ban pan
+拍	pai bo	1373
+拎	lin ling
+拏	na
+拐	guai	1498
+拑	qian
+拒	ju	863
+拓	tuo ta zhi	1526
+拔	ba bei fa
+拕	tuo
+拖	tuo
+拗	niu ao yu
+拘	ju gou qu	1336
+拙	zhuo	1938
+拚	pin pan fan fen bian
+招	zhao qiao shao	840
+拜	bai
+拝	bai	1443
+拠	ju	858
+拡	kuo	611
+拪	qian
+括	kuo gua	1026
+拭	shi	2421
+拮	jie jia
+拯	zheng
+拱	gong
+拲	gong
+拳	quan	1935
+拴	shuan quan
+拵	cun
+拶	za zan
+拷	kao	2057
+拼	pin peng
+拽	zhuai ye
+拾	shi she jie	1479
+拿	na
+持	chi	119
+挂	gua
+挃	zhi
+挄	kuo
+指	zhi	155
+挈	qie qi jia
+按	an
+挊	nong
+挋	zhen
+挌	ge
+挍	jiao
+挐	ru nu na
+挑	tiao tao diao	989
+挓	zha
+挖	wa
+挘	lie
+挙	ju	257
+挟	xie jia	1870
+挧	yu
+挨	ai	2258
+挩	tuo
+挪	nuo
+挫	cuo zuo	1869
+挭	geng
+振	zhen	614
+挲	suo sa sha
+挵	nong
+挶	ju
+挹	yi
+挺	ting	2189
+挻	shan
+挼	rua
+挽	wan
+挾	jia xie
+挿	cha	1908
+捁	jiao
+捂	wu
+捃	jun
+捄	jiu
+捆	kun
+捉	zhuo	1976
+捊	pou
+捋	lv luo lü
+捌	ba
+捍	han gan
+捎	shao xiao qiao
+捏	nie
+捐	juan
+捒	shu sou
+捓	ye
+捔	jue zhuo
+捕	bu	604
+捗	bu pu zhi
+捘	zun
+捙	ye
+捛	lv lü
+捜	sou shao xiao	592
+捥	wan
+捦	qin
+捧	peng	2286
+捨	she	1266
+捩	lie li
+捫	men
+捬	fu
+捭	bai bo
+据	ju ji	1468
+捱	ai
+捲	juan
+捴	zong
+捵	chen
+捶	chui
+捷	jie qie
+捸	tu
+捺	na
+捻	nian nie
+捼	ruo
+捽	zuo
+捿	qi
+掀	xian
+掂	dian
+掃	sao	1255
+掄	lun
+掇	duo zhuo
+授	shou	535
+掉	diao nuo
+掊	pou pu bo
+掌	zhang	1757
+掎	ji
+掏	tao
+掐	qia
+排	pai bai	1047
+掔	qian
+掕	ling
+掖	ye
+掘	jue ku wu	1257
+掙	zheng
+掚	liang
+掛	gua	1027
+掞	yan
+掟	ding zheng
+掠	lve lüe
+採	cai	607
+探	tan	930
+掣	che
+掤	bing
+接	jie cha sha	523
+掦	ti
+控	kong qiang	1000
+推	tui	507
+掩	yan
+措	cuo ze	818
+掫	zhou
+掬	ju
+掭	tian
+掮	qian
+掯	ken
+掲	jie qi	899
+掴	guo guai
+掵	ming
+掻	sao
+掽	peng
+掾	yuan
+揀	jian
+揁	zheng
+揃	jian	2412
+揄	yu you shu yao
+揅	yan
+揆	kui
+揈	hong
+揉	rou
+揎	xuan
+描	miao	876
+提	ti di chi shi	254
+揑	nie
+插	cha
+揓	shi
+揔	song zong
+揕	zhen
+揖	yi ji
+揚	yang	1316
+換	huan	687
+揜	yan
+揠	ya
+握	wo ou	1003
+揣	chuai tuan zhui duo
+揥	ti
+揩	kai jia
+揪	jiu
+揫	jiu
+揬	tu
+揭	jie qi
+揮	hui	946
+揲	die she ye
+揳	xie
+援	yuan huan	312
+揵	qian
+揶	ye
+揷	cha
+揸	zha cha
+揹	bei
+揺	yao	1079
+搆	gou
+搉	que
+搊	bian chou zou
+損	sun	807
+搏	bo
+搐	chu
+搒	bang peng
+搓	cuo guo chai
+搔	sao zhao
+搖	yao
+搗	dao chou
+搘	zhi
+搜	sou shao xiao	2394
+搞	gao qiao
+搠	shuo
+搢	jin
+搤	e
+搥	chui
+搦	nuo
+搨	tuo ta zhi
+搩	zha
+搪	tang
+搬	ban	1664
+搭	da ta	1472
+搯	tao
+搰	hu
+搴	qian
+搵	wen
+搶	qiang cheng
+携	xie	1017
+搽	cha
+搾	zha	2046
+搿	ge
+摂	she	1779
+摋	sa
+摎	jiu liu jiao
+摏	chong
+摑	guo guai
+摒	bing
+摓	feng
+摔	shuai
+摘	zhai ti zhi	564
+摚	cheng
+摛	chi
+摜	guan
+摝	lu
+摟	lou
+摠	zong
+摡	gai
+摣	zha
+摧	cui cuo
+摩	mo ma	1252
+摭	zhi zhe
+摯	zhi	2170
+摳	kou
+摴	chu
+摶	tuan zhuan
+摸	mo
+摹	mo
+摺	she zhe ti la xie
+摻	chan shan can
+摽	biao piao pao
+撃	ji	473
+撅	jue gui
+撇	pie bie
+撈	lao
+撏	xian xun
+撐	cheng
+撑	cheng
+撒	sa
+撓	nao rao xiao
+撕	si xi
+撘	da
+撙	zun
+撚	nian nie	2398
+撛	lin
+撝	hui
+撞	zhuang chuang
+撟	jiao kao
+撡	cao
+撣	dan shan chan tan
+撤	che	811
+撥	bo fa
+撦	che
+撨	fu
+撩	liao
+撫	fu mo	2402
+撬	qiao
+播	bo fan	2204
+撮	cuo zuo zuan zui chua	1023
+撰	zhuan xuan suan
+撲	pu bu	1283
+撳	qin
+撹	jiao
+撻	ta
+撼	han
+撽	qiao
+撾	wo zhua
+撿	jian lian
+擁	yong	1213
+擂	lei
+擄	lu
+擅	shan
+擇	ze zhai yi
+擉	chuo
+擊	ji xi
+擋	dang tang
+擌	se
+操	cao	1016
+擎	qing
+擐	huan juan xuan
+擑	jie
+擒	qin
+擔	dan jie shan
+擕	xie
+擗	pi
+擘	bo bai
+據	ju ji
+擠	ji
+擡	tai
+擢	zhuo
+擣	dao chou
+擤	xing
+擥	lan
+擦	ca	1485
+擧	ju
+擩	ru
+擪	ye
+擬	ni	1990
+擭	huo hu wo
+擯	bin
+擰	ning
+擱	ge
+擲	zhi
+擴	kuo
+擵	mo
+擶	jian
+擷	xie
+擺	bai
+擻	sou
+擽	lve lüe
+擾	rao
+擿	zhi ti
+攀	pan
+攁	yang
+攄	shu
+攅	zan
+攈	jun
+攉	huo que
+攊	li
+攏	long
+攓	qian
+攔	lan
+攖	ying
+攘	rang ning xiang
+攙	chan
+攛	cuan
+攜	xie
+攝	she nie sha zhe
+攞	luo
+攟	jun
+攢	zan cuan zuan
+攣	luan
+攤	tan
+攦	li
+攩	dang
+攪	jiao
+攫	jue
+攬	lan
+攮	nang
+支	zhi	159
+攱	gui
+攲	qi
+攴	pu
+攵	pu
+收	shou
+攷	kao
+攸	you
+改	gai	147
+攺	yi
+攻	gong	532
+攼	gan
+攽	ban bin
+放	fang	288
+政	zheng	17
+敃	min
+敄	wu
+故	gu	612
+敇	ce
+效	xiao
+敉	mi
+敍	xu
+敏	min	1042
+敐	chen
+救	jiu	799
+敒	shen
+敔	yu
+敕	chi
+敖	ao
+敗	bai	516
+敘	xu
+教	jiao	166
+敝	bi
+敞	chang
+敟	dian
+敠	duo
+敢	gan	1859
+散	san	758
+敦	dun dui tun tuan diao	1695
+敧	ji
+敫	jiao
+敬	jing	1078
+数	shu shuo cu	148
+敲	qiao
+整	zheng	478
+敵	di	1205
+敷	fu	1212
+數	shu shuo cu
+敺	qu
+敽	jiao
+斁	yi
+斂	lian
+斃	bi
+斄	li
+斅	xiao
+文	wen	190
+斈	xue
+斉	qi	1209
+斊	qi
+斌	bin
+斎	zhai	1155
+斐	fei	2103
+斑	ban	2165
+斒	ban
+斕	lan
+斗	dou zhu	1885
+斘	sheng
+料	liao	295
+斛	hu
+斜	xie ye cha	1504
+斝	jia
+斟	zhen
+斠	jiao
+斡	wo guan
+斣	dou
+斤	jin
+斥	chi	2231
+斦	yin
+斧	fu
+斫	zhuo
+斬	zhan	2132
+断	duan	338
+斮	cuo
+斯	si
+新	xin	51
+斲	zhuo
+斳	qin
+斴	lin
+斵	zhuo
+斷	duan
+斸	zhu
+方	fang pang wang feng	46
+於	yu wu	2113
+施	shi yi	323
+斿	liu you
+旁	pang bang beng peng
+旂	qi
+旃	zhan
+旄	mao
+旅	lv lü	783
+旆	pei
+旈	liu
+旉	fu
+旋	xuan	1801
+旌	jing
+旎	ni
+族	zu zou cou	393
+旐	zhao
+旒	liu
+旔	jian
+旖	yi
+旗	qi	1190
+旘	zhi
+旙	fan
+旛	fan	2236
+旟	yu
+无	wu mo
+旡	ji
+既	ji xi	1081
+日	ri	1
+旦	dan
+旧	jiu	549
+旨	zhi	1166
+早	zao	402
+旬	xun jun	1162
+旭	xu	1417
+旰	gan han
+旱	han
+旲	tai
+旴	xu
+旵	chan
+旹	shi
+旺	wang	2342
+旻	min
+旼	min
+旾	chun
+旿	wu
+昀	yun
+昂	ang
+昃	ze
+昄	ban
+昆	kun hun	1688
+昇	sheng	826
+昈	hu
+昉	fang
+昊	hao
+昌	chang	1372
+昍	xuan
+明	ming	67
+昏	hun min
+昑	qin
+昒	hu
+易	yi	571
+昔	xi cuo	1197
+昕	xin xuan
+昖	yan
+昜	yang
+昝	zan
+昞	bing
+星	xing	844
+映	ying	404
+昡	xuan
+昢	po
+昣	zhen
+昤	ling
+春	chun	579
+昦	hao
+昧	mei wen mo
+昨	zuo	226
+昩	mo
+昪	bian
+昫	xu
+昬	hun
+昭	zhao	697
+昮	zong
+是	shi ti	1045
+昰	shi
+昱	yu
+昳	die
+昴	mao
+昵	ni zhi
+昶	chang
+昷	wen
+昹	ai
+昺	bing
+昼	zhou	1115
+昿	kuang
+晀	tiao
+晁	chao zhao
+時	shi	16
+晃	huang	1666
+晄	fen huang
+晅	xuan
+晆	kui
+晈	jiao
+晉	jin
+晊	shen zhi
+晋	jin	1655
+晌	shang
+晎	hong
+晏	yan
+晑	xiang
+晒	shai
+晗	han
+晘	han
+晙	jun
+晚	wan
+晛	xian
+晜	kun
+晝	zhou
+晞	xi
+晟	sheng cheng
+晠	sheng
+晡	bu
+晢	zhe
+晣	zhe
+晤	wu
+晥	wan
+晦	hui
+晧	hao
+晨	chen
+晩	wan	1424
+晪	tian
+晫	zhuo
+晬	zui
+晭	zhou
+普	pu	757
+景	jing ying	419
+晰	xi
+晳	xi
+晴	qing	1022
+晵	qi
+晶	jing	1613
+晷	gui
+晸	zheng
+晹	yi
+智	zhi	1002
+晻	an yan
+晼	wan
+晾	liang
+晿	chang
+暀	wang
+暁	xiao	1924
+暃	fei
+暄	xuan
+暇	xia jia	1386
+暈	yun
+暉	hui	2285
+暋	min
+暌	kui
+暍	ye
+暎	ying
+暐	wei
+暑	shu	1442
+暒	qing
+暖	nuan xuan	1371
+暗	an	1040
+暘	yang
+暙	chun
+暚	yao
+暛	suo
+暜	pu
+暝	ming
+暟	kai
+暠	gao
+暢	chang	2144
+暤	hao
+暦	li	1765
+暫	zan	1112
+暭	hao
+暮	mu	978
+暱	ni zhi
+暲	zhang
+暴	bao pu bo	692
+暵	han
+暸	liao
+暹	xian
+暻	jing
+暼	pie
+暾	tun
+暿	xi
+曀	yi
+曁	ji
+曂	huang
+曃	dai
+曄	ye
+曆	li
+曇	tan	1899
+曈	tong
+曉	xiao
+曌	zhao
+曎	yi
+曏	xiang
+曔	jing
+曖	ai
+曙	shu	1518
+曚	meng
+曛	xun
+曜	yao	940
+曝	pu bao
+曟	chen
+曠	kuang
+曦	xi
+曨	long
+曩	nang
+曫	luan
+曬	shai
+曮	yan
+曰	yue
+曲	qu	810
+曳	ye
+更	geng	861
+曵	ye
+曷	he e
+書	shu	169
+曹	cao	1998
+曺	cao
+曻	sheng
+曼	man	2395
+曽	ceng zeng	1320
+曾	ceng zeng
+替	ti	979
+最	zui	82
+朁	can
+會	hui kuai kuo
+朅	qie
+朇	pi
+月	yue	23
+有	you	282
+朋	peng	2039
+服	fu bi bo	873
+朎	ling
+朏	fei pei
+朒	nv nü
+朓	tiao
+朔	shuo	2318
+朕	zhen
+朖	lang
+朗	lang	1374
+朙	ming
+望	wang	470
+朜	tun
+朝	chao zhao	248
+朞	ji
+期	qi ji	117
+朠	ying
+朢	wang
+朦	meng
+朧	long
+木	mu	317
+未	wei	650
+末	mo	456
+本	ben	10
+札	zha	921
+朮	shu
+朱	zhu shu	1788
+朳	ba
+朴	pu po piao	1626
+朶	duo
+朷	dao
+朸	li
+机	ji wei	1671
+朽	xiu	1891
+朾	cheng zheng ting
+朿	ci
+杁	ru
+杅	yu
+杆	gan
+杇	wu
+杈	cha
+杉	shan sha	1095
+杌	wu
+杍	zi
+李	li	1147
+杏	xing	2159
+材	cai	565
+村	cun	253
+杓	shao biao di zhuo
+杔	tuo
+杕	di
+杖	zhang	2387
+杙	yi
+杜	du	2062
+杝	li
+杞	qi	2493
+束	shu	918
+杠	gang gong
+条	tiao di	363
+杢	jie
+杣	shan mian
+杤	wan
+来	lai	102
+杦	jiu
+杪	miao
+杬	yuan
+杭	hang kang	2329
+杮	fei
+杯	bei	1235
+杰	jie
+東	dong	37
+杲	gao
+杳	yao
+杴	xian
+杵	chu	2355
+杶	chun
+杷	pa ba
+杻	niu chou
+杼	zhu shu
+松	song cong	471
+板	ban	926
+极	ji
+构	gou
+枅	ji
+枇	pi bi
+枉	wang kuang
+枋	fang bing
+枌	fen
+枎	fu
+枏	nan
+析	xi si	980
+枑	hu
+枒	ya
+枓	dou
+枕	zhen chen	2084
+枖	yao
+林	lin	656
+枘	rui nen
+枙	e
+枚	mei	911
+枛	zhao
+果	guo wo luo guan	258
+枝	zhi qi	1401
+枠	hua	922
+枡	sheng
+枢	shu ou	1791
+枦	lu
+枩	song
+枯	ku	1749
+枰	ping
+枱	si yi tai
+枲	xi
+枳	zhi
+枴	guai
+枵	xiao
+架	jia	1555
+枷	jia
+枸	gou ju
+枹	bao fu
+枻	yi
+枼	ye
+枽	ye
+柀	bi
+柁	tuo duo
+柂	yi
+柃	ling
+柄	bing	1140
+柅	ni
+柆	la
+柈	pan ban
+柉	fan
+柊	zhong
+柎	fu
+柏	bai bo	1606
+某	mou	2106
+柑	gan qian
+柒	qi
+染	ran	837
+柔	rou	1187
+柗	song
+柘	zhe
+柙	xia jia
+柚	you zhou zhu	2489
+柛	shen
+柜	gui ju
+柝	tuo
+柞	zha zuo ze
+柡	yong
+柢	di
+柤	zha
+柦	dan
+柧	gu
+柩	jiu
+柬	jian
+柮	duo
+柯	ke
+柰	nai
+柱	zhu	1119
+柲	bi bie
+柳	liu	1169
+柴	chai zhai zi ci	1638
+柵	shan zha shi ce
+柶	si
+柷	zhu
+柹	shi
+査	zha	184
+柼	yao
+柾	jiu
+柿	shi	1745
+栁	liu
+栂	mei
+栃	li	1427
+栄	rong	920
+栐	yong
+栓	shuan	2199
+栔	qi
+栖	qi xi
+栗	li lie	1550
+栘	yi
+栙	xiang
+栝	gua tian kuo
+栞	kan
+栟	bing ben
+校	xiao jiao qiao	294
+栢	bai
+栧	yi
+栨	ci
+栩	xu
+株	zhu	432
+栫	jian
+栬	zui
+栭	er
+栯	you
+栰	fa
+栱	gong
+栲	kao
+栳	lao
+栴	zhan
+核	he hu	475
+根	gen	620
+栻	shi
+格	ge luo he	281
+栽	zai	1496
+栾	luan
+栿	fu
+桀	jie
+桁	heng hang
+桂	gui	1651
+桃	tao tiao	1784
+桄	guang
+桅	wei
+框	kuang
+案	an	206
+桉	an
+桊	juan quan
+桌	zhuo
+桍	ku
+桎	zhi
+桐	tong dong	1668
+桑	sang	1650
+桒	sang
+桓	huan
+桔	ju jie xie
+桕	jiu
+桗	duo
+桘	zhui
+桙	yu
+桛
+桜	ying	1237
+桝	jie	2401
+桟	zhan	2093
+档	dang
+桧	gui hui	2056
+桫	suo
+桮	bei
+桯	ting
+桰	kuo
+桱	jing
+桲	bo po
+桴	fu
+桵	rui
+桶	tong yong	2210
+桷	jue
+桹	lang
+桺	liu
+桻	feng
+桼	qi
+桾	jun
+桿	gan
+梁	liang	2017
+梂	qiu
+梃	ting
+梄	you
+梅	mei	1232
+梆	bang
+梈	peng
+梍	zao
+梏	gu jue
+梐	bi
+梓	zi	2301
+梔	zhi
+梖	bei
+梗	geng
+梘	jian
+梙	huan
+梚	wan
+梛	nuo
+梜	jia
+條	tiao di
+梟	xiao
+梠	lv lü
+梡	hun
+梢	shao sao xiao
+梣	cen chen
+梥	song
+梦	meng
+梧	wu
+梨	li	1331
+梩	li
+梪	dou
+梫	qin
+梭	suo xun
+梮	ju
+梯	ti	2218
+械	xie	1321
+梱	kun
+梲	zhuo
+梳	shu
+梴	chan
+梵	fan
+梶	wei	1355
+梹	bin
+梺	xia
+梻	fo
+梼	tao chou dao
+棃	li
+棄	qi	901
+棅	bing
+棆	lun
+棈	qian
+棉	mian
+棊	qi
+棋	qi ji	1311
+棌	cai
+棍	gun hun
+棏	de
+棐	fei
+棑	pai
+棒	bang	1455
+棓	bang pou bei pei
+棔	hun
+棕	zong
+棖	cheng
+棗	zao
+棘	ji
+棙	li
+棚	peng	1594
+棜	yu
+棝	gu
+棟	dong	1406
+棠	tang
+棡	gang
+棣	di dai ti
+棤	cuo
+棥	fan
+棧	zhan chen
+棨	qi
+棪	yan
+棫	yu
+棬	quan
+棭	yi
+森	sen	609
+棯	ren
+棰	chui
+棱	leng ling
+棲	qi xi
+棵	ke
+棶	lai
+棷	zou
+棹	zhao zhuo
+棺	guan	2161
+棻	fen
+棼	fen
+棽	shen
+椀	wan
+椁	guo
+椃	hao
+椄	jie
+椅	yi	2245
+椆	chou
+椇	ju
+椈	ju
+椉	cheng
+椊	zuo
+椋	liang
+椌	qiang
+植	zhi	699
+椎	zhui chui	1911
+椏	ya
+椐	ju
+椑	bei pi bi
+椒	jiao
+椓	zhuo
+椖	peng
+椗	ding
+椙	chang	2437
+椚	men
+椛	hua
+検	jian	290
+椡	dao
+椢	gui
+椣	dian
+椥	zhi
+椦	quan
+椨	fu
+椪	peng
+椰	ye
+椱	fu
+椳	wei
+椴	duan
+椵	jia
+椶	zong
+椸	yi
+椹	zhen shen
+椻	yan
+椽	chuan
+椿	chun	1829
+楂	zha cha
+楅	bi
+楆	yao
+楉	ruo
+楊	yang	1815
+楎	hui
+楓	feng
+楔	xie
+楕	tuo	2476
+楗	jian
+楙	mao
+楚	chu
+楛	hu
+楜	hu
+楝	lian
+楞	leng
+楠	nan	1927
+楡	yu
+楢	you	2032
+楣	mei
+楤	song
+楥	xuan
+楦	xuan
+楨	zhen
+楩	pian
+楪	die
+楫	ji
+楬	jie
+業	ye	43
+楮	chu
+楯	dun shun
+楰	yu
+楱	zou
+楲	wei
+楳	mei
+楴	ti
+極	ji	460
+楷	kai jie
+楸	qiu
+楹	ying
+楺	rou
+楻	huang
+楼	lou lv lü	2173
+楽	le	373
+楾	quan
+楿	xiang
+榀	pin
+榁	shi
+概	gai	1335
+榊	shen	2094
+榍	xie
+榎	jia	1945
+榑	fu
+榒	nuo
+榔	lang
+榕	rong
+榖	gu
+榘	ju
+榛	zhen	2205
+榜	bang beng pang
+榠	ming
+榡	su
+榥	huang
+榦	gan
+榧	fei
+榨	zha
+榫	sun
+榭	xie
+榮	rong
+榯	shi
+榰	zhi
+榱	cui
+榲	wen
+榴	liu
+榷	que
+榸	zhai
+榺	sheng
+榻	ta
+榼	ke
+榾	gu
+榿	qi
+槀	gao
+槁	gao kao
+槃	pan
+槅	ge
+槇	dian
+槈	nou
+槊	shuo
+構	gou	316
+槌	chui zhui dui	2462
+槍	qiang cheng	2261
+槎	cha zha
+槏	qian
+槐	huai hui
+槑	mei
+槓	gang gong
+槖	tuo
+槗	qiao
+様	yang	493
+槙	dian	1983
+槝	dao
+槞	long
+槢	xi
+槣	ji
+槥	hui
+槧	qian
+槨	guo
+槩	gai
+槪	gai
+槫	tuan
+槭	qi se
+槮	sen
+槯	zui cui
+槱	you
+槲	hu
+槳	jiang
+槴	hu
+槵	huan
+槶	gui
+槹	gao
+槻	gui	2008
+槽	cao	1809
+槾	man
+槿	jin
+樀	di
+樁	zhuang chong
+樂	le yue yao luo
+樃	lang
+樅	cong zong
+樊	fan
+樋	tong	1814
+樌	guan
+樏	lei
+樑	liang
+樒	mi
+樓	lou lv
+樔	chao
+樕	su
+樗	chu
+標	biao	686
+樚	lu
+樛	jiu liao
+樝	zha
+樞	shu ou
+樟	zhang	2252
+樠	man
+模	mo mu	668
+樢	niao
+樣	yang xiang
+樤	tiao
+樨	xi
+権	quan	156
+横	heng guang hong	480
+樫	jian	2297
+樮	yan
+樰	xue
+樲	er
+樳	xun
+樴	zhi
+樵	qiao
+樶	zui
+樷	cong
+樸	pu po piao
+樹	shu	988
+樺	hua	1982
+樻	kui
+樽	zun	1981
+樾	yue
+樿	shan
+橄	gan
+橅	mo
+橆	wu
+橇	qiao
+橈	rao nao
+橉	lin
+橊	liu
+橋	qiao jiao	553
+橎	fan
+橐	tuo luo zhe
+橑	liao
+橒	yun
+橕	cheng
+橖	tang
+橘	ju	2053
+橙	cheng deng
+橛	jue
+機	ji wei	127
+橡	xiang
+橢	tuo
+橤	rui
+橦	tong chuang chong zhong
+橧	zeng
+橪	ran yan
+橫	heng guang hong
+橱	chu
+橲	xi
+橳	sheng
+橸	jing
+橺	xian
+橾	shu
+橿	jiang	2198
+檀	tan shan	2291
+檁	lin
+檃	yin
+檄	xi	2432
+檆	shan
+檇	zui
+檉	cheng
+檋	ju
+檍	yi
+檎	qin
+檐	yan dan
+檑	lei
+檔	dang
+檗	bo
+檛	zhua
+檜	gui hui	2090
+檝	ji
+檞	jie
+檟	jia
+檠	qing jing
+檡	zhai
+檢	jian
+檣	qiang
+檥	yi
+檪	li
+檫	cha
+檬	meng
+檮	dao tao
+檯	tai yi si
+檰	mian
+檱	qi
+檳	bin bing
+檴	huo
+檸	ning
+檻	kan jian
+檽	nou
+檾	qing
+檿	yan
+櫁	mi
+櫂	zhao
+櫃	gui ju
+櫆	kui
+櫈	deng
+櫉	chu
+櫌	you
+櫐	lei
+櫑	lei
+櫓	lu
+櫔	li
+櫕	cuan
+櫖	lv lü
+櫚	lv
+櫛	zhi	2256
+櫜	gao
+櫝	du
+櫞	yuan
+櫟	li yue
+櫤	jiang
+櫧	zhu
+櫨	lu
+櫪	li
+櫬	chen qin
+櫰	huai
+櫱	nie
+櫲	yu
+櫳	long
+櫺	ling
+櫻	ying
+櫼	jian
+櫽	yin
+欂	bo
+欃	chan
+欄	lan lian	1523
+欅	ju
+欆	shuang
+欇	she
+欉	cong
+權	quan guan
+欋	qu
+欏	luo
+欐	li
+欑	cuan
+欒	luan
+欖	lan
+欗	lan
+欛	ba
+欝	yu
+欞	ling
+欟	guang
+欠	que kui qian	860
+次	ci	222
+欣	xin yin	2071
+欤	yu
+欧	ou	421
+欨	xu
+欫	qi
+欬	kai
+欯	xi
+欲	yu	902
+欵	kuan
+欶	shuo
+欷	xi
+欸	ai e ei xie ê
+欹	qi
+欺	qi	1541
+欻	xu hu chua
+欽	qin	2181
+款	kuan	1854
+欿	kan
+歃	sha
+歆	xin
+歇	xie
+歉	qian
+歊	xiao
+歌	ge	519
+歍	wu
+歎	tan
+歐	ou
+歒	ti
+歓	huan	1065
+歔	xu
+歖	xi
+歘	chua
+歙	xi she
+歛	lian
+歝	yi
+歟	yu
+歠	chuo
+歡	huan guan
+止	zhi	310
+正	zheng	143
+此	ci	2078
+步	bu
+武	wu	387
+歧	qi
+歩	bu	554
+歪	wai	2348
+歫	ju
+歬	qian
+歮	se
+歯	chi	1106
+歰	se
+歳	sui	269
+歴	li	632
+歵	ze
+歷	li
+歸	gui kui
+歹	dai e
+歺	e
+死	si	229
+歽	zhe
+歾	mo
+歿	mo
+殀	yao
+殁	mo
+殂	cu
+殃	yang
+殄	tian
+殅	sheng
+殆	dai
+殉	xun	2080
+殊	shu	1361
+残	can	380
+殍	piao
+殕	fou e
+殖	zhi shi	1362
+殗	ye
+殘	can
+殛	ji
+殞	yun
+殟	wen
+殠	chou
+殢	ti
+殣	jin
+殤	shang
+殨	hui
+殩	cuan
+殪	yi
+殫	dan
+殬	du
+殭	jiang
+殮	lian
+殯	bin
+殰	du
+殱	jian
+殲	jian
+殳	shu
+殴	ou kou qu	1622
+段	duan	479
+殷	yin yan
+殸	qing
+殹	yi
+殺	sha shai sa shi	581
+殻	ke qiao	1892
+殼	ke qiao
+殽	xiao
+殾	xun
+殿	dian	1199
+毀	hui
+毃	qiao
+毄	ji
+毅	yi	1770
+毆	ou kou qu
+毇	hui
+毈	duan
+毉	yi
+毋	wu mou
+毌	guan
+母	mu wu	570
+毎	mei	436
+每	mei
+毒	du dai	1419
+毓	yu
+比	bi	329
+毖	bi
+毗	pi
+毘	pi
+毚	chan
+毛	mao ma	1179
+毟	lie
+毡	zhan
+毣	mu
+毦	er
+毧	rong
+毫	hao
+毬	qiu	2431
+毮	sha
+毯	tan
+毱	ju
+毳	cui
+毷	mao
+毹	shu yu
+毿	san
+氂	mao li
+氄	rong
+氅	chang
+氈	zhan
+氉	sao
+氊	zhan
+氍	qu
+氎	die
+氏	shi zhi jing	84
+氐	di
+民	min mian	28
+氒	jue
+氓	mang meng
+气	qi xi
+気	qi	113
+氙	xian
+氛	fen
+氟	fu
+氣	qi xi
+氤	yin
+氦	hai
+氧	yang
+氨	an
+氬	ya
+氮	dan
+氳	yun
+水	shui	223
+氵	shui
+氶	zheng
+氷	bing	1450
+永	yong	846
+氺	shui
+氻	le
+氾	fan
+氿	jiu gui
+汀	ting ding
+汁	zhi shi xie	1843
+求	qiu	220
+汊	cha
+汋	zhuo
+汍	wan
+汎	fan feng	2014
+汏	da
+汐	xi	2314
+汒	mang
+汔	qi
+汕	shan shuan
+汗	han gan	1502
+汙	wu yu wa
+汚	wu	908
+汛	xun
+汜	si
+汝	ru
+汞	gong
+江	jiang	704
+池	chi	827
+汢	tu
+汧	qian
+汨	mi
+汪	wang	2391
+汫	jing
+汭	rui
+汯	hong
+汰	tai
+汲	ji
+汳	bian
+汴	bian
+汶	wen men min
+汸	fang
+汹	xiong
+決	jue xue que	71
+汻	hu
+汽	qi	2020
+汾	fen
+沁	qin
+沂	yi yin
+沃	wo
+沄	yun
+沅	yuan
+沆	hang
+沇	yan
+沈	shen chen tan	1271
+沉	chen
+沌	dun tun zhuan
+沍	hu
+沐	mu
+沒	mei mo
+沓	ta da
+沔	mian
+沕	mi
+沖	chong	929
+沗	pang
+沘	bi
+沙	sha suo	1897
+沚	tu zhi
+沛	pei
+沜	pan
+沟	gou kou
+没	mei mo	1385
+沢	ze	296
+沪	hu
+沫	mo
+沭	shu
+沮	ju
+沰	tuo
+沱	tuo duo chi
+沲	duo tuo
+河	he	663
+沴	li
+沸	fei fu	1709
+油	you	690
+沺	tian
+治	zhi yi	109
+沼	zhao	1467
+沽	gu
+沾	zhan tian chan
+沿	yan	1121
+況	kuang	490
+泂	jiong
+泄	xie yi
+泅	qiu
+泆	yi
+泉	quan	1086
+泊	bo po	1233
+泌	mi bi	2112
+泍	ben
+泏	zhu
+泐	le
+泑	you
+泒	gu
+泓	hong
+泔	gan han
+法	fa	100
+泖	mao
+泗	si
+泙	ping
+泚	zi ci
+泛	fan feng
+泜	zhi
+泝	su
+泠	ling
+泡	pao	1872
+波	bo	740
+泣	qi li se	1380
+泥	ni nie ning	1589
+泧	sa
+注	zhu zhou	497
+泩	sheng
+泪	lei li
+泫	xuan juan
+泬	jue
+泭	fu
+泮	pan
+泯	min mian
+泰	tai	1281
+泱	yang
+泲	ji
+泳	yong	1223
+泴	guan
+泻	xie
+洀	pan
+洄	hui
+洇	yin yan
+洊	jian
+洋	yang xiang	763
+洌	lie
+洎	ji
+洏	er
+洑	fu
+洒	sa xi shi li cui xian sen	2440
+洓	qi suo
+洗	xi xian	1168
+洙	zhu
+洚	jiang
+洛	luo	2302
+洞	dong tong	1618
+洟	ti
+洤	quan
+津	jin	1036
+洦	po
+洧	wei
+洨	xiao
+洩	xie
+洪	hong	1778
+洫	xu yi
+洮	tao yao dao
+洯	qie
+洱	er
+洲	zhou	1979
+洳	ru
+洴	ping peng
+洵	xun
+洶	xiong
+洸	guang	2430
+洹	huan
+活	huo guo	171
+洼	wa gui
+洽	qia he
+派	pai pa	164
+洿	wu
+流	liu	280
+浄	jing	1383
+浅	qian jian	1253
+浗	qiu
+浘	wei
+浙	zhe	2408
+浚	xun jun cun
+浛	han
+浜	bin bang	645
+浞	zhuo
+浟	you
+浠	xi
+浡	bo
+浣	huan
+浤	hong
+浥	yi ya
+浦	pu	977
+浧	ying
+浩	hao ge gao	1149
+浪	lang	1508
+浬	li
+浮	fu	776
+浯	wu
+浰	lian
+浴	yu	1136
+海	hai	200
+浸	jin qin	1447
+浹	jia xia
+浼	mei
+涀	xian
+涁	shen
+涂	tu du chu ye
+涅	nie
+涇	jing
+消	xiao	345
+涉	she die
+涊	nian
+涌	yong chong
+涍	xiao
+涎	xian
+涑	su
+涒	tun yun jun
+涓	juan xuan
+涔	cen qian
+涕	ti
+涖	li
+涗	shui
+涘	si
+涙	lei	1381
+涛	tao chao dao
+涜	du
+涪	fu pou
+涫	guan
+涬	xing
+涮	shuan
+涯	ya	1525
+液	ye	1210
+涴	wan wo yuan
+涵	han
+涷	dong
+涸	he
+涹	wo
+涼	liang	1783
+涽	hun
+涿	zhuo
+淀	dian	1987
+淂	de
+淄	zi
+淅	xi
+淆	xiao
+淇	qi
+淈	gu
+淊	yan
+淋	lin
+淌	tang chang
+淎	peng
+淏	hao
+淐	chang
+淑	shu	1922
+淒	qi qian
+淕	lu
+淖	nao chuo zhuo zhao
+淘	tao	2410
+淙	cong shuang
+淚	lei li
+淛	zhe
+淝	fei
+淞	song
+淟	tian
+淠	pi
+淡	dan yan	1436
+淢	yu
+淤	yu
+淥	lu
+淦	gan han
+淨	jing cheng
+淩	ling
+淪	lun guan
+淫	yin yan yao
+淬	cui
+淮	huai
+淯	yu
+淰	nian
+深	shen	484
+淳	chun zhun	1629
+淴	hu
+淵	yuan	1593
+淶	lai
+混	hun gun kun	824
+淹	yan
+淺	qian jian
+添	tian	1501
+淼	miao
+渀	ben
+渄	fei
+清	qing	705
+渇	ke jie he	1944
+済	ji	168
+渉	she die	499
+渊	yuan
+渋	se	1011
+渓	xi ji	2063
+渕	yuan	1399
+渗	shen sen qin lin
+渙	huan
+渚	zhu	2226
+減	jian	261
+渝	yu
+渞	qiu
+渟	ting
+渠	qu ju
+渡	du	446
+渢	feng fan
+渣	zha
+渤	bo
+渥	wo ou wu	2257
+渦	wo guo	1789
+渧	di
+温	wen yun	838
+渫	xie die zha yi
+測	ce	761
+渭	wei
+渮	he
+港	gang jiang hong	495
+渲	xuan
+渴	ke jie he
+渶	ying
+游	you liu
+渹	hong qing
+渺	miao
+渻	sheng
+渼	mei
+渾	hun gun
+湃	pai ba
+湄	mei
+湅	lian
+湈	mei
+湉	tian
+湊	cou	2222
+湋	wei
+湌	can
+湍	tuan zhuan
+湎	mian
+湏	hui
+湑	xu
+湒	ji
+湓	pen
+湔	jian
+湖	hu	1344
+湗	feng
+湘	xiang	1909
+湛	zhan chen dan jian yin	2183
+湜	shi
+湝	jie
+湞	zhen
+湟	huang
+湢	bi
+湣	min hun
+湧	yong chong	2070
+湨	ju
+湫	qiu jiao jiu
+湮	yan yin
+湯	tang shang yang	1356
+湲	yuan
+湳	nan
+湶	quan
+湻	chun
+湽	zi
+湾	wan	545
+湿	shi ta xi xie chi	1517
+満	man	515
+溂	la
+溌	po
+溍	jin
+溏	tang
+源	yuan	738
+溓	lian xian
+準	zhun	425
+溘	ke
+溙	tai
+溜	liu	2451
+溝	gou kou	1736
+溟	ming
+溠	zha
+溢	yi	2405
+溥	pu fu po	2375
+溧	li
+溪	xi ji
+溫	wen yun
+溭	ze
+溮	shi
+溯	su
+溱	qin zhen
+溲	sou
+溳	yun
+溴	xiu chou
+溶	rong	1364
+溷	hun
+溺	ni niao ruo
+溻	ta
+溽	ru
+溿	pan
+滀	xu chu
+滁	chu
+滂	pang peng
+滃	weng
+滄	cang
+滅	mie	1222
+滇	dian tian zhen
+滈	hao xue
+滉	huang
+滊	xi
+滋	zi	1563
+滌	di
+滍	zhi
+滎	ying xing
+滏	fu
+滑	hua gu	1238
+滓	zi
+滔	tao
+滕	teng
+滙	hui
+滝	long	1478
+滞	zhi chi	1107
+滫	xiu
+滬	hu
+滭	bi
+滮	biao
+滯	zhi chi
+滲	shen sen qin lin
+滴	di	2019
+滷	lu
+滸	hu xu
+滹	hu
+滻	chan
+滽	yong
+滾	gun
+滿	man men
+漁	yu	1094
+漂	piao	1492
+漄	ya
+漆	qi qie	1971
+漈	ji
+漉	lu
+漊	lou
+漌	jin
+漍	guo
+漏	lou	1298
+漐	zhi
+漑	gai
+漓	li
+演	yan yin	267
+漕	cao	2354
+漖	jiao
+漘	chun
+漚	ou
+漛	teng
+漠	mo	1611
+漢	han	1487
+漣	lian lan
+漥	wa
+漦	tai chi
+漩	xuan
+漪	yi
+漫	man	1408
+漬	zi se	1818
+漭	mang
+漯	luo ta
+漰	peng
+漱	shu	2054
+漲	zhang
+漳	zhang
+漵	xu
+漶	huan
+漸	jian qian chan	2115
+漻	liao
+漼	cui
+漾	yang
+漿	jiang
+潁	ying
+潅	guan
+潏	jue shu yu
+潑	po bo
+潒	dang
+潓	hui
+潔	jie	1595
+潗	ji
+潘	pan fan
+潙	wei
+潚	su
+潛	qian
+潜	qian	1329
+潝	xi
+潞	lu
+潟	xi	1204
+潠	xun
+潡	dun
+潢	huang guang
+潤	run	1644
+潦	liao lao
+潨	cong zong
+潬	shan tan
+潭	tan xun
+潮	chao	1231
+潯	xun yin
+潰	kui hui
+潴	zhu
+潸	shan
+潺	chan
+潼	tong chong zhong
+潽	pu
+潾	lin
+澀	se
+澁	se
+澂	cheng
+澃	jiong
+澄	cheng deng	1722
+澆	jiao nao xiao
+澇	lao
+澈	che
+澋	hong
+澌	si
+澍	shu zhu
+澎	peng
+澐	yun
+澑	liu
+澒	hong
+澓	fu
+澔	hao
+澖	xian
+澗	jian
+澘	shan
+澚	ao
+澟	lin
+澠	mian sheng
+澡	zao
+澣	huan
+澤	ze shi yi duo	2374
+澥	xie
+澦	yu
+澧	li
+澨	shi
+澪	ling
+澮	hui kuai
+澯	can
+澰	lian
+澱	dian
+澳	ao yu
+澵	zhen
+澶	chan dan
+澹	dan tan shan
+澼	pi
+澾	ta
+激	ji jiao	560
+濁	zhuo	1883
+濂	lian
+濃	nong	1200
+濅	jin
+濆	fen pen
+濇	se
+濈	ji
+濉	sui
+濊	hui
+濔	mi
+濕	shi ta xi xie chi
+濘	ning zhu
+濚	ying
+濛	meng
+濞	bi pi
+濟	ji qi
+濠	hao
+濡	ru nuan er rou ruan nuo	2260
+濤	tao chao dao
+濨	ci
+濩	huo hu
+濫	lan jian
+濬	xun jun cun
+濮	pu
+濯	zhuo zhao	1698
+濰	wei
+濱	bin
+濳	qian
+濵	bin
+濶	kuo
+濹	me
+濺	jian
+濼	luo po li
+濽	zan
+濾	lv
+瀀	you
+瀁	yang
+瀅	ying
+瀆	du dou
+瀇	wang
+瀉	xie
+瀊	pan
+瀋	shen chen tan	2188
+瀍	chan
+瀏	liu
+瀑	bao pu
+瀕	bin	2367
+瀗	xian
+瀘	lu
+瀚	han
+瀛	ying
+瀝	li
+瀞	jing
+瀟	xiao
+瀠	ying
+瀣	xie
+瀦	zhu
+瀧	long shuang
+瀨	lai
+瀬	lai	1152
+瀯	ying
+瀰	mi ni
+瀲	lian
+瀴	ying
+瀷	yi
+瀹	yue
+瀺	chan
+瀼	nang rang
+瀾	lan
+灃	feng
+灄	she
+灇	cong
+灈	qu
+灉	yong
+灊	qian
+灋	fa
+灌	guan huan
+灎	yan
+灑	sa xi shi li cui xian sen
+灔	yan
+灕	li
+灘	tan	1912
+灝	hao
+灞	ba
+灣	wan
+灤	luan
+灥	xun chuan
+灩	yan
+火	huo	574
+灬	biao
+灮	guang
+灯	deng	1605
+灰	hui	1717
+灵	ling
+灶	zao
+灸	jiu
+灼	zhuo
+災	zai	976
+灾	zai
+炁	qi
+炅	gui jiong
+炆	wen
+炉	lu	1359
+炊	chui	1777
+炎	yan tan	1242
+炒	chao	2001
+炔	que gui
+炕	kang hang
+炖	dun tun
+炗	guang
+炘	xin
+炙	zhi
+炛	guang
+炟	da
+炤	zhao
+炫	xuan
+炬	ju
+炭	tan	1307
+炮	pao bao ba
+炯	jiong
+炰	pao
+炱	tai
+炳	bing
+炴	yang
+炷	zhu
+炸	zha
+点	dian	165
+為	wei	831
+炻	shi
+烈	lie	1397
+烊	yang
+烋	xiu
+烏	wu ya	2042
+烑	yao
+烓	wei
+烔	tong
+烕	mie
+烖	zai
+烘	hong
+烙	lao luo
+烜	hui xuan
+烝	zheng
+烟	yan yin yu
+烤	kao
+烬	jin
+烱	jiong
+烹	peng
+烺	lang
+烽	feng
+焃	he
+焄	xun
+焅	ku
+焆	juan
+焇	xiao
+焈	xi
+焉	yan	2167
+焋	zhuang
+焌	jun
+焏	ji
+焔	yan
+焙	bei
+焚	fen
+焜	kun
+焞	tun
+焠	cui
+無	wu mo	274
+焦	jiao qiao	973
+焫	ruo
+焭	qiong
+焮	xin
+焯	chao zhuo
+焰	yan
+焱	yan
+然	ran	401
+焸	gu xiong ying
+焼	shao	982
+煁	chen
+煅	duan xia
+煆	xia
+煇	hui
+煉	lian lan
+煊	xuan
+煋	xing
+煌	huang
+煎	jian	2458
+煐	ying
+煑	zhu
+煒	wei hui
+煓	tuan
+煕	xi	1241
+煖	nuan
+煗	nuan
+煙	yan yin yu	1290
+煚	jiong
+煜	yu
+煞	sha
+煠	zha
+煢	qiong
+煤	mei
+煥	huan	2228
+煦	xu
+照	zhao	1004
+煨	wei
+煩	fan	2081
+煬	yang
+煮	zhu	1565
+煹	gou
+煽	shan
+熀	huang
+熄	xi
+熅	yun
+熇	he
+熈	xi
+熊	xiong	1105
+熌	shan
+熏	xun
+熒	ying xing jiong
+熔	rong
+熕	gong
+熖	yan
+熙	xi yi
+熚	bi
+熛	biao
+熟	shu shou	1415
+熠	yi
+熢	peng
+熨	yun yu wei
+熬	ao
+熮	liu
+熯	han
+熰	ou
+熱	re	700
+熲	jiong
+熳	man
+熹	xi
+熺	xi
+熾	chi
+熿	huang
+燀	chan
+燁	ye
+燃	ran	948
+燄	yan
+燈	deng	2456
+燉	dun tun
+燋	jiao
+燌	fen
+燎	liao
+燐	lin ling
+燒	shao
+燓	fen
+燔	fan
+燕	yan	2147
+燖	xun qian
+燗	lan
+燙	tang
+燚	yi
+燜	men
+營	ying cuo
+燠	yu
+燥	zao sao	1819
+燦	can
+燧	sui
+燬	hui
+燭	zhu
+燮	xie
+燵	da
+燸	ru
+燹	xian
+燻	xun
+燼	jin
+燾	tao dao
+燿	yao shuo shao
+爀	he
+爆	bao	735
+爇	ruo
+爈	lv lü
+爉	la
+爍	shuo luo
+爐	lu
+爓	yan
+爕	xie
+爗	ye
+爚	yue
+爛	lan
+爝	jue
+爟	guan
+爤	lan
+爨	cuan
+爪	zhao zhua	2025
+爫	zhao
+爬	pa ba
+爭	zheng
+爯	cheng
+爰	yuan
+爲	wei
+爴	jue
+爵	jue
+父	fu	646
+爸	ba
+爹	die
+爺	ye
+爻	yao
+爼	zu
+爽	shuang	2333
+爾	er
+爿	pan
+牀	chuang
+牁	ke
+牂	zang
+牃	die
+牅	yong
+牆	qiang
+片	pian	1076
+版	ban	802
+牋	jian
+牌	pai	2247
+牎	chuang
+牏	yu
+牐	zha
+牒	die
+牓	bang
+牕	chuang
+牖	you
+牗	you
+牘	du
+牙	ya	2067
+牚	cheng
+牛	niu	1202
+牜	niu
+牝	pin	2300
+牞	jiu le
+牟	mou mu	2092
+牠	ta
+牡	mu	2155
+牢	lao lou	2472
+牣	ren
+牧	mu	1360
+牨	gang
+物	wu	215
+牫	ge
+牮	jian
+牯	gu
+牱	ge
+牲	sheng	1274
+牴	di
+牷	quan
+牸	zi
+特	te	234
+牻	mang
+牼	keng
+牽	qian
+牾	wu
+牿	gu
+犀	xi	2426
+犁	li
+犂	li
+犄	ji
+犇	ben
+犉	chun
+犍	jian qian
+犎	feng
+犒	kao
+犓	chu
+犖	luo
+犛	mao
+犠	xi	1189
+犢	du
+犧	xi suo
+犨	chou
+犬	quan	1326
+犭	quan
+犮	ba
+犯	fan	874
+犰	qiu
+犱	ji
+犲	chai
+犴	an han
+状	zhuang	298
+犹	you yao
+犾	yin
+狀	zhuang
+狁	yun
+狂	kuang	1425
+狃	niu
+狄	di ti
+狆	zhong
+狇	mu
+狉	pi
+狌	sheng
+狎	xia
+狐	hu	2185
+狒	fei
+狕	yao
+狖	you
+狗	gou
+狘	xue
+狙	ju	745
+狛	po bo	2196
+狟	huan
+狠	hen hang
+狡	jiao
+狢	he
+狥	xun
+狩	shou	1785
+独	du	365
+狭	xia	1346
+狳	yu
+狴	bi
+狷	juan
+狸	li mai yu	2498
+狹	xia
+狺	yin
+狻	suan jun
+狼	lang	2129
+狽	bei
+狾	zhi
+猂	han
+猄	jing
+猅	pai
+猇	xiao
+猊	ni
+猋	biao
+猍	lai
+猒	yan
+猓	guo
+猖	chang
+猗	yi e wei
+猘	zhi
+猙	zheng
+猛	meng	1301
+猜	cai
+猝	cu
+猞	she
+猟	lie	1851
+猢	hu
+猤	gui
+猥	wei
+猧	wo
+猨	yuan
+猩	xing
+猪	zhu	1684
+猫	mao miao	1702
+猬	wei
+献	xian suo xi yi	637
+猯	tuan
+猱	nao
+猲	ge hai he xie
+猳	jia
+猴	hou
+猵	bian
+猶	you yao	1799
+猷	you	2392
+猹	cha zha
+猺	yao
+猻	sun
+猽	ming
+猾	hua
+猿	yuan	1772
+獃	dai ai
+獄	yu	1529
+獅	shi	1914
+獍	jing
+獎	jiang
+獏	mo
+獐	zhang
+獒	ao
+獖	ben
+獗	jue
+獘	bi
+獝	xu
+獞	tong
+獟	yao
+獠	liao lao
+獣	shou	1714
+獦	ge xie lie
+獧	juan
+獨	du
+獩	hui
+獪	kuai
+獫	xian
+獬	xie jie ha
+獮	xian
+獯	xun
+獰	ning
+獱	bian
+獲	huo hu	964
+獵	lie xi
+獷	guang jing
+獸	shou
+獹	lu
+獺	ta
+獻	xian suo xi yi
+獼	mi
+玀	luo
+玁	xian
+玃	jue
+玄	xuan	1409
+玅	miao
+玆	zi xuan
+率	lv shuai lve lü lüe	383
+玉	yu	737
+玊	su xiu
+王	wang	684
+玎	ding
+玐	ba
+玓	di
+玔	chuan
+玕	gan
+玖	jiu
+玗	yu
+玘	qi
+玜	hong
+玞	fu
+玟	min wen
+玠	jie
+玢	bin fen
+玥	yue
+玦	jue
+玨	jue
+玩	wan	2216
+玪	jian
+玫	mei
+玭	pin
+玲	ling	1931
+玳	dai
+玵	an
+玷	dian
+玹	su xian xuan
+玻	bo
+玼	ci
+玽	ga gou
+玿	shao
+珀	po
+珂	ke	2227
+珅	shen
+珆	yi
+珈	jia
+珉	min
+珊	shan
+珋	liu
+珌	bi
+珍	zhen	1330
+珎	zhen
+珏	jue
+珒	jin
+珓	jiao
+珖	guang
+珙	gong
+珝	xu
+珞	luo
+珠	zhu	1711
+珡	qin
+珣	xun
+珥	er
+珦	xiang
+珧	yao
+珩	heng
+珪	gui
+班	ban bian	1592
+珮	pei
+珱	ying
+珴	e
+珵	cheng
+珷	wu
+珸	wu
+珹	cheng
+珺	jun
+珻	mei
+珽	ting
+現	xian	85
+珿	chu
+琀	han
+琁	xuan qiong
+球	qiu	302
+琄	xuan
+琅	lang
+理	li lai	86
+琇	xiu
+琉	liu	2036
+琊	ya
+琑	suo
+琓	wan
+琚	ju
+琛	chen
+琢	zhuo zuo	2022
+琤	cheng
+琥	hu
+琦	qi
+琨	kun
+琩	bei chang
+琪	qi
+琫	beng
+琬	wan
+琭	lu
+琮	cong
+琯	chu guan
+琰	yan
+琱	diao
+琲	bei
+琳	lin
+琴	qin	1591
+琵	pi	1965
+琶	pa	1966
+琹	qin
+琺	fa
+琿	hui hun
+瑀	yu
+瑁	mao
+瑃	chun
+瑄	xuan
+瑆	xing
+瑇	dai
+瑋	wei
+瑍	huan
+瑑	zhuan
+瑒	chang yang dang
+瑓	lian
+瑕	xia
+瑗	yuan
+瑙	nao
+瑚	hu
+瑛	ying	2393
+瑜	yu
+瑝	huang
+瑞	rui	1873
+瑟	se
+瑠	liu	2352
+瑢	rong
+瑣	suo
+瑤	yao
+瑦	wu
+瑧	zhen
+瑨	jin
+瑩	ying
+瑪	ma
+瑫	tao
+瑭	tang
+瑮	li
+瑯	lang
+瑰	gui
+瑱	tian
+瑲	qiang
+瑳	cuo
+瑶	yao
+瑾	jin
+璀	cui
+璁	cong
+璃	li
+璅	suo
+璆	qiu
+璇	xuan
+璈	ao
+璉	lian
+璋	zhang
+璏	wei
+璐	lu
+璑	wu
+璒	deng
+璗	dang
+璘	lin
+璙	liao
+璚	qiong
+璜	huang
+璞	pu
+璟	jing
+璠	fan
+璡	jin
+璢	liu
+璣	ji
+璥	jing
+璦	ai
+璧	bi
+璨	can
+璩	qu
+璪	zao
+璫	dang
+璮	tan
+璯	hui
+環	huan	409
+璱	se
+璲	sui
+璵	yu
+璹	shu
+璺	wen
+璻	zui
+璽	xi
+璿	xuan
+瓈	li
+瓉	zan
+瓊	qiong
+瓌	gui
+瓏	long
+瓐	lu
+瓓	lan
+瓔	ying
+瓖	xiang
+瓘	guan
+瓚	zan
+瓛	huan
+瓜	gua	2459
+瓞	die
+瓟	bo
+瓠	hu huo
+瓢	piao
+瓣	ban
+瓤	rang
+瓦	wa	1850
+瓧
+瓨	xiang
+瓩	qian
+瓪	ban
+瓫	pen
+瓮	weng
+瓯	ou
+瓰
+瓱
+瓲	wa
+瓴	ling
+瓶	ping	1528
+瓷	ci
+瓸	bai
+瓺	chang
+瓻	chi
+瓼
+瓿	bu
+甁	ping
+甃	zhou
+甄	zhen
+甅
+甆	ci
+甌	ou
+甍	meng
+甎	zhuan
+甑	zeng
+甒	wu
+甓	pi
+甕	weng	2448
+甖	ying
+甗	yan
+甘	gan	1248
+甚	shen	1961
+甜	tian
+甞	chang
+生	sheng	29
+甠	qing
+甡	shen
+産	chan	161
+甤	rui
+甥	sheng
+甦	su	2429
+甧	shen
+用	yong	107
+甩	shuai
+甪	lu
+甫	fu bu	2270
+甬	yong
+甯	ning
+田	tian	90
+由	you yao	325
+甲	jia	1073
+申	shen	492
+甶	fu
+男	nan	240
+甸	dian tian sheng ying
+甹	ping
+町	ding ting zheng tian	292
+画	hua	199
+甼	ting
+甽	zhen
+甾	zai zi
+甿	meng
+畀	bi
+畃	xun
+畄	liu
+畆	mu
+畇	yun
+畈	fan
+畉	fu
+畊	geng
+畋	tian
+界	jie	158
+畍	jie
+畎	quan
+畏	wei	2389
+畐	fu
+畑	tian	1176
+畒	mu
+畔	pan	2049
+畗	da
+留	liu	731
+畚	ben
+畛	zhen
+畜	chu xu	1824
+畝	mu	2327
+畞	mu
+畟	ce
+畠	tian	1860
+畡	gai
+畢	bi
+畤	zhi
+略	lve lüe	774
+畦	qi
+畧	lve lüe
+畩	yi
+番	fan pan bo po	348
+畫	hua
+畬	she yu
+畭	yu
+畯	jun
+異	yi	631
+畱	liu
+畲	she
+畳	die	1665
+畴	chou
+當	dang
+畷	zhui
+畸	ji qi
+畹	wan
+畺	jiang
+畻	cheng
+畼	chang
+畽	tun
+畾	lei
+畿	ji	1683
+疁	liu
+疂	die
+疅	jiang
+疆	jiang qiang
+疇	chou
+疉	die
+疊	die
+疋	ya pi shu
+疌	jie
+疎	shu	1572
+疏	shu
+疐	zhi di
+疑	yi ni ning	283
+疒	ne
+疓	nai
+疔	ding
+疕	bi
+疙	ge yi
+疚	jiu
+疜	xia
+疝	shan
+疢	chen
+疣	you
+疤	ba
+疥	jie
+疫	yi	1661
+疰	zhu
+疱	pao
+疲	pi	1263
+疳	gan
+疴	ke
+疵	ci
+疷	zhi
+疸	dan
+疹	zhen chen
+疺	fa
+疼	teng
+疽	ju
+疾	ji	1577
+疿	fei
+痀	gou kou
+痁	shan
+痂	jia
+痃	xuan
+痄	zha
+病	bing	384
+痆	nie
+症	zheng	1111
+痊	quan
+痌	tong
+痍	yi
+痎	jie
+痏	wei
+痒	yang
+痓	chi
+痔	zhi
+痕	hen	1958
+痗	mei
+痘	dou
+痙	jing
+痛	tong	903
+痜	tu
+痝	mang
+痞	pi
+痟	xiao
+痠	suan
+痡	fu
+痢	li	2037
+痣	zhi
+痤	cuo
+痧	sha
+痩	shou
+痬	yi
+痮	zhang
+痯	guan
+痰	tan
+痱	fei
+痲	ma
+痳	lin
+痴	chi	1663
+痹	bi bei
+痺	bi
+痼	gu
+痾	e
+痿	wei
+瘀	yu
+瘁	cui
+瘂	ya
+瘃	zhu
+瘄	cu
+瘇	zhong
+瘈	chi
+瘉	yu
+瘊	hou
+瘋	feng
+瘌	la
+瘍	yang
+瘏	tu
+瘒	wen
+瘓	huan
+瘕	jia xia
+瘖	yin
+瘘	lou lv lü
+瘙	sao
+瘛	chi
+瘜	xi
+瘝	guan
+瘞	yi
+瘟	wen
+瘠	ji
+瘡	chuang
+瘢	ban
+瘣	hui
+瘤	liu	2373
+瘥	chai cuo
+瘦	shou
+瘧	nve yao
+瘨	dian
+瘩	da
+瘭	biao
+瘰	luo
+瘲	zong
+瘳	chou
+瘴	zhang
+瘵	zhai
+瘸	que
+瘹	diao
+瘺	lou lv
+瘻	lou lv
+瘼	mo
+癀	huang
+癁	fu
+療	liao	600
+癃	long
+癄	qiao
+癅	liu
+癆	lao
+癇	xian
+癈	fei
+癉	dan tan
+癊	yin
+癋	he
+癌	ai	2233
+癒	yu tou	1667
+癕	yong
+癖	pi	1973
+癘	li lai
+癙	shu
+癜	dian
+癟	bie
+癡	chi
+癢	yang
+癤	jie
+癥	zheng
+癧	li
+癨	huo
+癩	lai
+癪	ji
+癬	xuan
+癭	ying
+癮	yin
+癯	qu wo
+癰	yong
+癱	tan
+癲	dian
+癴	luan
+癶	bo
+癸	gui
+発	fa	32
+登	deng de	566
+發	fa bo fei
+白	bai	483
+百	bai	163
+皀	bi ji
+皁	zao
+皃	mao
+的	de di	105
+皅	pa
+皆	jie	1267
+皇	huang wang	721
+皈	gui
+皋	gao yao hao
+皌	mo
+皍	ji
+皎	jiao
+皐	gao	2240
+皓	hao	2428
+皕	bi
+皖	wan huan
+皙	xi
+皚	ai
+皛	xiao
+皜	hao
+皝	huang
+皞	hao
+皟	ze
+皠	cui
+皡	hao
+皢	xiao
+皣	ye
+皤	po
+皥	hao
+皦	jiao
+皧	ai
+皨	xing
+皪	li
+皭	jiao
+皮	pi	1092
+皯	gan
+皰	pao
+皴	cun
+皶	zha
+皷	gu
+皸	jun
+皹	jun
+皺	zhou
+皽	zhao
+皿	min	1812
+盁	ying
+盂	yu
+盃	bei
+盅	zhong chong
+盆	pen	1654
+盈	ying
+盉	he
+益	yi	674
+盋	bo
+盌	wan
+盍	he ke
+盎	ang
+盒	he
+盔	kui
+盖	gai ge he hai
+盗	dao	1051
+盙	fu
+盛	sheng cheng	712
+盜	dao
+盞	zhan
+盟	meng	587
+盠	li
+盡	jin
+監	jian kan	408
+盤	pan xuan	881
+盥	guan
+盦	an
+盧	lu	1483
+盨	xu
+盪	dang tang
+盬	gu
+目	mu	76
+盰	gan
+盱	xu
+盲	mang	1767
+直	zhi	246
+盶	yuan
+相	xiang	45
+盹	dun zhun
+盻	xi
+盼	pan fen
+盾	dun yun	1476
+眀	ming
+省	sheng xing xian	548
+眄	mian
+眆	fang
+眇	miao
+眈	dan
+眉	mei	2177
+眊	mao
+看	kan	1060
+県	xian	140
+眎	shi
+眒	shen
+眔	da
+眕	zhen
+眗	ju
+眙	yi chi
+眚	sheng
+眛	mei
+眜	mo
+眞	zhen	2359
+真	zhen	279
+眠	mian	1315
+眢	yuan
+眤	ni
+眥	zi
+眦	zi
+眨	zha
+眩	xuan huan
+眭	sui gui hui
+眮	tong
+眯	mi
+眴	xuan
+眵	chi
+眶	kuang
+眷	juan
+眸	mou
+眹	zhen
+眺	tiao	1726
+眼	yan wen	1527
+眽	mo
+眾	zhong
+着	zhe zhuo zhao zhu chu	376
+睂	mei
+睅	han
+睆	huan
+睇	di ti
+睊	juan
+睍	xian
+睎	xi
+睏	kun
+睒	shan
+睖	leng
+睗	shi
+睘	qiong
+睚	ya
+睛	jing
+睜	zheng
+睞	lai
+睟	sui
+睠	juan
+睡	shui	1739
+睢	sui hui
+督	du	534
+睤	bi
+睥	pi bi
+睦	mu	1993
+睧	hun
+睨	ni
+睪	gao
+睫	jie
+睬	cai
+睰	ma
+睲	xing
+睳	hui
+睴	gun
+睹	du
+睺	hou
+睼	tian
+睽	kui ji
+睾	gao
+睿	rui
+瞀	mao wu
+瞄	miao
+瞋	chen
+瞌	ke
+瞍	sou
+瞎	xia
+瞑	ming mian	2326
+瞔	ze
+瞕	zhang
+瞖	yi
+瞚	shun
+瞞	man men
+瞟	piao
+瞠	cheng
+瞢	meng
+瞤	run
+瞥	pie
+瞧	qiao
+瞩	zhu
+瞪	deng
+瞬	shun	1265
+瞭	le liao
+瞮	che
+瞯	xian
+瞰	kan
+瞱	ye
+瞳	tong	2069
+瞵	lin lian
+瞶	gui
+瞹	ai
+瞻	zhan
+瞼	jian
+瞽	gu
+瞾	zhao
+瞿	qu ju
+矃	ning
+矇	meng
+矉	pin
+矍	jue
+矑	lu
+矒	meng
+矕	man
+矗	chu
+矙	kan
+矚	zhu
+矛	mao	1538
+矜	jin qin guan
+矞	yu xu
+矟	shuo
+矠	ze
+矢	shi	1294
+矣	yi
+矤	shen
+知	zhi	205
+矦	hou
+矧	shen
+矩	ju	2380
+矪	zhou
+矬	cuo
+短	duan	689
+矮	ai
+矯	jiao	2105
+矰	zeng
+矱	yue huo wo
+石	shi dan	342
+矴	ding
+矸	gan
+矻	ku
+矼	gang
+砂	sha	1146
+砅	li
+砆	fu
+砉	hua xu
+砌	qi qie
+砍	kan
+砎	jie
+砑	ya
+砒	pi
+研	yan xing	336
+砕	sui	1579
+砙	wa
+砝	fa
+砠	ju zu
+砡	yu
+砢	ke
+砣	tuo
+砥	di zhi
+砦	zhai	2304
+砧	zhen
+砬	la li
+砭	bian
+砮	nu
+砰	peng
+砲	pao bao ba	1268
+破	po	590
+砵	bo
+砷	shen
+砺	li
+砿	kuang
+硃	zhu shu
+硄	kuang
+硅	gui
+硇	nao
+硈	qia
+硌	ge luo
+硎	xing keng
+硏	yan xing
+硑	peng
+硒	xi
+硜	keng
+硝	xiao qiao	2154
+硞	que
+硠	lang
+硡	hong
+硣	xiao
+硤	xia
+硨	che
+硪	wo e
+硫	liu	1867
+硬	ying	1101
+确	que
+硯	yan	2500
+硲	yu
+硴	hua
+硺	zhuo
+硼	peng
+硾	zhui
+碁	qi	1609
+碆	bo
+碇	ding
+碊	jian
+碌	lu liu
+碍	ai
+碎	sui
+碏	que
+碑	bei po	1792
+碓	dui	2364
+碔	wu
+碕	qi
+碗	wan
+碘	dian
+碚	bei
+碝	ruan
+碞	yan
+碟	die
+碡	zhou
+碣	jie ya
+碤	ying
+碧	bi	2455
+碨	wei
+碩	shuo shi
+碪	zhen
+碬	xia
+碭	dang
+碯	nao
+碰	peng
+碱	jian kan xian
+碲	di
+碳	tan
+碵	tian
+確	que	252
+碻	que
+碼	ma
+碽	gong
+碾	nian
+碿	su
+磁	ci	1686
+磅	pang bang
+磆	hua
+磇	pi
+磈	wei
+磉	sang
+磊	lei
+磋	cuo
+磌	tian
+磎	xi
+磐	pan	1701
+磑	wei
+磒	yun
+磓	dui
+磔	zhe
+磕	ke
+磖	la
+磚	zhuan tuan chuan
+磛	chan
+磟	liu
+磠	lu
+磡	kan
+磤	yin
+磦	biao
+磧	qi
+磨	mo	1608
+磪	cui
+磬	qing
+磯	ji	1444
+磲	qu
+磳	zeng
+磴	deng teng
+磶	xi
+磷	lin ling
+磹	tan
+磺	huang
+磻	pan
+磽	qiao
+磾	di
+磿	li
+礀	jian
+礁	jiao	1977
+礆	jian
+礇	yu
+礌	lei
+礎	chu	1224
+礐	que
+礑	dang
+礒	yi	2344
+礙	ai
+礚	ke
+礛	jian
+礜	yu
+礞	meng
+礟	pao
+礠	ci
+礥	xian
+礦	kuang
+礧	lei
+礩	zhi
+礪	li
+礫	li luo
+礬	fan
+礭	que
+礮	pao bao ba
+礰	li
+礱	long
+礴	bo
+礵	shuang
+示	shi	237
+礻	shi
+礼	li	1185
+礽	pin reng
+社	she	21
+礿	yue
+祀	si
+祁	qi
+祄	xie
+祅	yao
+祆	xian
+祇	qi	2169
+祈	qi	1462
+祉	zhi	1063
+祊	beng fang
+祋	ci dui
+祏	shi
+祐	you	1706
+祑	zhi
+祓	fu fei
+祔	fu
+祕	mi bi
+祖	zu jie	1226
+祗	zhi
+祘	suan
+祚	zuo
+祛	qu
+祜	hu
+祝	zhu zhou chu	1184
+神	shen	347
+祟	sui
+祠	ci
+祢	mi ni
+祥	xiang	1273
+祧	tiao
+票	piao	489
+祩	zhu
+祫	xia
+祭	ji zhai	1124
+祲	jin
+祷	dao
+祹	tao
+祺	qi
+祻	gu
+祼	guan
+祾	ling
+祿	lu
+禀	bing lin
+禁	jin	681
+禄	lu	2126
+禅	chan shan	1902
+禊	xi
+禋	yin
+禌	zi
+禍	huo	2010
+禎	zhen	2083
+福	fu	467
+禑	wu
+禓	yang
+禔	zhi
+禕	ma yi
+禖	mei
+禘	di
+禛	zhen
+禜	yong
+禝	ji
+禡	ke ma
+禦	yu ya
+禧	xi
+禨	ji
+禩	si
+禪	chan shan
+禫	dan
+禮	li
+禯	nong
+禰	mi ni
+禱	dao
+禳	rang
+禴	yue
+禸	rou
+禹	yu
+禺	yu ou yong
+离	li chi gu
+禽	qin
+禾	he
+禿	tu
+秀	xiu	848
+私	si	242
+秂	ren
+秄	zi
+秇	yi
+秈	xian
+秉	bing
+秊	nian
+秋	qiu	635
+秌	qiu
+种	zhong chong
+秏	hao
+科	ke	531
+秒	miao	1015
+秔	jing
+秕	bi
+秖	zhi
+秘	mi bi	862
+秚	ban
+秝	li
+秞	you
+租	zu ju	2089
+秠	pi
+秡	bo
+秢	ling
+秣	mo
+秤	cheng
+秥	nian
+秦	qin	1894
+秧	yang
+秩	zhi	1275
+秪	zhi
+秫	shu
+秬	ju
+秭	zi
+称	cheng chen	985
+秱	tong
+秸	jie ji
+移	yi chi	448
+秼	zhu
+稀	xi	2232
+稂	lang
+稃	fu
+稇	kun
+稈	gan
+稉	jing
+稊	ti
+程	cheng	514
+稌	tu
+稍	shao
+税	shui tuo tui tuan	289
+稑	lu
+稔	ren	1775
+稕	zhun
+稗	bai
+稘	ji
+稙	zhi
+稚	zhi	1560
+稛	kun
+稜	leng ling	2091
+稞	ke
+稟	bing lin
+稠	chou diao
+稡	zui
+稧	xi
+稫	bi pi
+稭	jie
+種	zhong chong	461
+稯	zong
+稰	xu
+稱	cheng chen
+稲	dao	1038
+稴	xian
+稵	zi
+稷	ji ze
+稸	xu
+稹	zhen
+稺	zhi
+稻	dao
+稼	jia	1264
+稽	ji qi	2372
+稾	gao
+稿	gao	1400
+穀	gu gou	1744
+穂	sui	1656
+穃	rong
+穄	ji
+穅	kang
+穆	mu
+穇	shan can cen
+穈	men mi mei
+穉	zhi
+穌	su
+積	ji	541
+穎	ying
+穏	wen	1535
+穐	qiu
+穕	qie
+穖	ji
+穗	sui
+穙	pu
+穜	tong
+穝	zuo zui
+穟	sui
+穠	nong
+穡	se
+穢	hui
+穣	rang	2464
+穥	yu
+穧	ji
+穩	wen
+穪	cheng
+穫	huo hu	1642
+穭	lv
+穰	rang reng
+穴	xue jue	1366
+穵	wa
+究	jiu	368
+穸	xi
+穹	qiong
+空	kong	304
+穽	jing
+穾	yao
+穿	chuan
+窀	zhun
+突	tu	521
+窂	lao
+窃	qie	1871
+窄	zhai
+窅	yao
+窆	bian
+窈	yao
+窊	wa
+窋	zhu
+窐	gui wa
+窑	yao
+窒	zhi die	1776
+窓	chuang	1186
+窔	yao
+窕	tiao yao
+窖	jiao
+窗	chuang cong
+窘	jiong
+窞	dan
+窟	ku
+窠	ke
+窣	su
+窩	wo
+窪	wa gui	1853
+窬	yu
+窮	qiong gong	1756
+窯	yao	2072
+窰	yao
+窳	yu
+窵	diao
+窶	ju lou
+窹	wu
+窺	kui
+窻	chuang
+窼	zhao
+窾	kuan
+窿	long
+竃	zao
+竄	cuan
+竅	qiao
+竆	qiong
+竇	dou du
+竈	zao
+竉	long
+竊	qie
+立	li	58
+竌	chu
+竍	shi
+竎	fu
+竏	qian
+竑	hong
+竒	qi
+竓	hao
+竕	fen
+站	zhan
+竚	zhu
+竛	ling
+竜	long	1195
+竝	bing
+竟	jing
+章	zhang	990
+竡	bai
+竢	si
+竣	jun
+童	tong zhong	1138
+竦	song
+竧	jing
+竨	diao
+竩	yi
+竪	shu	2370
+竫	jing
+竬	qu
+竭	jie
+端	duan zhuan	960
+竰	li
+竱	zhuan
+竴	cun
+競	jing	610
+竸	jing
+竹	zhu	593
+竺	zhu du
+竻	le
+竽	yu
+竾	chi
+竿	gan	2416
+笂	wan
+笄	ji
+笆	ba
+笇	suan
+笈	ji
+笊	zhao
+笋	sun xun yun
+笏	hu wen	2306
+笑	xiao	913
+笒	cen
+笔	bi
+笘	shan	2268
+笙	sheng
+笛	di	1928
+笞	chi
+笟	gu
+笠	li	1499
+笣	bao
+笥	si
+符	fu	1798
+笧	ce
+笨	ben
+笩	fa
+笪	da dan
+笫	zi
+第	di	160
+笭	ling
+笮	ze zuo zha
+笯	nu
+笰	fu
+笱	gou
+笳	jia
+笴	gan
+笵	fan
+笶	shi
+笹	shi ti	1743
+笻	qiong
+笽	min
+笿	luo
+筀	gui
+筁	qu
+筅	xian
+筆	bi	1132
+筇	qiong
+筈	kuo gua
+等	deng	798
+筋	jin	744
+筌	quan
+筍	sun xun yun
+筎	ru
+筏	fa
+筐	kuang
+筑	zhu	1530
+筒	tong dong	1631
+答	da	486
+筕	hang
+策	ce	209
+筝	zheng
+筠	jun yun
+筤	lang
+筥	ju
+筦	guan
+筧	jian
+筩	tong
+筪	xia
+筬	cheng
+筭	suan
+筮	shi
+筯	zhu
+筰	zuo
+筱	xiao
+筲	shao
+筳	ting
+筴	gui ce jia
+筵	yan
+筷	kuai
+筹	chou
+筺	kuang
+筿	xiao
+箄	bi pai bei
+箆	bi
+箇	ge
+箉	guai
+箋	jian
+箍	gu
+箎	chi
+箏	zheng	2290
+箐	qing jing qiang
+箑	sha
+箒	zhou
+箔	bo
+箕	ji	2023
+箖	lin
+算	suan	361
+箘	jun
+箙	fu
+箚	zha
+箛	gu
+箜	kong
+箝	qian
+箞	qian
+箟	jun
+箠	chui
+管	guan	517
+箥	bo
+箪	dan
+箬	ruo
+箭	jian
+箯	bian
+箰	sun
+箱	xiang	1357
+箲	xian
+箴	zhen
+箵	xing
+箶	hu
+箸	zhu zhuo	2156
+箺	chun
+箻	lv lü
+箼	wu
+箽	dong
+節	jie	934
+篁	huang
+篂	xing
+範	fan	1088
+篅	chuan
+篆	zhuan	2243
+篇	pian	2076
+篈	feng
+築	zhu	821
+篊	huang
+篋	qie
+篌	hou
+篏	qian
+篔	yun
+篖	tang
+篗	yue
+篙	gao
+篚	fei
+篛	ruo
+篝	gou
+篠	xiao	1556
+篤	du	1942
+篥	li
+篦	bi pi
+篨	chu
+篩	shai
+篪	chi
+篭	long	2237
+篰	bu
+篲	hui
+篳	bi
+篴	di
+篵	cong
+篶	yan
+篷	peng
+篸	zan cen can
+篹	zhuan
+篺	pi
+篼	dou
+篾	mie
+簀	ze
+簁	shai
+簂	gui
+簃	yi
+簄	hu
+簆	kou
+簇	cu
+簉	zao
+簋	gui
+簌	su
+簍	lou
+簎	ce
+簏	lu
+簑	suo	2427
+簒	cuan
+簓	diao
+簔	suo
+簗	zhu	2278
+簙	bo
+簛	shai
+簞	dan
+簟	dian
+簠	fu
+簡	jian	983
+簣	kui
+簥	jiao
+簦	deng
+簧	huang
+簨	sun
+簪	zan
+簫	xiao
+簬	lu
+簱	qi
+簳	gan
+簴	ju
+簶	lu
+簷	yan dan
+簸	bo
+簹	dang
+簺	sai
+簽	qian
+簾	lian
+簿	bu bo	1358
+籀	zhou
+籃	lan
+籅	yu
+籆	yue
+籊	ti
+籌	chou
+籍	ji jie	907
+籏	qi
+籐	teng
+籑	zhuan
+籒	zhou
+籓	fan
+籔	sou
+籕	zhou
+籖	qian
+籗	zhuo
+籘	teng
+籙	lu
+籚	lu
+籛	jian
+籜	tuo
+籝	ying
+籞	yu
+籟	lai
+籠	long
+籡	qie
+籣	lan
+籤	qian
+籥	yue
+籧	qu
+籩	bian
+籬	li
+籭	si
+籮	luo
+籯	ying
+籰	yue
+籲	yu xu
+米	mi	61
+籵	fan
+籹	nv nü
+籼	xian
+籽	zi
+籾	ni
+粁	qian
+粂	zhai
+粃	bi
+粆	sha
+粇	kang
+粉	fen	1484
+粋	cui sui	1768
+粍	zhe
+粏	tai
+粐	hu
+粒	li	1635
+粔	ju
+粕	po	1905
+粗	cu	1689
+粘	zhan nian	1410
+粛	su	1549
+粞	xi
+粟	su	2146
+粠	hong
+粡	tong
+粢	zi ci
+粤	yue
+粥	zhou yu	2280
+粦	lin
+粧	zhuang	1545
+粨	bai
+粫	er
+粭	he
+粮	liang
+粰	fu
+粱	liang
+粲	can
+粳	jing
+粶	lu
+粷	ju
+粹	cui sui
+粺	bai
+粻	zhang
+粼	lin
+粽	zong
+精	jing	752
+粿	guo
+糀	hua
+糂	san
+糄	bian
+糅	rou
+糇	hou
+糈	xu
+糉	zong
+糊	hu
+糍	ci
+糎	li
+糏	xie
+糒	bei
+糓	gu
+糔	xiu
+糕	gao
+糖	tang	1471
+糗	qiu
+糘	jia
+糙	cao
+糚	zhuang
+糜	mi mei
+糝	shen san
+糞	fen	2473
+糟	zao
+糠	kang
+糢	mo
+糦	xi
+糧	liang	1354
+糩	kuai
+糫	huan
+糯	nuo
+糲	li
+糴	di
+糵	nie
+糶	tiao
+糸	si mi	1488
+糺	jiu
+系	xi ji	567
+糾	jiu jiao	1820
+紀	ji	780
+紂	zhou
+紃	xun
+約	yue yao di	94
+紅	hong gong	1299
+紆	yu
+紇	ge he
+紈	wan
+紉	ren
+紊	wen
+紋	wen	1519
+納	na	987
+紏	tou
+紐	niu
+紑	fou
+紒	ji
+紓	shu
+純	chun zhun tun quan zi	1044
+紕	pi
+紖	zhen
+紗	sha miao
+紘	hong	1685
+紙	zhi	559
+級	ji zhui	785
+紛	fen	994
+紜	yun
+紝	ren
+紞	dan
+素	su	660
+紡	fang bang	1876
+索	suo	1127
+紣	cui
+紦	ha
+紪	qi
+紫	zi	1516
+紬	chou
+紭	hong
+紮	zha za
+累	lei luo	1662
+細	xi	537
+紱	fu
+紲	xie yi
+紳	shen	1790
+紵	zhu
+紹	shao chao	963
+紺	gan	1825
+紼	fu
+紽	tuo
+紾	zhen
+紿	dai
+絀	chu
+絁	shi
+終	zhong	256
+絃	xian
+組	zu	204
+絅	jiong
+絆	ban	2220
+絇	qu
+絈	mo
+絋	kuang
+経	jing	79
+絍	ren
+絎	hang
+絏	xie
+結	jie ji	162
+絑	zhu
+絓	gua
+絖	kuang
+絗	hu
+絙	huan geng
+絚	geng
+絛	tao
+絜	jie
+絝	ku
+絞	jiao xiao	1288
+絡	luo lao	806
+絢	xuan	2315
+絣	beng bing peng
+絥	fu
+給	gei ji	615
+絧	dong
+絨	rong
+絪	yin
+絮	xu chu nv nü
+絰	die
+統	tong	125
+絲	si
+絳	jiang
+絵	hui	895
+絶	jue	784
+絸	jian
+絹	juan	1916
+絺	zhi chi
+絻	mian
+絽	lv lü
+絿	qiu
+綁	bang
+綂	tong
+綃	xiao shao
+綅	qin
+綆	geng bing
+綈	ti
+綉	xiu
+綋	hong
+綌	xi
+綍	fu
+綏	sui rui
+綑	kun
+經	jing
+綖	yan
+綗	jiong
+継	ji	743
+続	xu	141
+綛	ren
+綜	zong zeng	2194
+綝	chen
+綞	duo zhui
+綟	li
+綠	lv lu
+綢	chou tao
+綣	quan
+綦	qi
+綧	zhun
+綪	qian
+綫	xian
+綬	shou
+維	wei	643
+綮	qi qing
+綯	tao
+綰	wan
+綱	gang	1053
+網	wang	1194
+綳	beng
+綴	zhui chuo	2149
+綵	cai
+綶	guo
+綷	cui
+綸	lun guan
+綹	liu
+綺	qi	2413
+綻	zhan
+綽	chuo chao
+綾	ling	1759
+綿	mian	1495
+緀	qi
+緂	tian
+緃	zong
+緄	gun hun
+緅	zou
+緆	xi
+緇	zi
+緊	jin	677
+緋	fei	2443
+緌	rui
+緍	min
+緎	yu
+総	zong	129
+緑	lv lü	1180
+緒	xu	952
+緕	zi
+緖	xu
+緗	xiang
+緘	jian
+緙	ke
+線	xian	382
+緜	mian
+緝	ji qi
+緞	duan
+締	di	797
+緡	min mian
+緢	miao
+緣	yuan
+緤	xie
+緥	bao
+緦	si
+編	bian	591
+緩	huan	933
+緪	geng
+緫	cong
+緬	mian
+緭	wei
+緯	wei	1430
+緱	gou
+緲	miao
+練	lian	788
+緵	zong
+緶	bian pian
+緹	ti
+緺	gua
+緻	zhi	2460
+縀	xia
+縁	yuan	1291
+縄	sheng	1075
+縅	wei
+縈	ying
+縉	jin
+縊	yi
+縋	zhui
+縐	zhou
+縑	jian
+縒	ci
+縕	wen yun
+縗	cui
+縛	fu	1764
+縜	yun
+縝	zhen
+縞	gao	2491
+縟	ru
+縠	hu
+縡	zai
+縢	teng
+縣	xian xuan
+縦	zong	1258
+縧	tao
+縨	huang
+縫	feng	1723
+縬	cu
+縭	li
+縮	suo su	909
+縯	yan
+縱	zong
+縲	lei
+縳	juan
+縵	man
+縶	zhi
+縷	lv
+縹	piao
+縺	lian
+縻	mi
+總	zong cong
+績	ji	820
+縿	shan
+繁	fan po pan min	1198
+繃	beng
+繄	yi
+繅	sao zao
+繆	miu mou miao mu liao jiu lu
+繇	yao you zhou
+繊	xian	1451
+繋	ji
+繍	xiu
+繎	ran
+繐	sui
+繒	zeng
+織	zhi	608
+繕	shan	2195
+繖	san
+繘	yu
+繙	fan
+繚	liao
+繝	jian
+繞	rao
+繟	chan
+繡	xiu
+繢	hui
+繥	xi
+繦	qiang
+繧	wen
+繩	sheng ying min
+繪	hui
+繫	xi ji
+繭	jian	2495
+繮	jiang
+繯	huan
+繰	qiao sao zao	872
+繳	jiao zhuo
+繵	dan
+繸	sui
+繹	yi
+繻	xu ru
+繼	ji
+繽	bin
+繾	qian
+繿	lan
+纁	xun
+纂	zuan
+纃	qi
+纆	mo
+纇	lei
+纈	xie
+纉	zuan
+纊	kuang
+續	xu
+纍	lei luo
+纎	xian
+纏	chan
+纐	jiao
+纑	lu
+纒	chan
+纓	ying
+纔	cai zai
+纕	xiang rang
+纖	xian qian jian
+纘	zuan
+纚	li
+纛	dao du
+纜	lan
+纝	lei
+纞	lian
+缶	guan fou	1543
+缸	gang
+缺	que kui
+缻	fou
+缼	que
+缽	bo
+缾	ping
+缿	xiang
+罃	ying
+罄	qing
+罅	xia
+罇	zun
+罌	ying
+罍	lei
+罎	tan dan shan
+罏	lu
+罐	guan
+网	wang
+罒	wang
+罓	gang
+罔	wang
+罕	han
+罘	fu
+罛	gu
+罜	zhu
+罝	ju
+罟	gu
+罠	min
+罡	gang
+罣	gua
+罤	ti
+罥	juan
+罦	fu
+罧	shen
+罨	yan
+罩	zhao
+罪	zui	732
+罫	gua
+罭	yu
+置	zhi	277
+罰	fa	1220
+罱	lan nan
+署	shu	725
+罵	ma	2467
+罷	ba pi bi bai	2104
+罸	fa
+罹	li
+罽	ji
+罾	zeng
+罿	chong
+羀	liu
+羂	juan
+羃	mi
+羅	luo	1831
+羆	pi
+羇	ji
+羈	ji
+羊	yang xiang	1852
+羋	mi mie
+羌	qiang
+羍	da
+美	mei	462
+羏	yang
+羐	you
+羑	ti you
+羔	gao
+羖	gu
+羗	qiang
+羚	ling
+羜	zhu
+羝	di
+羞	xiu
+羡	xian yi yan
+羢	rong
+羣	qun
+群	qun	1012
+羦	huan
+羨	xian yi yan
+義	yi	415
+羪	yang
+羭	yu
+羮	geng
+羯	jie
+羲	xi
+羴	shan
+羶	shan dan
+羸	lei lian
+羹	geng lang
+羼	chan
+羽	yu hu	748
+羿	yi
+翀	chong
+翁	weng	2064
+翃	hong
+翅	chi
+翆	cui
+翈	xia
+翊	yi
+翌	yi	1070
+翎	ling
+翏	liu
+習	xi	706
+翔	xiang	1936
+翕	xi
+翛	xiao shu
+翟	zhai di
+翠	cui	2200
+翡	fei
+翣	sha
+翥	zhu
+翦	jian
+翨	chi
+翩	pian
+翫	wan	2134
+翬	hui
+翮	he li
+翯	he hao
+翰	han
+翲	piao
+翳	yi
+翹	qiao
+翺	ao
+翻	fan	1465
+翼	yi	1201
+翽	hui
+翾	xuan
+翿	dao
+耀	yao shuo shao	2253
+老	lao	803
+耂	lao
+考	kao	196
+耄	mao
+者	zhe	38
+耆	qi shi zhi
+耇	gou
+耈	gou
+耊	die
+耋	die
+而	er neng
+耍	shua sha
+耎	ruan
+耏	nai
+耐	nai neng	1295
+耑	zhuan duan
+耒	lei
+耓	ting
+耔	zi
+耕	geng	1568
+耖	chao
+耗	hao mao
+耘	yun
+耙	pa ba
+耜	si
+耝	qu
+耞	jia
+耟	ju
+耠	huo
+耡	chu
+耤	ji
+耦	ou
+耨	nou
+耬	lou
+耮	lao
+耰	you
+耳	er reng	1328
+耴	yi
+耵	ding
+耶	ye xie
+耷	da
+耹	qin
+耺	yun
+耻	chi
+耼	dan
+耽	dan
+耾	hong
+耿	geng
+聀	zhi
+聃	dan
+聄	zhen
+聆	ling
+聊	liao
+聒	guo
+聖	sheng	1165
+聘	pin
+聚	ju
+聞	wen	319
+聟	xu
+聠	ping
+聡	cong	1507
+聢	ding
+聤	ting
+聦	cong
+聨	lian
+聭	kui
+聯	lian	1967
+聰	cong
+聱	ao you
+聲	sheng
+聳	song
+聴	ting	781
+聵	kui
+聶	nie zhe she
+職	zhi te	305
+聹	ning
+聻	ni
+聽	ting yin
+聾	long
+聿	yu
+肁	zhao
+肄	yi si
+肅	su xiao
+肆	si ti yi
+肇	zhao	1943
+肈	zhao
+肉	rou	986
+肋	lei le
+肌	ji	1559
+肎	ken
+肓	huang
+肖	xiao	1889
+肘	zhou
+肙	yuan
+肚	du
+肛	gang
+肜	rong chen
+肝	gan	1118
+肞	cha
+股	gu	2212
+肢	zhi	2289
+肤	fu
+肥	fei bi	1469
+肦	fen
+肧	pei
+肩	jian xian	1215
+肪	fang	1878
+肫	zhun chun tun
+肬	you
+肭	na nv nü
+肯	ken	1813
+肱	gong
+育	yu zhou yo	369
+肴	yao
+肸	xi
+肹	xi
+肺	fei pei	1387
+胃	wei	1647
+胄	zhou
+胅	die
+胆	dan	1449
+胈	ba
+胊	qu
+背	bei	696
+胍	gua gu
+胎	tai	1861
+胏	zi
+胒	ni
+胔	zi
+胕	fu
+胖	pang pan ban
+胗	zhen zhun
+胘	xian
+胙	zuo
+胚	pei	2471
+胛	jia
+胝	zhi
+胞	bao pao	1379
+胠	qu
+胡	hu	1995
+胤	yin
+胥	xu
+胦	yang
+胭	yan
+胮	pang
+胯	kua
+胰	yi
+胱	guang
+胲	hai gai
+胳	ge ga
+胴	dong	1904
+胵	chi
+胶	jiao hao
+胸	xiong	1144
+胹	er
+胺	an e
+胻	heng
+胼	pian
+能	neng nai tai	273
+胾	zi
+脂	zhi	1548
+脃	cui
+脅	xie	1183
+脆	cui
+脇	xie	1806
+脈	mai	1477
+脉	mai
+脊	ji	2299
+脋	xie
+脍	kuai
+脖	bo
+脗	wen
+脘	wan
+脚	jiao jue	1228
+脛	jing
+脜	you
+脞	cuo qie
+脠	shan
+脣	chun
+脤	shen
+脧	juan
+脩	xiu	2267
+脬	pao
+脯	pu fu
+脰	dou
+脱	tuo tui	782
+脳	nao	459
+脵	gu
+脹	zhang
+脺	cui
+脼	liang
+脽	shui
+脾	pi pai bi
+腅	dan
+腆	tian
+腇	nei
+腊	la xi lie
+腋	ye
+腌	yan a ang
+腎	shen	1755
+腐	fu	1225
+腑	fu
+腒	ju
+腓	fei
+腔	qiang
+腕	wan	1163
+腗	pi
+腟	chi
+腠	cou
+腡	luo
+腥	xing
+腦	nao
+腧	shu yu
+腨	shuan
+腩	nan
+腫	zhong	2145
+腭	e
+腮	sai
+腯	tu
+腰	yao	1306
+腱	jian
+腴	yu
+腷	bi
+腸	chang	1807
+腹	fu	1286
+腺	xian
+腿	tui
+膀	bang pang
+膁	qian
+膂	lv lü
+膃	wa
+膄	shou
+膅	tang
+膆	su
+膈	ge ga
+膊	bo po lie
+膋	liao
+膎	xie
+膏	gao
+膐	lv lü
+膓	chang
+膕	guo
+膖	pang
+膘	biao piao
+膚	fu	1679
+膛	tang
+膜	mo	1804
+膝	xi	2320
+膞	zhuan
+膠	jiao hao	2357
+膢	lv lü
+膣	zhi
+膤	xue
+膨	peng	1293
+膩	ni
+膮	xiao
+膰	fan
+膲	jiao
+膳	shan	2120
+膴	hu
+膵	cui
+膸	sui
+膺	ying
+膻	shan dan
+膽	dan
+膾	kuai
+膿	nong
+臀	tun
+臁	lian
+臂	bi bei
+臃	yong
+臅	chu
+臆	yi
+臈	la
+臉	lian
+臊	sao
+臋	tun
+臍	qi
+臎	cui
+臏	bin
+臑	nao
+臓	zang	991
+臕	biao
+臖	xing
+臗	kuan
+臘	la xi lie
+臙	yan
+臚	lu lv
+臛	huo
+臝	luo
+臞	qu
+臟	zang
+臠	luan
+臡	ni
+臣	chen	1249
+臤	qian
+臥	wo
+臧	zang cang
+臨	lin	722
+自	zi	19
+臫	jiao
+臬	nie
+臭	chou xiu	1760
+臰	chou
+臱	mian
+臲	nie
+至	zhi	996
+致	zhi	870
+臵	ge
+臶	jian
+臸	zhi
+臹	xiu
+臺	tai yi si
+臻	zhen
+臼	jiu	2048
+臽	xian
+臾	yu yong kui
+臿	cha
+舀	yao
+舁	yu
+舂	chong
+舃	xi
+舄	xi
+舅	jiu
+與	yu
+興	xing	734
+舉	ju
+舊	jiu
+舌	she	1830
+舍	she
+舎	she	1170
+舏	jiu
+舐	shi
+舒	shu
+舓	shi
+舔	tian
+舖	pu
+舗	pu	1412
+舘	guan	2281
+舙	hua
+舚	tian
+舛	chuan	2490
+舜	shun	2384
+舝	xia
+舞	wu	655
+舟	zhou	1786
+舡	chuan xiang
+舢	shan
+舨	ban
+舩	chuan	2420
+航	hang	665
+舫	fang
+般	ban bo pan	649
+舮	lu
+舲	ling
+舳	zhu
+舴	ze
+舵	duo	2225
+舶	bo	1753
+舷	xian
+舸	ge
+船	chuan	713
+舺	xia
+舼	qiong
+艀	fu
+艃	li
+艄	shao
+艅	yu
+艆	lang
+艇	ting	1433
+艉	wei
+艋	meng
+艎	huang
+艏	shou
+艑	bian
+艖	cha
+艗	yi
+艘	sou
+艙	cang
+艚	cao
+艜	dai
+艝	xue
+艟	chong
+艠	deng
+艢	qiang
+艣	lu
+艤	yi
+艦	jian	1363
+艧	huo
+艨	meng
+艪	lu
+艫	lu
+艭	shuang
+艮	gen
+良	liang lang	501
+艱	jian
+色	se shai	621
+艴	fu bo
+艶	yan	2207
+艷	yan
+艸	cao
+艹	cao
+艻	le
+艽	qiu jiao
+艾	ai yi
+艿	nai reng
+芀	tiao
+芁	jiao
+芃	peng
+芄	wan
+芇	mian
+芉	gan
+芊	qian
+芋	yu	2418
+芍	shao que
+芎	xiong
+芑	qi
+芒	mang huang
+芓	zi
+芔	hui
+芖	zhi
+芘	pi bi
+芙	fu	2238
+芚	tun
+芛	wei
+芝	zhi	1052
+芟	shan
+芠	wen
+芡	qian
+芣	fu
+芤	kou
+芥	jie gai	1929
+芦	lu	1733
+芧	xu
+芨	ji
+芩	qin
+芪	qi
+芫	yuan yan
+芬	fen
+芭	ba	2026
+芮	rui
+芯	xin	2202
+芰	ji
+花	hua	578
+芲	hua
+芳	fang	1302
+芴	wu hu
+芷	zhi
+芸	yi yun	719
+芹	qin	2158
+芺	ao
+芻	chu
+芼	mao
+芽	ya	1691
+芾	fei
+芿	reng
+苅	yi	2178
+苆	qie
+苐	ti di
+苑	yuan yu yun wan	2060
+苒	ran
+苓	ling
+苔	tai
+苕	tiao shao
+苗	miao	1713
+苙	li
+苚	yong
+苛	ke he
+苜	mu
+苞	bao pao
+苟	gou
+苠	min
+苡	yi
+苢	yi
+苣	ju qu
+苤	pie
+若	ruo re	458
+苦	ku gu hu	623
+苧	zhu ning
+苨	ni
+苪	bing
+苫	shan	2028
+苭	yao
+苯	ben
+英	ying yang	430
+苳	dong
+苴	ju cha zha zu bao xie
+苶	nie
+苷	gan
+苹	ping peng
+苺	mei
+苻	fu pu
+苽	gu
+苾	bi bie
+茀	fu bo fei bei
+茁	zhuo zhu
+茂	mao	1188
+范	fan
+茄	qie jia
+茅	mao	1895
+茆	mao
+茇	ba pei
+茈	zi ci chai
+茉	mo
+茊	zi
+茋	zhi di
+茌	chi
+茎	jing	2013
+茖	ge
+茗	ming	2365
+茘	li
+茛	gen
+茜	qian xi	2422
+茝	zhi chai
+茞	chen
+茟	yu
+茡	zi
+茢	lie
+茣	wu
+茨	ci	1203
+茫	mang
+茬	cha
+茭	jiao xiao ji
+茮	jiao
+茯	fu
+茰	yu
+茱	zhu
+茲	zi ci
+茳	jiang
+茴	hui
+茵	yin
+茶	cha	1116
+茷	fa
+茸	rong
+茹	ru
+茺	chong
+茼	tong
+茽	zhong
+荀	xun
+荂	fu
+荃	quan
+荄	gai
+荅	da
+荇	xing
+草	cao	967
+荊	jing
+荍	qiao
+荎	chi
+荏	ren	2096
+荐	jian
+荑	yi ti
+荒	huang	1099
+荓	ping
+荔	li
+荕	jin
+荖	lao
+荗	shu
+荘	zhuang	1489
+荢	zi
+荣	rong
+荰	du
+荳	dou
+荵	ren
+荷	he ke	1230
+荸	bi
+荻	di	1630
+荼	tu shu ye
+荽	sui
+荿	cheng
+莀	chen
+莂	bie
+莄	geng
+莅	li
+莆	pu fu
+莇	zhu
+莉	li
+莊	zhuang
+莍	qiu
+莎	sha suo
+莒	ju
+莓	mei
+莔	meng
+莕	xing
+莖	jing
+莘	shen xin
+莙	jun
+莚	yan
+莛	ting
+莜	you diao tiao di
+莝	cuo
+莞	wan guan
+莟	han
+莠	you
+莢	jia
+莦	shao
+莧	xian wan
+莨	lang liang
+莩	piao fu
+莪	e
+莫	mo mu mi
+莬	wen
+莭	jie
+莱	lai
+莵	tu
+莽	mang
+莾	mang
+莿	ci
+菀	wan yun yu
+菁	jing
+菅	jian guan	1562
+菇	gu
+菉	lu
+菊	ju	1287
+菌	jun	1586
+菎	kun
+菏	he
+菐	pu
+菑	zi zai
+菓	guo	1719
+菔	fu
+菖	chang
+菘	song
+菜	cai	1327
+菝	ba
+菟	tu
+菠	bo
+菡	han
+菥	xi si
+菨	jie
+菩	pu bei	2086
+菪	dang
+菫	jin
+華	hua kua	1085
+菰	gu
+菱	ling	1229
+菲	fei
+菴	an
+菶	beng
+菷	zhou
+菸	yan yu
+菹	zu ju
+菻	lin
+菼	tan
+菽	shu jiao
+萁	qi ji
+萃	cui
+萄	tao
+萆	bi bei
+萇	chang
+萊	lai
+萋	qi
+萌	meng	2346
+萍	ping
+萎	wei
+萏	dan
+萑	huan zhui
+萓	yi
+萕	qi
+萗	ce
+萙	zhen
+萠	pan
+萢	pao
+萩	jiao qiu	1544
+萪	ke
+萬	wan mo	2125
+萯	fu
+萱	xuan	2217
+萵	wo
+萸	yu
+萹	bian
+萼	e
+落	luo lao la	420
+葅	zu
+葆	bao
+葇	rou
+葈	xi
+葉	ye xie she	414
+葊	an
+葍	fu
+葎	lv lü
+葏	jing
+葑	feng
+葒	hong
+葖	tu
+著	zhu zhuo	849
+葘	zi
+葙	xiang
+葚	shen ren
+葛	ge	1547
+葜	qia
+葟	huang
+葠	shen
+葡	pu
+葢	gai
+董	dong
+葤	zhou
+葥	jian
+葦	wei	2343
+葧	bo
+葩	pa
+葪	ji
+葫	hu
+葬	zang	754
+葭	jia xia
+葮	duan
+葯	yao shuo
+葰	jun
+葱	cong chuang
+葳	wei
+葴	zhen
+葵	kui	2122
+葶	ting ding
+葷	hun xun
+葸	xi
+葹	shi
+葺	qi
+葼	zong
+葽	yao
+蒁	shu
+蒂	di
+蒄	guan
+蒅	ran
+蒋	jiang	2251
+蒐	sou shao xiao
+蒒	shi
+蒓	chun
+蒔	shi	2368
+蒕	yun
+蒗	lang
+蒙	meng	2360
+蒜	suan
+蒞	li
+蒟	ju
+蒡	bang pang
+蒦	huo
+蒨	qian
+蒩	zu
+蒪	po
+蒭	chu
+蒯	kuai
+蒱	pu
+蒲	pu bo	1887
+蒴	shuo
+蒸	zheng	1552
+蒹	jian
+蒺	ji
+蒻	ruo
+蒼	cang	2276
+蒽	en
+蒾	mi
+蒿	hao gao
+蓀	sun
+蓁	zhen
+蓂	ming
+蓄	xu	1260
+蓆	xi
+蓇	gu
+蓈	lang
+蓉	rong
+蓊	weng
+蓋	gai ge he hai	2388
+蓌	cuo
+蓍	shi
+蓎	tang
+蓏	luo
+蓐	ru
+蓑	suo sui
+蓓	bei
+蓖	bi
+蓙	zuo
+蓚	tiao
+蓜	pei
+蓧	diao
+蓪	tong
+蓬	peng
+蓮	lian	1839
+蓯	cong
+蓰	xi
+蓱	ping
+蓲	qiu ou xu yu fu
+蓴	chun
+蓷	tui
+蓺	yi
+蓻	zi
+蓼	liao lu lao liu	2447
+蓽	bi
+蓿	xu su
+蔀	bu
+蔂	lei
+蔃	jiang qiang
+蔆	ling
+蔇	ji
+蔌	su
+蔎	she
+蔐	di
+蔑	mie	2483
+蔓	man wan
+蔔	bo bu pu
+蔕	di
+蔗	zhe
+蔘	shen
+蔚	wei yu
+蔛	hu
+蔜	ao
+蔞	lou liu lv
+蔟	cu cou chuo
+蔡	cai sa	2319
+蔢	po
+蔣	jiang
+蔤	mi
+蔥	cong chuang
+蔦	niao	2215
+蔧	hui
+蔪	jian
+蔫	nian yan
+蔬	shu
+蔭	yin	2166
+蔯	chen
+蔲	kou
+蔳	qian
+蔴	ma
+蔵	cang zang	468
+蔶	ze
+蔽	bi pie
+蔾	li
+蔿	wei
+蕀	ji
+蕁	qian tan
+蕃	fan pi bo	2361
+蕆	chan
+蕈	xun
+蕉	jiao qiao	2033
+蕊	rui
+蕋	rui
+蕎	qiao jiao
+蕏	chu zha zhu
+蕐	hua
+蕑	jian
+蕒	mai
+蕓	yun
+蕕	you
+蕖	qu
+蕗	lu
+蕘	rao yao
+蕙	hui
+蕚	e
+蕜	fei
+蕝	jue
+蕞	zui
+蕟	fa
+蕠	ru
+蕡	fen
+蕢	kui kuai
+蕣	shun
+蕤	rui
+蕨	jue	2307
+蕩	dang tang
+蕪	wu
+蕫	dong
+蕭	xiao
+蕯	long
+蕷	yu
+蕹	weng
+蕺	ji
+蕻	hong
+蕽	nong
+蕾	lei
+蕿	xuan
+薀	yun
+薁	ao yu
+薄	bao bo	1009
+薅	hao
+薆	ai
+薇	wei
+薈	hui
+薉	hui
+薊	ji
+薋	ci
+薌	xiang
+薏	yi
+薐	leng
+薑	jiang
+薓	shen
+薔	qiang se	2356
+薗	yuan
+薘	da
+薙	ti
+薛	xue
+薜	bi bo pi
+薝	zhan
+薟	xian lian
+薠	fan xie
+薢	xie
+薤	xie
+薥	shu
+薦	jian	1082
+薧	hao
+薨	hong
+薩	sa	1984
+薪	xin	2182
+薫	xun	1849
+薬	yao	702
+薭	bai
+薮	sou cou	2109
+薯	shu
+薰	xun
+薴	ning
+薶	mai
+薷	ru
+薸	piao
+薹	tai
+薺	ji ci
+薼	chen
+薽	zhen
+薾	er
+薿	ni
+藁	gao	2488
+藂	cong
+藇	xu
+藉	jie ji
+藊	bian
+藋	diao
+藍	lan	2043
+藎	jin
+藏	cang zang	2407
+藐	miao
+藕	ou
+藘	lv lü
+藙	yi
+藚	xu
+藜	li
+藝	yi	2065
+藟	lei
+藠	jiao
+藡	di
+藤	teng	291
+藥	yao shuo
+藦	mo
+藨	biao pao
+藩	fan	1896
+藪	sou cou
+藭	qiong
+藳	gao
+藶	li
+藷	shu
+藹	ai
+藺	lin
+藻	zao	2124
+藼	xuan
+藾	lai
+藿	huo
+蘀	tuo
+蘂	rui
+蘄	qi ji
+蘅	heng
+蘆	lu
+蘇	su	1968
+蘊	yun
+蘋	ping peng
+蘍	xun
+蘎	ji
+蘐	xuan
+蘑	mo
+蘒	qiu
+蘓	su
+蘖	nie
+蘗	bo
+蘘	rang
+蘙	yi
+蘚	xian
+蘛	yu
+蘞	lian
+蘡	ying
+蘢	long
+蘤	hua
+蘧	qu
+蘩	fan
+蘭	lan	1886
+蘯	dang
+蘰	man
+蘶	wei
+蘸	zhan
+蘹	huai
+蘺	li
+蘼	mi
+蘽	lei
+蘿	luo
+虀	ji
+虁	kui
+虂	lu
+虆	lei
+虍	hu
+虎	hu	1653
+虐	nve nüe	1464
+虒	si
+虓	xiao
+虔	qian
+處	chu
+虖	hu
+虗	xu
+虘	cuo
+虙	fu
+虚	xu	1454
+虛	xu
+虜	lu	1678
+虝	hu
+虞	yu
+號	hao
+虠	jiao
+虡	ju
+虢	guo
+虣	bao
+虤	yan
+虧	kui
+虩	xi
+虫	chong hui tong	1351
+虬	qiu
+虯	qiu
+虱	shi
+虵	ye ta she
+虶	yu
+虷	han
+虹	hong jiang gong	2110
+虺	hui
+虻	meng
+蚇	chi
+蚈	qian
+蚉	wen
+蚊	wen	2121
+蚋	rui
+蚌	bang beng
+蚍	pi
+蚑	qi
+蚓	yin
+蚕	can tian	2272
+蚖	yuan
+蚘	hui
+蚚	qi
+蚜	ya
+蚝	hao ci
+蚡	fen
+蚣	gong zhong
+蚤	zao zhao
+蚦	ran
+蚧	jie
+蚨	fu
+蚩	chi
+蚪	dou
+蚫	bao
+蚭	ni
+蚯	qiu
+蚰	you zhu
+蚱	zha
+蚳	chi
+蚴	you niu
+蚵	ke e he
+蚶	han
+蚷	ju
+蚸	li
+蚹	fu
+蚿	xian
+蛀	zhu
+蛁	diao
+蛃	bing
+蛄	gu
+蛅	zhan
+蛆	qu ju
+蛇	she yi chi	1721
+蛉	ling
+蛋	dan	2266
+蛍	ying	2031
+蛎	li
+蛑	mou mao
+蛒	ge
+蛔	hui
+蛕	hui
+蛗	fu
+蛙	wa jue
+蛚	lie
+蛛	zhu
+蛜	yi
+蛞	kuo
+蛟	jiao
+蛠	li
+蛣	qi
+蛤	ha ge
+蛥	she
+蛦	yi
+蛧	wang
+蛩	qiong gong
+蛬	qiong
+蛭	zhi die	2434
+蛮	man	2339
+蛯	lao
+蛸	xiao shao
+蛹	yong
+蛺	jia
+蛻	tui
+蛼	che
+蛽	bei
+蛾	e yi
+蜀	shu
+蜂	feng	2223
+蜃	shen
+蜄	shen
+蜅	fu
+蜆	xian
+蜇	zhe
+蜈	wu
+蜉	fu
+蜊	li
+蜋	lang
+蜍	chu
+蜎	yuan
+蜏	you
+蜐	jie
+蜑	dan
+蜒	yan
+蜓	ting dian
+蜔	dian
+蜘	zhi
+蜙	song
+蜚	fei
+蜜	mi	2203
+蜞	qi
+蜟	yu
+蜡	la zha qu
+蜣	qiang
+蜥	xi
+蜨	die
+蜩	tiao diao
+蜮	yu guo
+蜯	bang
+蜱	pi
+蜲	wei
+蜴	yi
+蜷	quan juan	2284
+蜹	rui
+蜺	ni
+蜻	qing jing
+蜼	wei lei you
+蜽	liang
+蜾	guo
+蜿	wan
+蝀	dong
+蝃	di zhuo
+蝅	can
+蝉	chan ti shan
+蝋	la
+蝌	ke
+蝍	ji jie
+蝎	xie he
+蝑	xu
+蝓	yu
+蝕	shi li
+蝗	huang
+蝘	yan
+蝙	bian
+蝝	yuan
+蝟	wei
+蝠	fu
+蝡	ru
+蝣	you
+蝤	qiu jiu
+蝥	mao wu
+蝦	xia ha	2501
+蝨	shi
+蝪	tang
+蝮	fu
+蝯	yuan
+蝱	meng
+蝲	la
+蝴	hu
+蝶	die	2011
+蝸	wo luo
+蝻	nan
+蝼	lou
+蝿	ying
+螂	lang
+螃	pang
+螄	si
+螅	xi
+螆	ci
+螇	xi
+螈	yuan
+螉	weng
+螋	sou
+螌	ban
+融	rong	481
+螐	wu
+螓	qin
+螕	bi
+螗	tang
+螘	yi
+螙	du
+螞	ma
+螟	ming
+螠	yi
+螢	ying
+螣	teng te
+螧	qi
+螫	shi
+螬	cao
+螭	chi
+螮	di
+螯	ao
+螱	wei
+螳	tang
+螵	piao
+螺	luo
+螻	lou
+螽	zhong
+螾	yin
+螿	jiang
+蟀	shuai
+蟁	wen
+蟄	zhe
+蟆	ma mo
+蟇	ma
+蟈	guo
+蟉	liu
+蟊	mao meng
+蟋	xi
+蟎	man
+蟐	chang
+蟒	mang meng
+蟕	zui
+蟖	si
+蟙	zhi
+蟚	peng
+蟜	jiao
+蟟	liao
+蟠	pan fan
+蟢	xi
+蟣	ji
+蟤	zhuan
+蟥	huang
+蟦	fei
+蟪	hui
+蟫	yin
+蟬	chan ti shan
+蟭	jiao
+蟯	nao rao
+蟱	wu
+蟲	chong hui tong
+蟳	xun
+蟵	chu
+蟶	cheng
+蟷	dang
+蟸	li
+蟹	xie	2417
+蟺	shan
+蟻	yi
+蟾	chan
+蟿	qi
+蠁	xiang
+蠃	luo
+蠅	ying
+蠆	chai
+蠉	xuan
+蠊	lian
+蠋	zhu
+蠍	xie he
+蠎	mang
+蠏	xie
+蠐	qi
+蠑	rong
+蠒	jian
+蠓	meng
+蠔	hao ci
+蠕	ru
+蠖	huo yue
+蠘	jie
+蠙	pin
+蠚	he
+蠛	mie
+蠜	fan
+蠞	jie
+蠟	la zha qu
+蠡	li luo
+蠢	chun
+蠣	li
+蠧	du
+蠨	xiao
+蠭	feng
+蠮	ye
+蠰	nang
+蠱	gu ye
+蠲	juan
+蠵	xi
+蠶	can tian
+蠹	du
+蠺	can
+蠻	man
+蠼	qu jue
+血	xue xie	832
+衁	huang
+衂	nv
+衃	pei
+衄	nv nü
+衅	xin
+衆	zhong	450
+衈	er
+衉	ka
+衊	mie
+衋	xi
+行	xing hang heng	20
+衍	yan
+衎	kan
+衑	ling
+衒	xuan
+術	shu zhu sui	350
+衕	tong
+衖	xiang
+街	jie	891
+衘	xian
+衙	ya yu
+衚	hu
+衛	wei	400
+衜	dao
+衝	chong	972
+衞	wei
+衟	dao
+衠	zhun
+衡	heng	1847
+衢	qu
+衣	yi	1214
+衤	yi
+表	biao	77
+衩	cha
+衫	shan
+衯	fen
+衰	shuai cui suo	1432
+衱	jie
+衲	na
+衵	yi
+衷	zhong	2229
+衹	zhi qi
+衻	ran
+衽	ren
+衾	qin
+衿	jin
+袀	jun
+袁	yuan	2419
+袂	mei
+袈	jia
+袋	dai	1125
+袍	pao bao
+袒	tan
+袖	xiu	1960
+袗	zhen
+袘	yi
+袙	pa
+袚	bo fu fei
+袛	di
+袜	wa mo
+袞	gun
+袟	zhi
+袠	zhi
+袢	pan fan
+袤	mao
+袨	xuan
+袪	qu
+被	bei pi bi	431
+袮	mi
+袰	bo
+袱	fu
+袴	ku	2175
+袵	ren
+袷	jia jie qia
+袺	jie
+袼	ge
+袽	ru
+袾	zhu
+袿	gui
+裀	yin
+裁	cai	297
+裂	lie	1041
+裃	ka
+裄	hang
+装	zhuang	657
+裊	niao
+裋	shu
+裌	jia
+裍	kun
+裎	cheng
+裏	li	812
+裑	shen
+裒	pou
+裓	ge
+裔	yi
+裕	yu	1048
+裘	qiu
+裙	qun
+裛	yi
+補	bu	332
+裝	zhuang
+裞	shui
+裟	sha
+裡	li
+裧	chan
+裨	bi pi
+裯	dao chou
+裰	duo
+裱	biao
+裲	liang
+裳	shang chang cheng
+裴	pei fei
+裵	pei
+裷	yuan
+裸	luo	1796
+裹	guo
+裼	ti xi
+製	zhi	488
+裾	ju	2334
+褁	guo
+褂	gua
+褄	qi
+褆	ti
+複	fu	915
+褊	bian pian
+褌	kun
+褍	duan
+褎	you xiu
+褏	xiu
+褐	he	2186
+褒	bao	2073
+褓	bao
+褕	yu
+褖	tuan
+褘	hui
+褙	bei
+褚	chu zhu zhe
+褜	pao
+褝	dan
+褞	yun
+褠	gou
+褥	ru
+褦	nai
+褧	jiong
+褨	suo
+褪	tun tui
+褫	chi
+褰	qian
+褱	huai
+褲	ku
+褵	li
+褶	zhe die xi
+褷	shi
+褸	lv
+褹	yi
+褺	die
+褻	xie
+褾	biao
+襀	ji
+襁	qiang
+襂	sen
+襃	bao
+襄	xiang	2263
+襅	bi
+襆	fu
+襉	jian
+襌	dan
+襍	za
+襏	bo
+襒	bie
+襖	ao
+襗	ze
+襚	sui
+襛	nong
+襜	chan
+襞	bi
+襟	jin	2030
+襠	dang
+襡	shu
+襢	zhan chan tan
+襣	bi
+襤	lan
+襦	ru
+襪	wa mo
+襫	shi
+襭	xie
+襮	bo
+襯	chen
+襰	lai
+襲	xi	1130
+襳	xian
+襴	lan
+襵	zhe
+襷	ju
+襺	jian
+襻	pan an
+襼	yi
+襽	lan
+襾	ya
+西	xi	259
+覀	xi
+要	yao	106
+覃	tan qin yan
+覆	fu	1378
+覇	ba po	1173
+覈	he hu
+覉	ji
+覊	ji
+見	jian xian	22
+覍	bian
+規	gui	349
+覐	jue
+覓	mi
+覔	mi
+覕	mie
+視	shi	362
+覗	si
+覘	chan
+覚	jue	710
+覛	mi
+覜	tiao
+覟	zhi
+覠	jun
+覡	xi
+覥	tian
+覦	yu
+覧	lan	1510
+覩	du
+親	qin qing	406
+覬	ji
+覯	gou
+覰	qu
+覲	jin
+観	guan	476
+覴	deng
+覵	jian
+覶	luo luan
+覷	qu
+覺	jue jiao
+覼	luo
+覽	lan
+覿	di
+觀	guan
+角	jiao jue lu gu	805
+觔	jin
+觕	cu
+觖	jue kui
+觗	zhi
+觘	chao
+觚	gu
+觜	zi zui
+觝	di
+解	jie xie	176
+觥	gong
+触	chu	904
+觧	jie
+觩	qiu
+觫	su
+觭	ji
+觱	bi
+觳	hu que jue
+觴	shang
+觶	zhi
+觸	chu
+觹	xi
+觽	xi
+觿	xi
+言	yan yin	83
+訂	ding	1690
+訃	fu	2379
+訄	qiu
+訅	qiu
+訇	hong
+計	ji	228
+訊	xun
+訌	hong
+討	tao	528
+訏	xu
+訐	jie ji
+訑	yi
+訒	ren
+訓	xun	1134
+訔	yin
+訕	shan
+訖	qi
+託	tuo	1021
+記	ji	149
+訛	e
+訝	ya
+訞	yao
+訟	song rong	1061
+訠	shen
+訡	yin
+訢	xin
+訣	jue
+訤	xiao
+訥	ne
+訦	chen
+訪	fang	372
+訫	xin
+訬	chao miao
+設	she	145
+訯	sa
+許	xu hu	720
+訳	yi	1050
+訴	su	427
+訵	chi
+訶	he
+訷	shen
+診	zhen	1019
+註	zhu
+証	zheng	306
+訽	gou
+訾	zi ci
+詀	zhan
+詁	gu
+詃	jian
+詅	ling
+詆	di
+詇	yang
+詈	li
+詉	nao
+詍	yi
+詎	ju
+詐	zha	1511
+詑	yi
+詒	yi dai tai
+詓	qu
+詔	zhao shao	2239
+評	ping	454
+詖	bi
+詗	xiong
+詘	qu chu
+詛	zu
+詜	tao
+詝	zhu
+詞	ci	1636
+詠	yong	2000
+詡	xu
+詢	xun
+詣	yi
+詥	he
+試	shi	392
+詧	cha
+詩	shi	1196
+詫	cha	2481
+詬	gou
+詭	gui
+詮	quan
+詰	jie ji	1020
+話	hua	134
+該	gai	1648
+詳	xiang yang	1178
+詵	shen
+詶	zhou
+詷	tong
+詹	zhan dan
+詺	ming
+詻	e
+詼	hui
+詾	xiong
+詿	gua
+誀	er
+誂	tiao diao
+誃	chi
+誄	lei
+誅	zhu
+誆	kuang
+誇	kua	1272
+誉	yu	1064
+誋	ji
+誌	zhi	851
+認	ren	198
+誏	lang
+誐	e
+誑	kuang
+誒	ei xi
+誓	shi	1567
+誕	dan	1024
+誖	bei
+誗	chan
+誘	you	993
+誙	keng
+誚	qiao
+語	yu	301
+誟	xiao
+誠	cheng	1128
+誡	jie
+誣	wu
+誤	wu	1150
+誥	gao
+誦	song
+誧	bu
+誨	hui
+誩	jing
+説	shuo shui yue tuo	326
+読	du	618
+誮	hua
+誯	chang
+誰	shui shei	1933
+課	ke	455
+誳	qu
+誶	sui
+誷	wang
+誹	fei
+誻	ta
+誼	yi
+誾	yin
+調	diao tiao zhou	87
+諂	chan
+諃	chen
+諄	zhun
+諆	qi
+談	tan	272
+諈	zhui
+諉	wei
+諊	ju
+請	qing	524
+諌	dong	2296
+諍	zheng
+諏	zou	1949
+諐	qian
+諑	zhuo
+諒	liang
+諓	jian
+諔	ji chu
+諕	hao
+論	lun	227
+諗	shen
+諚	pian
+諛	yu
+諜	die	2445
+諝	xu
+諞	pian
+諟	shi
+諠	xuan
+諡	shi
+諢	hun
+諤	e
+諦	di ti	2457
+諧	xie
+諫	jian
+諬	qi
+諭	yu	1461
+諮	zi	1345
+諰	xi
+諱	hui
+諳	an
+諴	xian
+諵	nan
+諶	chen
+諷	feng
+諸	zhu chu	658
+諺	yan
+諼	xuan
+諾	nuo	1490
+諿	qi xu
+謀	mou	1370
+謁	ye
+謂	wei
+謄	teng	2295
+謅	zhou chao
+謆	shan
+謇	jian
+謊	huang
+謋	huo
+謌	ge
+謍	ying
+謎	mi	2021
+謐	mi
+謑	xi
+謔	xue
+謖	su
+謗	bang
+謙	qian qie	1582
+謚	shi
+講	jiang	653
+謜	yuan
+謝	xie	1028
+謞	he
+謟	tao
+謠	yao
+謡	yao	1580
+謦	qing
+謨	mo
+謫	zhe
+謬	miu
+謭	jian
+謰	lian
+謳	ou	2492
+謷	ao
+謹	jin	2068
+謼	hu
+謾	man
+譁	hua
+譂	chan
+譃	xu
+譄	zeng
+譅	se
+譆	xi
+譈	dui
+證	zheng
+譌	e
+譍	ying
+譎	jue
+譏	ji
+譑	jiao
+譒	bo
+譓	hui
+譔	zhuan
+譖	zen jian
+識	shi zhi	496
+譙	qiao
+譚	tan
+譛	zen
+譜	pu	1919
+譞	xuan
+譟	zao
+譣	xian
+警	jing	366
+譩	yi
+譫	zhan
+譬	pi
+譭	hui
+譯	yi
+議	yi	25
+譱	shan
+譲	rang	984
+譴	qian
+譶	ta
+護	hu	351
+譸	zhou
+譹	hao
+譼	jian
+譽	yu
+譾	jian
+譿	hui
+讀	du dou
+讁	zhe
+讃	zan	2179
+讄	lei
+讅	shen
+變	bian
+讋	zhe
+讌	yan
+讍	e
+讎	chou
+讏	wei
+讐	chou
+讒	chan
+讓	rang
+讔	yin
+讕	lan
+讖	chen chan
+讙	huan
+讚	zan
+讜	dang
+讝	zhan
+讞	yan
+讟	du
+谷	gu gou	508
+谸	qian
+谹	hong
+谺	xia
+谽	han
+谾	hong
+谿	xi
+豁	huo hua
+豅	long
+豆	dou	1422
+豇	jiang
+豈	qi kai
+豉	chi
+豊	feng li	762
+豋	deng
+豌	wan
+豎	shu
+豏	xian
+豐	feng
+豑	zhi
+豓	yan
+豔	yan
+豕	shi
+豗	hui
+豘	tun
+豙	yi
+豚	tun dun	1864
+豛	yi
+豝	ba
+象	xiang	394
+豢	huan
+豣	jian
+豤	ken
+豦	ju
+豨	xi
+豩	bin
+豪	hao	1104
+豫	yu xie shu
+豬	zhu
+豭	jia
+豳	bin ban
+豵	zong
+豶	fen
+豸	zhi
+豹	bao
+豺	chai
+豻	an
+豼	pi
+豾	pi
+貂	diao
+貅	xiu
+貆	huan
+貇	kun
+貉	mo he hao ma
+貊	mo
+貋	an
+貌	mao mo
+貍	li mai yu
+貎	ni
+貐	yu
+貒	tuan
+貓	mao miao
+貔	pi
+貘	mo
+貙	chu
+貛	huan
+貜	jue
+貝	bei	1787
+貞	zhen	1389
+負	fu	443
+財	cai	494
+貢	gong	956
+貤	yi
+貧	pin	1211
+貨	huo	822
+販	fan	627
+貪	tan
+貫	guan	1156
+責	ze	598
+貭	zhi
+貮	er
+貯	zhu	1100
+貰	shi	2441
+貲	zi
+貳	er
+貴	gui	970
+貶	bian
+買	mai	520
+貸	dai te	995
+貹	sheng
+貺	kuang
+費	fei fu bi	321
+貼	tie	2444
+貽	yi
+貿	mao mou	652
+賀	he	1056
+賁	ben bi fen lu pan fei
+賂	lu
+賃	lin	961
+賄	hui	1282
+賅	gai
+賆	pian
+資	zi	179
+賈	jia gu
+賉	xu
+賊	zei	2045
+賋	jiao
+賍	zang
+賎	jian
+賏	ying
+賑	zhen
+賓	bin	1677
+賕	qiu
+賖	she
+賙	zhou
+賚	lai
+賛	zan	868
+賜	ci	2190
+賝	chen
+賞	shang	426
+賠	pei	1243
+賡	geng
+賢	xian	1159
+賣	mai
+賤	jian
+賦	fu
+賨	cong
+質	zhi	389
+賬	zhang
+賭	du	1989
+賯	xiong
+賰	chun
+賱	yun
+賲	bao
+賴	lai
+賵	feng
+賷	ji
+賸	sheng
+賺	zuan zhuan
+賻	fu
+購	gou	945
+賽	sai
+賾	ze
+賿	liao
+贁	bai
+贃	wan
+贄	zhi
+贅	zhui	2386
+贇	yun bin
+贈	zeng	1001
+贉	dan
+贊	zan
+贋	yan	2439
+贍	shan
+贎	wan
+贏	ying
+贐	jin
+贒	xian
+贓	zang
+贔	bi
+贖	shu
+贗	yan
+贛	gan gong
+赤	chi	584
+赥	xi
+赦	she	1868
+赧	nan
+赩	xi
+赫	he xi xia
+赬	cheng
+赭	zhe
+赮	xia
+走	zou	626
+赱	zou
+赳	jiu	2114
+赴	fu	1649
+起	qi	374
+赿	chi
+趁	chen
+趂	chen
+趄	ju qie
+超	chao	597
+趈	zhan
+越	yue huo	897
+趍	chi
+趐	xue
+趑	zi
+趕	gan qian
+趙	zhao diao	1522
+趞	que
+趟	tang zheng
+趠	chuo
+趣	qu cu cou zou	1153
+趦	zi
+趨	qu cu
+趫	qiao
+趬	qiao
+趯	ti
+趲	zan
+足	zu ju	343
+趵	bo bao
+趷	ke
+趹	jue
+趺	fu
+趻	chen
+趼	jian yan
+趾	zhi
+跀	yue
+跂	qi
+跅	jian tuo
+跆	tai
+跇	yi
+跈	nian
+跊	mei
+跋	ba bei
+跌	die
+跎	tuo
+跏	jia
+跑	pao
+跔	ju
+跕	dian
+跖	zhi
+跗	fu
+跙	ju
+跚	shan
+跛	bo bi
+距	ju	1191
+跟	gen
+跡	ji	953
+跣	xian
+跤	jiao
+跥	duo
+跧	quan
+跨	kua
+跪	gui
+跫	qiong
+跬	kui
+路	lu luo	529
+跰	pian
+跱	zhi
+跲	jia
+跳	tiao tao	1716
+跴	cai
+践	jian	1570
+跼	ju
+跽	ji
+跿	tu
+踁	jing
+踄	bo bu
+踅	xue
+踆	cun
+踈	shu
+踉	liang lang
+踊	yong	1308
+踋	jiao
+踌	chou
+踏	ta	723
+踐	jian
+踑	qi
+踔	chuo zhuo
+踖	ji
+踝	huai
+踞	ju
+踟	chi
+踠	wan
+踡	quan juan
+踢	ti
+踣	bo
+踦	qi ji yi
+踧	cu
+踪	zong
+踰	yu tou
+踱	duo
+踳	chuan
+踴	yong
+踵	zhong
+踶	di
+踷	zha
+踸	chen
+踹	chuai chuan duan
+踽	ju
+蹀	die
+蹁	pian
+蹂	rou
+蹄	ti di	2469
+蹇	jian qian
+蹈	dao
+蹉	cuo
+蹊	xi qi
+蹋	ta
+蹌	qiang
+蹍	nian
+蹎	dian
+蹏	ti
+蹐	ji
+蹔	zan
+蹕	bi
+蹙	cu
+蹛	dai zhi
+蹜	su
+蹝	xi
+蹞	kui
+蹟	ji
+蹠	zhi
+蹡	qiang
+蹢	di
+蹣	pan
+蹤	zong
+蹩	bie
+蹬	deng
+蹭	ceng
+蹯	fan pan
+蹰	chu
+蹱	zhong
+蹲	dun cun qun
+蹴	cu zu	2377
+蹶	jue gui
+蹹	ta
+蹺	qiao
+蹻	jue jiao
+蹼	pu
+躁	zao
+躂	da
+躃	bi
+躄	bi
+躅	zhu zhuo
+躇	chu chuo
+躉	dun
+躊	chou
+躋	ji
+躍	yue ti	900
+躐	lie
+躑	zhi
+躒	luo li
+躓	zhi
+躔	chan
+躕	chu
+躘	long
+躙	lin
+躚	xian
+躛	wei
+躝	lan
+躞	xie
+躡	nie
+躢	ta
+躧	xi
+躩	jue
+躪	lin
+身	shen yuan	320
+躬	gong
+躭	dan
+躮	fen
+躯	qu
+躰	ti
+躱	duo
+躳	gong
+躵	ren
+躶	luo
+躺	tang
+躻	kong
+躾	mei
+軀	qu
+軁	lou
+軃	duo
+軄	zhi
+軅	yan
+軆	ti
+軇	dao
+軈	ying
+車	che ju	333
+軋	zha ya ga
+軌	gui	1480
+軍	jun	189
+軏	yue
+軑	dai
+軒	xuan xian	1416
+軔	ren
+軛	e
+軜	na
+軟	ruan	1269
+転	zhuan	327
+軣	hong
+軨	ling
+軫	zhen
+軭	kuang
+軮	yang
+軰	bei
+軱	gu
+軷	ba
+軸	zhou	1261
+軹	zhi
+軺	yao
+軻	ke
+軼	yi die zhe
+軽	qing zhi	790
+軾	shi
+輀	er
+輂	ju
+較	jiao jue xiao	1172
+輅	lu ya he
+輇	quan
+輈	zhou
+載	zai dai zi	825
+輊	zhi
+輌	liang
+輏	you
+輐	wan
+輒	zhe
+輓	wan
+輔	fu	1898
+輕	qing
+輖	zhou
+輗	ni
+輘	leng
+輙	zhe
+輛	liang
+輜	zi
+輝	hui yun hun xun xuan	1259
+輞	wang
+輟	chuo
+輠	guo
+輡	kan
+輣	peng
+輥	gun
+輦	nian
+輧	ping
+輨	guan
+輩	bei	1365
+輪	lun	693
+輫	pai
+輬	liang
+輭	ruan
+輮	rou
+輯	ji
+輳	cou
+輴	chun
+輵	ge
+輶	you
+輷	hong
+輸	shu	371
+輹	fu
+輺	zi
+輻	fu
+輾	nian zhan
+輿	yu
+轀	wen
+轁	tao
+轂	gu
+轃	zhen
+轄	xia he	1771
+轅	yuan
+轆	lu
+轇	jiao
+轉	zhuan zhuai
+轊	wei
+轌	xue
+轍	zhe	2484
+轎	jiao
+轏	zhan
+轑	lao
+轒	fen
+轓	fan
+轔	lin
+轕	ge
+轗	kan
+轘	huan
+轜	er
+轝	yu
+轞	jian
+轟	hong	2438
+轡	pei
+轢	li
+轣	li
+轤	lu
+轥	lin
+辛	xin	1607
+辜	gu
+辝	ci
+辞	ci	633
+辟	pi bi mi bo
+辠	zui
+辡	bian
+辣	la
+辤	ci
+辥	xue
+辦	ban
+辧	bian
+辨	bian ban
+辭	ci
+辮	bian
+辯	bian pian
+辰	chen	1600
+辱	ru	1769
+農	nong	385
+辴	chan
+辵	chuo
+辶	chuo
+辷	yi
+辸	reng
+辺	bian	428
+辻	shi	1614
+込	yu	675
+达	da
+辿	chan
+迀	gan
+迁	qian
+迂	yu
+迄	qi
+迅	xun	1888
+迆	yi tuo
+迊	za
+迋	wang guang
+迍	zhun
+迎	ying	625
+运	yun
+近	jin	194
+迒	hang
+迓	ya
+返	fan	685
+迕	wu
+迚	da
+迠	che
+迢	tiao
+迣	zhi
+迤	yi tuo
+迥	jiong
+迦	jia xie	2160
+迨	dai
+迩	er
+迪	di
+迫	po pai	773
+迭	die yi	1907
+迮	ze
+迯	tao
+述	shu	379
+迱	tuo
+迴	hui
+迵	dong
+迶	you
+迷	mi	942
+迸	beng peng
+迹	ji
+迺	nai
+迻	yi
+追	zhui dui	411
+迾	lie
+退	tui	424
+送	song	311
+适	shi kuo di ti zhe
+逃	tao	931
+逄	pang
+逅	hou
+逆	ni	683
+逈	jiong
+逋	bu
+逌	you
+逍	xiao
+逎	qiu
+透	tou shu	1035
+逐	zhu di	2230
+逑	qiu
+逓	di	1957
+途	tu	717
+逕	jing
+逖	ti
+逗	dou	2027
+逘	yi
+這	zhe zhei yan
+通	tong	80
+逛	guang
+逝	shi	2018
+逞	cheng
+速	su	576
+造	zao	429
+逡	qun xun
+逢	feng peng pang	2116
+連	lian lan	30
+逧	gu
+逨	lai
+逩	ben
+逪	cuo
+逬	beng
+逭	huan
+逮	dai di	766
+逯	lu
+週	zhou	540
+進	jin	142
+逳	yu
+逴	chuo
+逵	kui
+逶	wei
+逷	ti
+逸	yi	1524
+逹	da
+逼	bi
+逾	yu tou
+逿	dang
+遁	dun qun
+遂	sui	1423
+遃	yan
+遄	chuan
+遅	chi	833
+遇	yu yong ou	1343
+遉	zhen
+遊	you liu	941
+運	yun	255
+遌	e
+遍	bian	1845
+過	guo huo	285
+遏	e
+遐	xia
+遑	huang
+遒	qiu
+道	dao	207
+達	da	500
+違	wei hui	344
+遖	nan
+遘	gou
+遙	yao
+遛	liu
+遜	xun
+遝	ta
+遞	di shi dai
+遠	yuan	887
+遡	su
+遢	ta
+遣	qian	664
+遥	yao	2376
+遦	guan
+遧	zhang
+遨	ao
+適	shi kuo di ti zhe	670
+遬	su
+遭	zao	1554
+遮	zhe	1865
+遯	dun qun
+遰	di
+遲	chi zhi
+遴	lin
+遵	zun
+遶	rao
+遷	qian	1937
+選	xuan suan shua	57
+遹	yu
+遺	yi wei sui	647
+遼	liao	2050
+遽	ju
+避	bi	756
+邀	yao
+邁	mai
+邂	xie
+邃	sui
+還	hai huan xuan	910
+邅	zhan
+邇	er
+邈	miao
+邉	bian
+邊	bian
+邋	la lie
+邌	li
+邎	yao
+邏	luo
+邐	li
+邑	yi e	2452
+邕	yong
+邗	han
+邘	yu
+邙	mang
+邛	qiong
+邠	bin
+邡	fang
+邢	xing geng
+那	na nei nuo ne	1621
+邥	shen
+邦	bang	654
+邨	cun
+邪	xie ya ye yu xu she	1612
+邯	han
+邰	tai
+邱	qiu
+邲	bi
+邳	pi
+邴	bing
+邵	shao
+邶	bei
+邸	di	905
+邽	gui
+邾	zhu
+郁	yu	1920
+郃	he
+郄	qie xi ji que
+郅	zhi
+郇	xun huan
+郈	hou
+郊	jiao	1304
+郌	gui
+郎	lang	569
+郒	lang
+郕	cheng
+郗	xi
+郘	lv
+郙	fu
+郛	fu
+郜	gao
+郝	hao shi
+郞	lang
+郟	jia
+郡	jun	965
+郢	ying cheng
+郤	xi
+郥	bei
+部	bu pou	36
+郫	pi
+郭	guo	1670
+郯	tan
+郰	zou
+郲	lai
+郴	chen
+郵	you	917
+郶	bu
+郷	xiang	1077
+都	dou du	123
+郾	yan
+郿	mei
+鄀	ruo
+鄂	e
+鄄	juan
+鄅	lang yu
+鄆	yun
+鄈	kui
+鄍	ming
+鄐	chu
+鄒	zou ju	2283
+鄔	wu
+鄕	xiang
+鄖	yun
+鄗	hao
+鄘	yong
+鄙	bi
+鄚	mao
+鄜	fu
+鄞	yin
+鄠	hu
+鄢	yan
+鄣	zhang
+鄥	qiao
+鄧	deng
+鄩	xun
+鄭	zheng	1732
+鄮	mao
+鄯	shan
+鄰	lin
+鄱	po pan pi
+鄲	dan duo
+鄴	ye
+鄶	kuai
+鄷	feng
+鄹	zou
+鄺	kuang
+鄼	zan
+鄽	chan
+酃	ling
+酆	feng
+酇	zan
+酈	li zhi
+酉	you	2468
+酊	ding
+酋	qiu
+酌	zhuo	2271
+配	pei	359
+酎	zhou
+酏	yi
+酒	jiu	1006
+酓	yan
+酔	zui	1640
+酖	dan zhen
+酗	xu
+酘	dou
+酙	zhen
+酚	fen
+酛	yuan
+酡	tuo
+酢	zuo cu	1955
+酣	han
+酤	gu
+酥	su
+酧	chou
+酩	ming
+酪	lao	2012
+酬	chou	1515
+酭	you
+酲	cheng
+酳	yin
+酴	tu
+酵	jiao	1862
+酷	ku	1596
+酸	suan	1218
+酹	lei
+酺	pu
+酻	zui
+醁	lu
+醂	lan
+醃	yan a ang
+醅	pei
+醆	zhan
+醇	chun
+醉	zui
+醊	zhui
+醋	cu zuo
+醍	ti	2303
+醎	xian
+醐	hu
+醑	xu
+醒	xing
+醓	tan
+醔	qiu
+醕	chun
+醗	po
+醘	ke
+醜	chou	2074
+醞	yun
+醡	zha
+醢	hai
+醤	jiang	2485
+醦	chen
+醨	li
+醪	lao
+醫	yi
+醬	jiang
+醭	bu
+醮	jiao qiao
+醯	xi
+醰	tan
+醱	po fa
+醲	nong
+醳	yi
+醴	li
+醵	ju
+醶	yan
+醸	niang	1838
+醺	xun
+醻	chou
+醼	yan
+醽	ling
+醿	mi
+釀	niang
+釁	xin
+釂	jiao
+釃	shai shi li
+釄	mi
+釅	yan
+釆	bian
+采	cai
+釈	shi	1097
+釉	you
+釋	shi yi
+里	li	1096
+重	zhong chong	193
+野	ye	120
+量	liang	469
+釐	li xi
+金	jin	53
+釓	ga
+釔	yi
+釖	dao
+釗	zhao
+釘	ding	2496
+釙	po
+釚	qiu
+釛	ba
+釜	fu	1761
+針	zhen qian	505
+釞	zhi
+釟	ba
+釡	fu
+釣	diao	1542
+釤	shan xian
+釥	qiao
+釦	kou
+釧	chuan	1751
+釩	fan
+釪	hua
+釬	han
+釭	gang
+釮	qi
+釯	mang
+釰	ri ren
+釱	di
+釵	chai
+釶	shi
+釷	tu
+釹	nv
+釻	qiu
+釼	jian
+釽	pi
+釿	jin yin
+鈀	ba pa
+鈁	fang
+鈄	dou
+鈅	yue
+鈆	qian
+鈇	fu
+鈉	na
+鈊	xin
+鈌	jue
+鈍	dun	1574
+鈎	gou qu
+鈐	qian
+鈑	ban
+鈒	sa
+鈓	ren
+鈔	chao
+鈕	niu chou
+鈖	fen
+鈗	yun
+鈘	yi
+鈜	hong
+鈝	yin
+鈞	jun
+鈣	gai
+鈤	ri
+鈥	huo
+鈦	tai
+鈨	yuan
+鈩	lu
+鈬	duo
+鈮	ni
+鈯	tu
+鈰	shi
+鈳	ke e
+鈴	ling	880
+鈵	bing
+鈶	si
+鈷	gu hu
+鈸	bo
+鈹	pi
+鈺	yu
+鈼	zuo
+鈾	you
+鈿	dian tian
+鉀	jia
+鉂	shi
+鉃	shi
+鉄	tie zhi	672
+鉅	ju
+鉆	chan
+鉇	shi
+鉈	ta tuo
+鉉	xuan
+鉊	zhao
+鉋	bao
+鉍	bi se
+鉎	sheng xing
+鉏	chu
+鉐	shi
+鉑	bo
+鉖	tong
+鉗	qian
+鉘	fu
+鉙	zhai
+鉚	mao
+鉛	qian yan	1710
+鉜	fu
+鉝	li
+鉞	yue
+鉠	yang
+鉡	ban
+鉢	bo	1890
+鉤	gou qu
+鉥	shu
+鉦	zheng
+鉧	mu
+鉨	ni
+鉩	xi
+鉮	shen huan
+鉯	yi
+鉰	si
+鉱	kuang	1376
+鉵	tong
+鉶	xing
+鉷	hong
+鉸	jiao
+鉹	chi
+鉻	ge luo
+鉼	bing
+鉽	shi
+鉾	mou	2453
+鉿	ha ke jia
+銀	yin	395
+銃	chong	1013
+銅	tong	1505
+銈	ji
+銉	yu
+銊	xu
+銍	zhi
+銎	qiong
+銑	xi xian
+銒	xing
+銓	quan
+銕	yi tie	2282
+銖	zhu
+銗	xiang
+銘	ming	1394
+銙	kua
+銚	yao diao tiao qiao	2102
+銛	xian tian gua
+銜	xian
+銟	cha
+銠	lao
+銤	mi
+銥	yi
+銧	guang
+銨	an
+銫	se
+銭	qian	1008
+銯	si
+銲	han
+銶	qiu
+銷	xiao
+銸	zhe
+銹	xiu
+銺	zang
+銻	ti
+銼	cuo
+銽	gua
+銿	zhong
+鋀	tou
+鋁	lv
+鋂	mei
+鋃	lang
+鋅	xin
+鋆	yun
+鋇	bei
+鋈	wu
+鋋	chan yan
+鋌	ding ting
+鋍	bo
+鋎	han
+鋏	jia
+鋐	hong
+鋒	feng
+鋓	chan
+鋕	zhi
+鋗	xuan
+鋘	hua
+鋙	yu
+鋜	zhuo
+鋝	lve lüe
+鋟	qin qian jian
+鋠	shen
+鋡	han
+鋣	ye
+鋤	chu
+鋥	zeng
+鋧	xian
+鋨	e
+鋩	mang
+鋪	pu
+鋬	pan
+鋭	rui	1395
+鋮	cheng
+鋰	li
+鋲	bing
+鋳	zhu	2005
+鋷	zui
+鋸	ju
+鋹	chang
+鋺	yuan
+鋻	jian
+鋼	gang	1246
+鋿	chang
+錀	lun
+錂	ling
+錄	lu
+錆	qiang
+錈	juan
+錍	pi
+錏	ya
+錐	zhui
+錑	lei
+錔	ta
+錕	kun
+錘	chui
+錙	zi
+錚	zheng
+錜	nie
+錝	zong
+錞	chun
+錟	tan yan
+錠	ding	1934
+錡	qi
+錢	qian jian
+錣	zhui
+錤	ji
+錥	yu
+錦	jin	1440
+錧	guan
+錨	mao
+錩	chang
+錪	tian
+錫	xi ti	2095
+錬	lian	2221
+錮	gu
+錯	cuo cu	1740
+録	lu	546
+錳	meng
+錴	lu
+錵	hua
+錶	biao
+錷	ga
+錺	fang
+錻	wu
+鍄	liang
+鍇	kai jie
+鍈	ying
+鍉	di
+鍊	lian lan
+鍋	guo	1810
+鍍	du
+鍐	zong
+鍑	fu
+鍒	rou
+鍔	e
+鍕	jun
+鍖	chen
+鍗	ti
+鍘	zha
+鍚	yang
+鍛	duan	1793
+鍜	xia
+鍞	keng
+鍠	huang
+鍤	cha
+鍥	qie
+鍧	hong
+鍩	nuo
+鍪	mou
+鍫	qiao
+鍬	qiao
+鍭	hou
+鍮	tou
+鍯	cong
+鍰	huan
+鍱	ye
+鍳	jian
+鍴	duan
+鍵	jian	2029
+鍶	si
+鍺	zhe du
+鍼	zhen	2338
+鍽	bian
+鍾	zhong	2321
+鍿	zi
+鎀	xiu
+鎁	ye
+鎂	mei
+鎈	suo
+鎊	bang pang
+鎋	xia
+鎌	lian	1587
+鎍	suo
+鎏	liu
+鎒	nou
+鎔	rong
+鎕	tang
+鎖	suo	1250
+鎗	qiang cheng
+鎘	ge li
+鎚	chui
+鎛	bo
+鎞	bi pi
+鎡	zi
+鎣	ying
+鎤	huang
+鎦	liu
+鎧	kai
+鎨	sun
+鎩	sha
+鎫	wan
+鎬	gao hao
+鎭	zhen
+鎮	zhen	1617
+鎰	yi
+鎴	xi
+鎵	jia
+鎶	ge
+鎹	song
+鎺	zu
+鏁	suo
+鏃	zu chuo
+鏄	tuan
+鏅	xiu
+鏆	guan
+鏇	xuan
+鏈	lian
+鏉	shou
+鏊	ao
+鏋	man
+鏌	mo
+鏍	luo
+鏐	liu
+鏑	di
+鏓	zong
+鏖	ao
+鏗	keng
+鏘	qiang
+鏙	cui
+鏜	tang
+鏝	man
+鏞	yong
+鏟	chan
+鏡	jing	1506
+鏢	biao
+鏤	lou lv
+鏥	xiu
+鏦	cong
+鏧	long
+鏨	zan
+鏱	zhang
+鏵	hua
+鏷	pu
+鏸	hui
+鏹	qiang
+鏺	po
+鏻	lin shang
+鏽	xiu
+鐁	si
+鐂	liu
+鐃	nao
+鐄	huang
+鐇	fan
+鐈	qiao
+鐉	quan
+鐍	jue
+鐎	jiao
+鐏	zun
+鐐	liao
+鐓	dui dun
+鐔	xin
+鐕	zan
+鐖	ji
+鐗	jian
+鐘	zhong	1681
+鐙	deng
+鐚	ya
+鐟	zan
+鐡	tie
+鐫	juan
+鐮	lian
+鐯	zhuo
+鐱	jian qian
+鐲	zhuo
+鐳	lei
+鐴	bi
+鐵	tie
+鐶	huan
+鐸	duo
+鐺	cheng dang tang
+鐻	ju
+鐽	da
+鐿	yi
+鑁	zong
+鑃	diao
+鑄	zhu
+鑅	heng
+鑈	ni
+鑊	huo
+鑌	bin
+鑑	jian	1391
+鑒	jian
+鑓	qian
+鑕	zhi
+鑙	ji
+鑚	zuan
+鑛	kuang
+鑜	shang
+鑞	la
+鑟	du
+鑠	shuo yue
+鑡	chuo
+鑢	lv lü
+鑣	biao
+鑨	long
+鑪	lu
+鑫	xin
+鑭	lan
+鑮	bo
+鑯	jian
+鑰	yao yue
+鑱	chan
+鑲	xiang
+鑵	guan
+鑷	nie
+鑼	luo
+鑽	zuan qian
+鑾	luan
+鑿	zao zuo zu
+钁	jue
+钃	zhu
+钄	lan
+長	chang zhang	12
+镸	chang
+镹	jiu
+镾	mi
+門	men	452
+閂	shuan
+閃	shan
+閄	huo shan
+閆	yan
+閇	bi
+閈	han
+閉	bi	951
+閊	shan
+開	kai	59
+閌	kang
+閍	beng
+閎	hong
+閏	run
+閑	xian jian	1994
+間	jian	33
+閔	min
+閖	shui
+閘	zha
+閙	nao
+閝	ling
+閞	bian
+閟	bi
+閠	run
+閡	he ai gai hai
+関	guan	70
+閣	ge	444
+閤	he ge qia
+閥	fa	1072
+閦	chu
+閧	hong
+閨	gui
+閩	min
+閫	kun
+閬	lang
+閭	lv
+閲	yue	1855
+閴	qu
+閶	chang tang
+閹	yan
+閺	wen
+閻	yan
+閼	e yu ye
+閽	hun
+閾	yu
+閿	wen
+闃	qu
+闆	ban
+闇	an yin yan	1969
+闈	wei
+闉	yin
+闊	kuo	2406
+闋	que kui
+闌	lan
+闍	du she
+闐	tian
+闑	nie
+闒	ta
+闓	kai
+闔	he
+闕	que jue
+闖	chuang chen
+闘	dou	751
+闙	qi
+闚	kui
+關	guan wan
+闝	piao
+闞	kan han
+闟	xi
+闠	hui
+闡	chan
+闢	pi bi mi bo
+闤	huan
+闥	ta
+闦	wen
+阜	fu	1532
+阝	fu
+阞	le
+阡	qian
+阢	wu
+阤	zhi
+阥	yin
+阦	yang
+阨	e ai
+阪	ban	503
+阬	keng
+阮	ruan yuan
+阯	zhi
+阱	jing
+防	fang	331
+阳	yang
+阴	yin an
+阷	cheng
+阸	e
+阹	qu
+阺	di
+阻	zu	1280
+阼	zuo
+阽	dian
+阿	a e	1126
+陀	tuo duo
+陁	tuo
+陂	bei bi pi
+附	fu pou	2396
+陋	lou
+陌	mo
+降	jiang xiang	596
+陏	duo sui
+限	xian	405
+陒	gui
+陔	gai
+陖	jun
+陗	qiao
+陘	xing jing
+陛	bi	1429
+陜	xia
+陝	shan
+陞	sheng
+陟	zhi de
+陡	dou
+院	yuan	150
+陣	zhen	828
+除	chu zhu shu	594
+陥	xian	1154
+陦	dao
+陪	pei	1917
+陬	zou
+陮	dui
+陰	yin an	1393
+陲	chui
+陳	chen	1323
+陴	pi
+陵	ling	1746
+陶	tao dao	1680
+陷	xian
+陸	lu liu	736
+険	xian	707
+陻	yin
+陼	zhu
+陽	yang	1071
+陾	reng
+陿	xia
+隁	yan
+隂	yin
+隃	shu
+隄	di shi
+隅	yu	1601
+隆	long	1109
+隈	wei	2311
+隉	nie
+隊	dui zhui sui	605
+隋	sui duo tuo
+隍	huang
+階	jie	513
+随	sui tuo	1396
+隑	gai
+隔	ge ji	1382
+隕	yun yuan
+隖	wu
+隗	wei kui
+隘	ai e
+隙	xi
+隚	tang
+際	ji	183
+障	zhang	742
+隝	dao
+隟	xi
+隠	yin	1089
+隣	lin	1083
+隤	tui
+隥	deng
+隦	jiao
+隧	sui zhui
+隨	sui tuo
+隩	ao
+險	xian jian yan
+隮	ji
+隯	dao
+隰	xi xie
+隱	yin
+隲	zhi
+隳	hui duo
+隴	long
+隶	li dai
+隷	li	2009
+隸	li dai
+隹	zhui cui wei
+隺	he
+隻	zhi qi	1546
+隼	sun	2224
+隽	jun juan zui
+雀	que qiao	1856
+雁	yan	2192
+雄	xiong	669
+雅	ya	1192
+集	ji	210
+雇	gu hu	975
+雉	zhi kai
+雊	gou
+雋	jun juan zui
+雌	ci	1951
+雍	yong
+雎	ju
+雑	za	839
+雒	luo
+雕	diao
+雖	sui wei
+雘	wo
+雙	shuang
+雚	guan
+雛	chu ju	2241
+雜	za
+雝	yong
+雞	ji
+雟	fen xi
+離	li chi gu	555
+難	nan nuo	330
+雨	yu	950
+雩	yu
+雪	xue	1131
+雫	na	2219
+雯	wen
+雰	fen	1341
+雱	pang
+雲	yun	1256
+零	ling lian	1217
+雷	lei	1491
+雹	bao
+雺	meng wu
+電	dian	268
+需	xu nuo ruan	935
+霂	mu
+霃	chen
+霄	xiao
+霅	zha
+霆	ting
+震	zhen shen	893
+霈	pei
+霉	mei me
+霊	ling	1458
+霍	huo suo
+霎	sha
+霏	fei
+霑	zhan
+霓	ni
+霔	zhu
+霖	lin
+霙	ying
+霚	wu
+霛	ling
+霜	shuang	2151
+霝	ling
+霞	xia	1603
+霡	mai
+霢	mai
+霣	yun
+霤	liu
+霧	wu meng	1747
+霨	wei
+霪	yin
+霰	xian san
+霱	yu
+露	lu lou	928
+霳	long
+霶	pang
+霸	ba po
+霹	pi
+霻	feng
+霽	ji
+霾	mai
+靁	lei
+靂	li
+靃	huo
+靄	ai
+靆	dai
+靇	long
+靈	ling
+靉	ai yi
+靊	feng
+靍	he
+靎	he
+靏	he
+青	qing jing	589
+靕	zhen
+靖	jing	1390
+靗	cheng
+靘	qing jing
+静	jing	764
+靚	liang jing
+靛	dian
+靜	jing
+非	fei	472
+靠	kao
+靡	mi ma
+面	mian	186
+靣	mian
+靤	bao
+靦	mian tian
+靧	hui
+靨	ye yan
+革	ge ji	249
+靪	ding
+靫	cha
+靭	ren
+靮	di
+靱	ren
+靳	jin
+靴	xue	1561
+靶	ba
+靷	yin
+靸	sa
+靹	na
+靺	mo
+靻	zu
+靼	da
+靽	ban
+靿	yao
+鞀	tao
+鞁	bei
+鞄	pao
+鞅	yang
+鞆	bing
+鞉	tao
+鞋	xie
+鞍	an	2214
+鞏	gong
+鞐	qia
+鞕	ying
+鞖	sui
+鞗	tiao
+鞘	qiao shao
+鞙	xuan
+鞚	kong
+鞜	ta
+鞞	bi bing pi bei
+鞟	kuo
+鞠	ju qu qiong
+鞢	xie
+鞣	rou
+鞦	qiu
+鞨	he
+鞫	ju
+鞬	jian
+鞭	bian
+鞮	di
+鞱	tao
+鞲	gou
+鞳	ta
+鞴	bei bu bai gou
+鞵	xie
+鞶	pan
+鞸	bi
+鞹	kuo
+鞺	tang
+鞼	gui
+鞾	xue
+鞿	ji
+韁	jiang
+韃	da
+韄	hu
+韅	xian
+韆	qian
+韇	du
+韈	wa
+韉	jian
+韊	lan
+韋	wei
+韌	ren
+韍	fu
+韎	mei
+韐	ge
+韑	wei
+韓	han	445
+韔	chang
+韗	yun
+韘	she
+韙	wei
+韛	bai
+韜	tao
+韝	gou
+韞	yun wen
+韠	bi
+韡	wei
+韤	wa
+韭	jiu
+韮	jiu	2353
+韯	xian
+韱	xian
+韲	ji
+音	yin	491
+韴	za
+韵	yun
+韶	shao
+韷	le
+韸	peng
+韺	ying
+韻	yun	2148
+響	xiang	502
+頁	ye xie
+頂	ding	1350
+頃	qing	2015
+頄	kui
+項	xiang	884
+順	shun	779
+頇	han
+須	xu	1339
+頊	xu
+頌	song rong
+頍	kui
+頎	qi ken
+頏	hang
+預	yu	981
+頑	wan	1247
+頒	ban fen	2287
+頓	dun du
+頔	di
+頖	pan
+頗	po pi
+領	ling	138
+頙	che
+頚	jing	2470
+頜	he ge
+頞	e
+頠	wei
+頡	jie xie jia
+頣	shen
+頤	yi
+頥	yi
+頦	ke
+頫	fu
+頬	jia	2424
+頭	tou	433
+頮	hui
+頯	kui
+頰	jia
+頲	ting
+頳	cheng
+頴	ying
+頵	yun
+頷	han
+頸	jing geng
+頻	pin bin	1590
+頼	lai	708
+頽	tui
+頾	zi
+顄	han
+顆	ke
+顇	cui
+顊	yi
+顋	sai
+題	ti di	96
+額	e	407
+顎	e
+顏	yan
+顑	kan
+顒	yong
+顓	zhuan
+顔	yan	676
+顕	xian	1536
+顖	xin
+顗	yi
+願	yuan	894
+顙	sang
+顚	dian
+顛	dian tian
+類	lei	678
+顢	man
+顣	cu
+顥	hao
+顦	qiao
+顧	gu	1058
+顪	hui
+顫	chan zhan shan
+顬	ru
+顯	xian
+顰	pin
+顱	lu
+顳	nie
+顴	quan
+風	feng	558
+颪	gua
+颫	fu
+颭	zhan
+颮	biao pao po
+颯	sa li
+颰	ba
+颱	tai yi si
+颴	xuan
+颶	ju
+颷	biao
+颸	si
+颺	yang
+颻	yao
+颼	sou
+颿	fan
+飂	liu
+飃	piao
+飄	piao
+飅	liu
+飆	biao
+飇	biao
+飈	biao
+飋	se
+飌	feng
+飛	fei	580
+飜	fan
+食	shi si yi	328
+飠	shi
+飡	can
+飢	ji	1659
+飣	ding
+飥	tuo
+飦	zhan
+飧	sun
+飩	tun
+飪	ren
+飫	yu
+飭	chi shi
+飮	yin
+飯	fan	1046
+飰	fan
+飱	sun
+飲	yin	969
+飳	tou
+飴	yi
+飶	bi
+飼	si	1392
+飽	bao ba	1780
+飾	shi chi	1193
+餂	tian
+餃	jiao
+餅	bing	2152
+餇	tong
+餈	ci
+餉	xiang
+養	yang	888
+餌	er	2277
+餐	can sun
+餑	bo
+餒	nei
+餓	e	1754
+餔	bu
+餕	jun
+餖	dou
+餗	su
+餘	yu xu tu
+餚	yao
+餛	hun
+餜	guo
+餝	shi
+餞	jian
+餟	zhui
+餠	bing
+餡	xian
+餢	bu
+餤	tan
+餦	zhang
+餧	wei
+館	guan	613
+餫	yun
+餬	hu
+餮	tie
+餱	hou
+餲	ai he
+餳	xing
+餴	fen
+餵	wei
+餹	tang
+餺	bo
+餻	gao
+餼	xi
+餽	kui
+餾	liu
+饀	tao
+饁	ye
+饂	wen
+饅	man
+饆	bi
+饇	yu
+饈	xiu
+饉	jin
+饋	kui
+饌	zhuan xuan
+饍	shan
+饎	chi
+饐	yi
+饑	ji
+饒	rao
+饔	yong
+饕	tao
+饗	xiang	2347
+饘	zhan
+饙	fen
+饛	meng
+饜	yan
+饞	chan
+饟	xiang
+饠	luo
+首	shou	98
+馗	kui qiu
+馘	guo xu
+香	xiang	859
+馛	bo
+馝	bi
+馞	bo
+馟	tu
+馣	an yan
+馥	fu bi
+馦	xian
+馨	xin	2164
+馬	ma	639
+馭	yu
+馮	feng ping
+馰	di
+馱	tuo duo
+馲	luo tuo zhe
+馳	chi tuo
+馴	xun
+馵	zhu
+馹	ri
+馺	sa
+馼	wen
+馽	zhi
+馿	lv lü
+駁	bo
+駃	jue
+駄	tuo	1500
+駅	yi	724
+駆	qu	1033
+駈	qu
+駉	jiong
+駐	zhu	955
+駑	nu
+駒	ju	1452
+駓	pi
+駔	zang zu
+駕	jia
+駘	dai tai
+駙	fu
+駚	yang
+駛	shi
+駜	bi
+駝	tuo
+駞	tuo
+駟	si
+駢	pian
+駧	dong
+駪	shen
+駫	jiong
+駬	er
+駭	hai
+駮	bo
+駰	yin
+駱	luo jia
+駲	zhou
+駴	hai
+駵	liu
+駸	qin
+駹	mang
+駻	han
+駼	tu
+駽	xuan
+駾	tui
+駿	jun	1817
+騁	cheng
+騂	xing
+騃	si ai
+騄	lu
+騅	zhui
+騊	tao
+騋	lai
+騌	zong
+騎	qi	1696
+騏	qi
+騐	yan
+騑	fei
+騒	sao	1069
+験	yan	410
+騖	wu
+騙	pian
+騚	qian
+騞	huo
+騠	ti
+騢	xia
+騣	zong
+騤	kui
+騧	gua
+騨	tuo
+騫	qian
+騭	zhi
+騮	liu
+騰	teng	1420
+騱	xi
+騳	du
+騵	yuan
+騶	zou zhu zhou qu
+騷	sao xiao
+騸	shan
+騾	luo
+驀	mo
+驁	ao
+驂	can
+驃	biao piao
+驄	cong
+驅	qu ou
+驇	zhi
+驊	hua
+驋	bo
+驌	su
+驍	xiao
+驎	lin
+驑	liu
+驒	tuo
+驔	dian
+驕	jiao xiao qiao
+驖	tie
+驗	yan
+驘	luo
+驚	jing	1141
+驛	yi
+驝	tuo
+驟	zhou
+驢	lv
+驤	xiang
+驥	ji
+驩	huan
+驪	li chi
+驫	biao piao
+骨	gu	936
+骪	wei
+骬	yu
+骭	gan
+骮	yi
+骯	ang hang
+骰	tou
+骲	bao
+骴	pin ci
+骵	ti
+骶	di
+骷	ku
+骸	hai
+骹	qiao
+骻	kua
+骼	ge
+骾	geng
+骿	pian
+髀	bi
+髁	ke kua
+髃	yu
+髄	sui	1652
+髆	bo
+髈	bang
+髎	liao
+髏	lou
+髐	xiao
+髑	du
+髒	zang
+髓	sui
+體	ti ben
+髕	bin
+髖	kuan
+髗	lu
+高	gao	65
+髛	kao
+髜	qiao
+髞	sao
+髟	biao piao
+髠	kun
+髢	di
+髣	fang
+髤	xiu
+髥	ran
+髦	mao
+髧	dan
+髩	bin
+髪	fa	1474
+髫	tiao
+髬	pi
+髭	zi
+髮	fa bo fei
+髯	ran
+髱	bao
+髲	bi po
+髳	mao
+髴	fu fei
+髵	er
+髷	qu
+髹	xiu
+髺	kuo
+髻	ji jie
+髽	zhua
+髿	suo
+鬀	ti
+鬁	li
+鬂	bin
+鬃	zong
+鬄	di
+鬅	peng
+鬆	song cong
+鬈	quan
+鬉	zong
+鬋	jian
+鬌	duo tuo
+鬍	hu
+鬎	la
+鬐	qi
+鬒	zhen
+鬖	san
+鬘	man
+鬙	seng
+鬚	xu
+鬛	lie
+鬜	qian
+鬟	huan
+鬠	kuo
+鬢	bin
+鬣	lie
+鬥	dou zhu
+鬦	dou
+鬧	nao
+鬨	hong xiang gong
+鬩	xi
+鬪	dou
+鬫	han
+鬭	dou zhu
+鬮	jiu
+鬯	chang
+鬱	yu
+鬲	ge li e
+鬳	yan
+鬴	fu
+鬵	qin
+鬷	zong
+鬹	gui
+鬺	shang
+鬻	yu zhou
+鬼	gui	1557
+鬽	mei
+魁	kui kuai	2108
+魂	hun	1748
+魃	ba
+魄	po tuo bo
+魅	mei	1206
+魈	xiao
+魋	tui
+魌	qi
+魍	wang
+魎	liang
+魏	wei	2075
+魑	chi
+魔	mo	1514
+魕	ji
+魖	xu
+魗	chou
+魘	yan
+魚	yu	1208
+魛	dao
+魞	ba
+魡	diao
+魣	xu
+魥	e
+魦	sha
+魨	tun
+魪	jie
+魫	shen
+魬	ban
+魭	yuan
+魮	pi
+魯	lu lv	2153
+魲	lu
+魳	za
+魴	fang
+魵	fen
+魶	na
+魷	you
+魸	pian
+魹	mo
+魿	ling
+鮀	tuo
+鮃	ping
+鮄	fu
+鮅	bi
+鮆	ci
+鮇	wei
+鮉	diao
+鮊	ba bo
+鮋	you
+鮍	pi
+鮎	nian	2201
+鮏	xing
+鮐	tai yi
+鮑	bao
+鮒	fu
+鮓	zha
+鮔	ju
+鮖	shi
+鮗	dong
+鮚	jie
+鮝	xiang
+鮞	er
+鮟	an
+鮠	wei
+鮦	tong
+鮧	yi ti
+鮨	yi
+鮩	bing
+鮪	wei
+鮫	jiao	2244
+鮬	ku
+鮭	gui xie hua	2477
+鮮	xian	355
+鮰	hui
+鮱	lao
+鮲	fu
+鮴	xiu
+鮷	ti
+鮸	mian
+鮹	shao
+鮻	suo
+鮼	qin
+鮾	nei
+鮿	zhe
+鯀	gun
+鯁	geng bian
+鯆	pu bu
+鯇	huan
+鯈	tiao
+鯉	li	2369
+鯊	sha
+鯎	cheng
+鯏	li
+鯐	zou
+鯑	xi
+鯒	yong
+鯔	zi
+鯖	qing zheng
+鯗	xiang
+鯘	nei
+鯛	diao	2446
+鯝	gu
+鯟	dong
+鯡	fei
+鯢	ni
+鯣	yi
+鯤	kun
+鯥	lu
+鯧	chang
+鯨	jing qing	1486
+鯪	ling
+鯫	zou
+鯮	zong
+鯯	zhi
+鯰	nian
+鯱	hu
+鯲	yu
+鯳	di
+鯵	shen
+鯷	ti
+鯸	hou
+鯹	xing
+鯺	zhu
+鯽	ji
+鯿	bian
+鰀	huan
+鰂	zei
+鰄	wei
+鰆	chun jiu
+鰈	die zha
+鰉	huang
+鰊	lian
+鰋	yan
+鰌	qiu
+鰍	qiu
+鰏	bi
+鰐	e
+鰑	yang
+鰒	fu
+鰓	sai xi
+鰔	gan
+鰕	xia
+鰖	tuo
+鰘	shi
+鰙	ruo
+鰚	xuan
+鰛	wen
+鰜	qian
+鰝	hao
+鰞	wu
+鰡	liu
+鰢	ma
+鰣	shi
+鰤	shi
+鰥	guan
+鰦	zi
+鰧	teng
+鰨	ta
+鰩	yao
+鰪	e
+鰭	qi
+鰮	wen
+鰯	ruo
+鰰	shen
+鰱	lian
+鰲	ao
+鰵	min
+鰶	ji
+鰷	tiao
+鰹	jian
+鰺	shen
+鰻	man
+鰽	qiu
+鰾	biao
+鱁	zhu
+鱃	xiu
+鱄	zhuan
+鱅	yong
+鱆	zhang
+鱇	kang
+鱈	xue
+鱉	bie
+鱊	yu
+鱎	jiao
+鱏	xun
+鱐	su
+鱒	zun	2482
+鱓	shan
+鱔	shan tuo
+鱖	gui jue
+鱗	lin	2494
+鱘	xun
+鱚	xi
+鱛	zeng
+鱜	xiang
+鱝	fen
+鱞	guan
+鱟	hou
+鱠	kuai
+鱣	zhan shan
+鱥	gui
+鱧	li
+鱨	chang
+鱩	lei
+鱪	shu
+鱫	ai
+鱭	ji
+鱮	xu
+鱰	shu
+鱲	lie
+鱵	zhen
+鱶	xiang
+鱷	e
+鱸	lu
+鱺	li
+鱻	xian
+鳥	niao diao que	1043
+鳦	yi
+鳧	fu
+鳩	jiu zhi	1637
+鳫	yan
+鳬	fu
+鳰	ru
+鳲	shi
+鳳	feng	2163
+鳴	ming	1279
+鳶	yuan
+鳷	zhi
+鳹	qin
+鴂	jue
+鴃	jue gui
+鴆	zhen
+鴇	bao
+鴈	yan	2128
+鴉	ya
+鴋	fang
+鴎	ou	2187
+鴑	ru
+鴒	ling
+鴕	tuo
+鴗	li
+鴘	bian
+鴛	yuan
+鴜	ci
+鴝	qu gou
+鴞	xiao
+鴟	chi
+鴣	gu
+鴦	yang
+鴨	ya	1797
+鴪	yu
+鴫	tian
+鴬	ying
+鴯	er
+鴰	gua
+鴲	zhi
+鴳	yan
+鴴	heng
+鴺	ti
+鴻	hong	2111
+鴼	luo
+鴽	ru
+鴾	mou
+鴿	ge
+鵁	jiao
+鵂	xiu
+鵃	zhou zhao diao
+鵄	chi
+鵅	luo
+鵆	heng
+鵇	nian
+鵈	e
+鵊	jia
+鵐	wu
+鵑	juan
+鵒	yu
+鵓	bo
+鵔	jun
+鵙	ju
+鵜	ti	2118
+鵝	e
+鵞	e
+鵟	kuang
+鵠	hu gu	2292
+鵡	wu
+鵢	shen
+鵣	lai
+鵤	jiao
+鵥	pan
+鵩	fu
+鵪	an
+鵫	zhuo
+鵬	peng	1707
+鵯	bei
+鵰	diao
+鵲	que
+鵳	jian
+鵶	ya
+鵷	yuan
+鵺	ye
+鵻	zhui
+鵼	kong
+鵾	kun
+鶃	yi
+鶄	jing
+鶆	lai
+鶇	dong
+鶉	chun tuan
+鶊	geng
+鶍	yi
+鶎	zun
+鶏	ji	1901
+鶒	chi
+鶓	miao
+鶕	an
+鶖	qiu
+鶗	ti
+鶘	hu
+鶙	ti
+鶚	e
+鶡	he
+鶤	kun yun
+鶩	wu mu
+鶪	ju
+鶫	dong
+鶬	qiang cang
+鶮	he
+鶯	ying
+鶱	xian
+鶲	weng
+鶴	he	1369
+鶵	chu
+鶸	ruo
+鶹	liu
+鶺	ji
+鶻	gu hu
+鶼	jian
+鶽	sun
+鶿	ci
+鷀	ci
+鷁	yi
+鷂	yao
+鷃	yan
+鷄	ji
+鷆	tian
+鷇	kou
+鷉	ti
+鷊	yi
+鷏	tian
+鷓	zhe
+鷔	ao
+鷕	yao
+鷖	yi
+鷗	ou
+鷙	zhi zhe
+鷚	liu
+鷞	shuang
+鷟	zhuo
+鷠	yu
+鷣	yin
+鷥	si
+鷦	jiao
+鷧	yi
+鷩	bi
+鷫	su
+鷭	fan
+鷮	jiao
+鷯	liao
+鷰	yan
+鷲	jiu	1925
+鷳	xian
+鷴	xian
+鷸	yu shu
+鷹	ying	1676
+鷺	lu	2172
+鷽	xue
+鷾	yi
+鸂	xi
+鸇	zhan
+鸊	pi
+鸍	mi
+鸎	ying
+鸐	di
+鸑	yue
+鸒	yu
+鸕	lu
+鸖	he
+鸙	yue
+鸚	ying
+鸛	guan huan quan
+鸜	qu
+鸝	li
+鸞	luan guan
+鹵	lu
+鹸	jian
+鹹	xian jian
+鹺	cuo
+鹻	jian
+鹼	jian
+鹽	yan
+鹿	lu	957
+麀	you
+麁	cu
+麂	ji
+麃	biao pao piao
+麄	cu
+麅	pao
+麇	jun qun kun
+麈	zhu
+麋	mi
+麌	yu
+麎	chen
+麏	jun
+麑	ni
+麒	qi
+麓	lu	2366
+麕	jun
+麖	jing
+麗	li	1758
+麘	xiang
+麛	mi
+麝	she
+麞	zhang
+麟	lin
+麤	cu
+麥	mai
+麦	mai	1615
+麨	chao
+麩	fu
+麪	mian
+麬	fu
+麭	pao
+麮	qu
+麯	qu
+麰	mou
+麳	lai
+麴	qu
+麵	mian
+麸	fu
+麹	qu	1988
+麺	mian	2331
+麻	ma	1142
+麼	me yao ma mo
+麽	me mo
+麾	hui
+麿	mo
+黃	huang
+黄	huang	1240
+黆	guang
+黈	tou
+黋	kuang
+黌	hong
+黍	shu
+黎	li	2335
+黏	nian
+黐	chi
+黑	hei
+黒	hei	573
+黔	qian
+黕	dan
+默	mo
+黙	mo	1338
+黛	dai	2254
+黜	chu
+黝	you yi
+點	dian
+黟	yi
+黠	xia
+黤	yan
+黥	qing
+黧	li
+黨	dang tang zhang
+黬	yan
+黭	yan
+黮	dan
+黯	an
+黰	zhen
+黱	dai
+黲	mo can
+黴	mei me
+黵	zhan
+黶	yan
+黷	du
+黸	lu
+黹	zhi
+黻	fu
+黼	fu
+黽	mian min meng
+黿	yuan
+鼂	zhao chao
+鼃	wa
+鼇	ao
+鼈	bie
+鼉	tuo
+鼎	ding
+鼏	mi
+鼐	nai
+鼑	ding
+鼒	zi
+鼓	gu	1795
+鼔	gu
+鼕	dong
+鼖	fen
+鼗	tao
+鼙	pi
+鼚	chang
+鼛	gao
+鼟	teng
+鼠	shu ya
+鼡	shu
+鼢	fen
+鼦	diao
+鼪	sheng
+鼫	shi
+鼬	you
+鼯	wu
+鼱	jing
+鼲	hun
+鼴	yan
+鼷	xi
+鼹	yan
+鼺	lei
+鼻	bi	1632
+鼼	yao
+鼽	qiu
+鼾	han
+鼿	wu
+齁	hou
+齃	e
+齄	zha
+齅	xiu
+齆	weng
+齇	zha
+齊	qi ji zhai zi jian
+齋	zhai
+齎	ji zi
+齏	ji
+齒	chi
+齓	chen
+齔	chen
+齕	he
+齖	ya
+齗	yin
+齘	xie
+齚	ze
+齝	chi
+齞	yan
+齟	ju zha
+齠	tiao
+齡	ling
+齢	ling	770
+齣	chu
+齦	yin ken
+齧	nie
+齨	jiu
+齩	yao jiao
+齪	chuo
+齬	yu wu
+齭	chu
+齮	yi
+齯	ni
+齰	ze
+齱	zou
+齲	qu
+齳	yun
+齵	ou
+齶	e
+齷	wo
+齺	zou
+齽	jin
+龍	long mang	1734
+龏	gong
+龐	pang long
+龑	yan
+龒	long
+龔	gong
+龕	kan
+龖	da
+龗	ling
+龜	gui jun qiu
+龝	qiu
+龞	bie
+龠	yue
+龡	chui
+龢	he
+龣	jue
+龥	yu
+𠀋
+𠂉
+𠂢	pai
+𠂤	dui
+𠆢
+𠈓
+𠌫
+𠍱
+𠎁
+𠏹
+𠑊
+𠔉	juan
+𠗖
+𠘨
+𠝏
+𠠇
+𠠺
+𠢹	ke
+𠥼
+𠦝
+𠫓	tu
+𠬝	fu
+𠮟	chi
+𠵅
+𠷡
+𠹤	wei
+𠹭
+𠺕	liu
+𠽟
+𡈁
+𡈽
+𡉕
+𡉴	lu
+𡉻
+𡋗
+𡋤	jin
+𡋽
+𡌛
+𡌶
+𡍄
+𡏄
+𡑭
+𡑮
+𡗗	peng
+𡙇
+𡚴
+𡜆
+𡝂
+𡢽
+𡧃
+𡱖
+𡴭	ya
+𡵅
+𡵢
+𡵸
+𡶒
+𡶜
+𡶡
+𡶷
+𡷠	tou
+𡸳
+𡸴
+𡼞
+𡽶	bi
+𡿺	nao
+𢅻
+𢈘
+𢌞
+𢎭	jin
+𢛳
+𢡛
+𢢫
+𢦏	zai
+𢪸
+𢭆	chou
+𢭏	dao
+𢭐
+𢮦
+𢰝
+𢰤
+𢷡
+𣆶
+𣇃
+𣇄
+𣇵
+𣍲
+𣏐
+𣏒
+𣏓
+𣏕
+𣏚	shi
+𣏟	pai
+𣏤
+𣑊
+𣑋
+𣑑
+𣑥
+𣓤
+𣕚
+𣖔
+𣗄
+𣘸
+𣘹
+𣘺
+𣙇
+𣜌
+𣜜
+𣜿
+𣝣
+𣝤
+𣟧
+𣟿
+𣠤
+𣠽
+𣪘
+𣱿
+𣳾
+𣴀
+𣴎
+𣵀
+𣷓
+𣷹
+𣷺
+𣽾
+𤂖
+𤄃
+𤇆
+𤇾	ying
+𤎼
+𤘩
+𤚥
+𤟱
+𤢖	sao
+𤩍
+𤭖
+𤭯
+𤰖
+𤴔
+𤸎	ke
+𤸷	qun
+𤹪	yu
+𤺋
+𥁊
+𥁕	wen
+𥄢
+𥆩
+𥇍	zhuo
+𥇥
+𥈞
+𥉌	da
+𥐮
+𥒎
+𥓙
+𥔎
+𥖧
+𥝱
+𥞩	beng
+𥞴	ku
+𥧄
+𥧔
+𥫣
+𥫤
+𥫱	dun
+𥮲
+𥱋
+𥱤
+𥶡
+𥸮
+𥹖	po
+𥹢
+𥹥
+𥻂
+𥻘
+𥻨	se
+𥼣
+𥽜
+𥿔
+𥿠
+𥿻
+𦀌
+𦀗
+𦁠
+𦃭
+𦉰
+𦊆
+𦍌	ren
+𦐂
+𦙾
+𦚰
+𦜝
+𦣝
+𦣪
+𦥑	ju
+𦥯	xue
+𦧝	tian
+𦨞
+𦩘	ding
+𦪌
+𦪷
+𦫿
+𦰩
+𦱳
+𦳝	tang
+𦹀
+𦹥
+𦾔
+𦿶
+𦿷
+𦿸
+𧃴
+𧄍	qiao
+𧄹	shi
+𧏚
+𧏛
+𧏾	ni
+𧐐	ji
+𧑉
+𧘔
+𧘕
+𧘱
+𧚄	e
+𧚓
+𧜎
+𧜣	diao
+𧝒	heng
+𧦅
+𧪄
+𧮳	han
+𧮾
+𧯇
+𧲸
+𧶠	yu
+𧸐
+𧾷
+𨂊
+𨂻
+𨉷	rong
+𨊂
+𨋳
+𨏍
+𨐌
+𨑕
+𨕫
+𨗈
+𨗉
+𨛗
+𨛺
+𨥆
+𨥉	shan
+𨥫
+𨦇
+𨦈
+𨦺
+𨦻
+𨨞
+𨨩
+𨩃
+𨩱
+𨪙
+𨫍
+𨫝
+𨫤
+𨯁
+𨯯
+𨴐	shen
+𨵱
+𨷻	lan
+𨸟	qu
+𨸶
+𨺉
+𨻫
+𨼲
+𨿸
+𩊠
+𩊱
+𩒐	chi
+𩗏	piao
+𩙿
+𩛰
+𩜙
+𩝐	ci
+𩣆
+𩩲	he
+𩷛
+𩸕
+𩸽
+𩹉	fei
+𩺊
+𩻄
+𩻛	cen
+𩻩
+𩿎
+𪀚	song
+𪀯
+𪂂
+𪃹
+𪆐
+𪎌	lai
+𪐷
+𪗱
+𪘂
+𪘚
+𪚲
+欄	lan
+廊	lang
+朗	lang
+虜	lu
+殺	sha
+類	lei
+隆	long
+﨏
+塚	zhong
+﨑
+﨓
+﨔
+凞
+猪
+神	shen
+祥	xiang
+福	fu
+﨟
+蘒
+﨡
+諸	zhu
+﨤
+都	dou du
+侮	wu
+僧	seng
+免	mian wen
+勉	mian
+勤	qin
+卑	bei bi pi ban
+喝	he ye
+嘆	tan
+器	qi
+塀	ping
+墨	mo mei
+層	ceng
+屮
+悔	hui
+慨	kai
+憎	zeng
+懲	cheng
+敏	min
+既	ji xi
+暑	shu
+梅	mei
+海	hai
+渚
+漢	han
+煮	zhu
+爫
+琢
+碑	bei po
+社	she
+祉	zhi
+祈	qi
+祐
+祖	zu jie
+祝	zhu zhou chu
+禍	huo
+禎
+穀	gu
+突	tu
+節	jie
+練	lian
+縉
+繁	fan po pan min
+署	shu
+者	zhe
+臭	chou xiu
+艹
+艹
+著	zhu zhuo
+褐	he
+視	shi
+謁	ye
+謹	jin
+賓	bin
+贈	zeng
+辶
+逸	yi
+難	nan
+響	xiang
+頻	pin

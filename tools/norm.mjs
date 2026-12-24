@@ -16,3 +16,6 @@ export const foldHan = s => [...s].map(c => key.get(c) ?? c).join('');
 /** 索引键：全角转半角、小写、片假名转平假名、字形归一 */
 export const fold = s => foldHan(hira(s.normalize('NFKC').toLowerCase()));
 export const kyujitai = s => [...s].map(c => one.get(c) ?? c).join('');
+/** 英文索引键：小写、去重音和首尾标点；to eat → eat */
+export const enKey = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'")
+  .replace(/\s+/g, ' ').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '').replace(/^(?:to|an?|the) (?=.)/, '');

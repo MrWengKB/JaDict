@@ -11,6 +11,7 @@
 | `sw.js` | 离线支持 |
 | `dict/` | 主数据，所有订正都改这里 |
 | `data/` | 由 `tools/publish.mjs` 从 `dict/` 生成，不要手改 |
+| `tools/publish.mjs` | 校验 `dict/`、生成 `data/` 并输出覆盖率；`data/` 各文件的格式写在开头 |
 | `tools/simplify.mjs`、`tools/han.tsv` | 繁体转简体，复制自 ChiDict |
 | `tools/norm.mjs` | 检索用的归一化：假名、全半角、繁简、新旧字体 |
 | `tools/import/` | 数据导入脚本 |
@@ -32,7 +33,9 @@
 | `syn`、`ant` | 近义词、反义词 |
 | `norm` | 检索用的全部写法。平假名、片假名的互换由 `tools/norm.mjs` 的 `fold` 处理，不重复列出 |
 
-`zh` 里 `src` 为 `en_pivot` 的是经英文对应得来的参考译词，`via` 写明经过哪个英文词，显示时要和其他释义区分开。
+`zh` 里 `src` 为 `en_pivot` 的是经英文对应得来的参考译词，`via` 写明经过哪个英文词，显示时要和其他释义区分开。`src` 为 `zhwikt_bot` 的由机器人导入，版权不明，显示时要注明。
+
+改完 `dict/` 后运行 `node tools/publish.mjs`。加 `--without zhwikt_bot` 可以不收某个来源。
 
 `dict/kanji.jsonl` 是单字（`py` 拼音，`pyk` 不带声调，`old`/`new` 旧字体/新字体，`simp`/`trad` 简繁）；`dict/en-ja.jsonl` 是按英文义项列出的日语译词；`dict/variants.tsv` 是字形对照表。
 
@@ -55,4 +58,4 @@ node tools/import/merge_dict.mjs --apply $R/dict-new
 
 最后一步只补 `dict/` 缺少的词条和空着的字段，不改已有内容。
 
-进度：第一阶段（仓库与骨架）、第二阶段（数据导入合并）完成；之后是发布脚本 `tools/publish.mjs`、前端查询与离线验证。
+进度：第一阶段（仓库与骨架）、第二阶段（数据导入合并）、第三阶段（发布脚本）完成；之后是前端查询与离线验证。
