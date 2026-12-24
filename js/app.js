@@ -10,6 +10,8 @@ const { enKey, cmp, HEAD, OTHER } = Search;
 // 查询方向 → 词条里显示哪几种释义
 const LANGS = { all: ['ja', 'zh', 'en'], jj: ['ja'], jz: ['zh'], je: ['en'], zj: ['zh', 'ja', 'en'], ej: ['en', 'zh', 'ja'] };
 const LANG_NAME = { ja: '日语释义', zh: '中文释义', en: '英文释义' };
+// 释义各节的标题；英文一节的标题、词性和标记都用英文
+const TITLE_OF = { ...LANG_NAME, en: 'English' };
 const HINT = { all: '日语、汉字、罗马音或英文', jj: '日语或罗马音', jz: '日语或罗马音', je: '日语或罗马音', zj: '中文或拼音', ej: '英文' };
 let mode = 'all';
 
@@ -207,15 +209,15 @@ const chinese = s => (segmenter ? [...segmenter.segment(s)].map(x => x.segment) 
 const STOP = new Set('a an the to of in on at by for from with and or as is are be been was were it its that this which who whom whose one ones oneself someone something etc not no into onto up out off over than then very so such any some other esp occ usu orig eg ie sb sth'.split(' '));
 const latin = s => s.split(/([A-Za-z][A-Za-z'’-]*[A-Za-z])/).map((w, i) => (i % 2 && !STOP.has(w.toLowerCase()) ? out(ENDICT, w) : w));
 const text = (lang, s) => (lang === 'zh' ? chinese(s) : lang === 'en' ? latin(s) : [s]);
-const refs = list => joined(list.map(x => { const [w, ...more] = x.split('・'); const t = has(x) ? x : w; return [linkIf(t), t === x || !more.length ? '' : `（${more.join('・')}）`]; }).map(n => el('span', {}, ...n)));
+const refs = (list, en) => joined(list.map(x => { const [w, ...more] = x.split('・'); const t = has(x) ? x : w; return [linkIf(t), t === x || !more.length ? '' : en ? ` (${more.join('・')})` : `（${more.join('・')}）`]; }).map(n => el('span', {}, ...n)), en ? ', ' : '、');
 
 function example(x) {
   return el('div', { class: 'ex' }, el('p', { lang: 'ja' }, x.ja), x.zh && el('p', {}, x.zh), x.en && el('p', { lang: 'en' }, x.en));
 }
-function examples(list, first = 2) {
+function examples(list, first = 2, en = false) {
   if (!list.length) return [];
   const more = list.slice(first);
-  return [...list.slice(0, first).map(example), more.length ? el('details', { class: 'morex' }, el('summary', {}, `更多例句（${more.length}）`), ...more.map(example)) : null];
+  return [...list.slice(0, first).map(example), more.length ? el('details', { class: 'morex' }, el('summary', {}, en ? `More examples (${more.length})` : `更多例句（${more.length}）`), ...more.map(example)) : null];
 }
 // 每种释义里的例句：序号 s 指向相应语种的第几条
 const EX_LANG = { jawikt: 'ja', zhwikt: 'zh', zhwikt_bot: 'zh', tatoeba: 'en' };
@@ -229,7 +231,7 @@ function senses(e, lang) {
     if (!groups.has(g)) groups.set(g, []);
     groups.get(g).push([d, s]);
   });
-  const parts = [];
+  const parts = [], en = lang === 'en', L = en ? Labels.en : Labels, by = en ? ', ' : '、';
   for (const g of ['', ...Object.keys(meta.notes)]) {
     const list = groups.get(g);
     if (!list) continue;
@@ -237,20 +239,20 @@ function senses(e, lang) {
     let last = '';
     const items = list.map(([d, s]) => {
       const li = el('li');
-      const pos = [d.pos || []].flat().map(p => (lang === 'en' ? Labels.enPos(Labels.pos(p)) : p)).join('、');
-      if (pos && pos !== last) li.append(el('p', { class: 'pos', lang: lang === 'ja' ? 'ja' : undefined }, pos));
+      const pos = [d.pos || []].flat().map(p => (en ? L.pos(p) : p)).join(by);
+      if (pos && pos !== last) li.append(el('p', { class: 'pos', lang: lang === 'zh' ? undefined : lang }, pos));
       last = pos;
-      const tags = [d.tag || []].flat().map(Labels.tag);
-      li.append(el('p', { class: 'def', lang: lang === 'zh' ? undefined : lang }, tags.length ? el('span', { class: 'tag' }, tags.join('、')) : null, ...text(lang, d.def)));
+      const tags = [d.tag || []].flat().map(L.tag);
+      li.append(el('p', { class: 'def', lang: lang === 'zh' ? undefined : lang }, tags.length ? el('span', { class: 'tag' }, tags.join(by)) : null, ...text(lang, d.def)));
       const more = [];
-      if (d.only) more.push(['仅限 ', ...joined(d.only.map(w => ja(w)))]);
-      if (d.from) more.push(['来自', d.from.map(Labels.origin).join('、')]);
-      if (d.note) more.push([ja(d.note)]);
+      if (d.only) more.push([en ? 'Only ' : '仅限 ', ...joined(d.only.map(w => ja(w)), by)]);
+      if (d.from) more.push([en ? 'From ' : '来自', d.from.map(L.origin).join(by)]);
+      if (d.note) more.push([en ? d.note : ja(d.note)]);
       if (d.via) more.push(['经英文 ', el('span', { lang: 'en' }, d.via)]);
-      if (d.see) more.push(['参见 ', ...refs(d.see)]);
-      if (d.ant) more.push(['反义 ', ...refs(d.ant)]);
-      if (more.length) li.append(el('p', { class: 'say' }, ...joined(more.map(m => el('span', {}, ...m)), '；')));
-      li.append(...examples((e.ex || []).filter(x => EX_LANG[x.src] === lang && x.s === s)).filter(Boolean));
+      if (d.see) more.push([en ? 'See ' : '参见 ', ...refs(d.see, en)]);
+      if (d.ant) more.push([en ? 'Antonym ' : '反义 ', ...refs(d.ant, en)]);
+      if (more.length) li.append(el('p', { class: 'say', lang: en ? 'en' : undefined }, ...joined(more.map(m => el('span', {}, ...m)), en ? '; ' : '；')));
+      li.append(...examples((e.ex || []).filter(x => EX_LANG[x.src] === lang && x.s === s), 2, en).filter(Boolean));
       return li;
     });
     parts.push(items.length > 1 ? el('ol', {}, ...items) : el('div', { class: 'one' }, ...items[0].childNodes));
@@ -281,7 +283,7 @@ function article(e, langs) {
   for (const l of langs) {
     if (!e[l]?.length) continue;
     any = true;
-    a.append(section(LANG_NAME[l], ...senses(e, l)));
+    a.append(section(TITLE_OF[l], ...senses(e, l)));
   }
   if (!any) {
     const others = LANGS.all.filter(l => e[l]?.length);
@@ -313,7 +315,7 @@ function kanjiCard(e, langs = LANGS.all) {
   if (e.nanori) facts.append(row('人名读音', ja(e.nanori.join('、'))));
   const a = el('article', {}, el('div', { class: 'charhead' }, el('h1', { class: 'big', lang: 'ja' }, e.k), facts));
   for (const l of langs) {
-    if (l === 'en' ? e.en : e[l]) a.append(section(l === 'en' ? '英文字义' : l === 'zh' ? '中文字义' : '日语字义', ...(l === 'en' ? [el('p', { class: 'def', lang: 'en' }, ...latin(e.en.join('; ')))] : senses(e, l))));
+    if (l === 'en' ? e.en : e[l]) a.append(section(l === 'en' ? 'English' : l === 'zh' ? '中文字义' : '日语字义', ...(l === 'en' ? [el('p', { class: 'def', lang: 'en' }, ...latin(e.en.join('; ')))] : senses(e, l))));
   }
   a.append(el('p', { class: 'out' }, el('a', { href: CHIDICT + encodeURIComponent(fold(e.k)), rel: 'noopener' }, `在 ChiDict 看“${fold(e.k)}”`)));
   return a;
@@ -447,7 +449,7 @@ function englishPage(word, e, langs) {
     return el('li', {}, linkIf(k), r && r !== k ? el('span', { class: 'kana', lang: 'ja' }, r) : null);
   };
   for (const [pos, list] of groups) {
-    a.append(section(pos ? Labels.enPos(pos) : '释义', el('ol', { class: 'trans' }, ...list.map(([, , gloss, terms]) =>
+    a.append(section(pos || 'Meaning', el('ol', { class: 'trans' }, ...list.map(([, , gloss, terms]) =>
       el('li', {}, gloss && el('p', { class: 'gloss', lang: 'en' }, gloss), el('ul', { class: 'words' }, ...terms.map(term)))))));
   }
   const add = s => s && a.append(s);
